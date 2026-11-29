@@ -1,9 +1,9 @@
 {
- "at": "2026-11-28T20:26+09:00",
+ "at": "2026-11-29T20:36+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 6,
-  "media_count": 33
+  "media_count": 34
  },
  "posts": [
   {
@@ -194,6 +194,12 @@
   },
   {
    "id": "2027-08-07-ep280-ppang-pav-portugal",
+   "comments_count": 0,
+   "like_count": 0,
+   "insights": "no permission"
+  },
+  {
+   "id": "2026-11-28-ep028-kimjang-season",
    "comments_count": 0,
    "like_count": 0,
    "insights": "no permission"
