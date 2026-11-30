@@ -593,6 +593,538 @@
      "subs_gained": 0
     }
    ]
+  },
+  {
+   "week": "2026-11-30",
+   "collected_at": "2026-11-30T09:50+09:00",
+   "source": "YouTube Studio (built-in browser) per-video overview (since publish) + channel overview; insights.json; published.json",
+   "channel": {
+    "subscribers": 11,
+    "views_28d": 10000,
+    "watch_hours_28d": 16.7,
+    "subs_gained_28d": 11,
+    "views_48h": 828,
+    "monthly_viewers": 3400,
+    "new_viewers_pct": 99
+   },
+   "instagram": {
+    "followers": 6,
+    "insights_at": "2026-11-29T20:36+09:00",
+    "health": "34/34 scheduled posts up to 11-29 published",
+    "week_likes": "ep280/ep276/ep277/ep274/ep275 0 likes each (11-23..27 posts)"
+   },
+   "by_series_11_23_to_29": {
+    "LEARN": {
+     "n": 2,
+     "avg_views": 396,
+     "avg_stayed": 39.0
+    },
+    "KR": {
+     "n": 5,
+     "avg_views": 205,
+     "avg_stayed": 26.1
+    },
+    "FEST": {
+     "n": 1,
+     "avg_views": 182
+    },
+    "QUIZ": {
+     "n": 2,
+     "avg_views": 163
+    },
+    "SAME": {
+     "n": 8,
+     "avg_views": 116,
+     "avg_stayed": 32.3
+    },
+    "IN": {
+     "n": 1,
+     "avg_views": 49
+    },
+    "KDRAMA": {
+     "n": 2,
+     "avg_views": 23
+    }
+   },
+   "by_slot_11_23_to_29": {
+    "16:30": {
+     "n": 7,
+     "avg_views": 229
+    },
+    "22:00": {
+     "n": 7,
+     "avg_views": 137
+    },
+    "01:00": {
+     "n": 7,
+     "avg_views": 113
+    }
+   },
+   "by_hook": {
+    "family/relationship word = desi equivalent (언니=DIDI, 이모=MAUSI)": {
+     "n": 2,
+     "avg_views": 577
+    },
+    "shared origin / real meaning match (PPANG=PAV, KIMCHI photo, 쓰다 4 meanings)": {
+     "n": 3,
+     "avg_views": 398
+    },
+    "sound-alike pun, different meaning (PARI, GI, MACHA, AI, DAK, MOM)": {
+     "n": 6,
+     "avg_views": 34
+    }
+   },
+   "notes": [
+    "week total 3350 views over 21 eps (prev week 16-22: ~6.5k over 20 eps incl. carry-over) — 6 of 21 eps under 30 views",
+    "11-28/29 eps still young",
+    "priority.json updated: LEARN->A, SAME->B, family-word boost; 131 scheduled videos flagged resched"
+   ],
+   "videos": [
+    {
+     "ep": 16,
+     "video_id": "WlImvbzWhrk",
+     "series": "DESI",
+     "slot": "22:00",
+     "published": "2026-11-16",
+     "views": 827,
+     "stayed_pct": 53.3,
+     "likes": 4,
+     "subs_gained": 0,
+     "title": "Korea: 빨리빨리 ⚡ India: bas 5 minute... 😅🐸"
+    },
+    {
+     "ep": 40,
+     "video_id": "MOy-tzwO5Vc",
+     "series": "LEARN",
+     "slot": "01:00",
+     "published": "2026-11-17",
+     "views": 81,
+     "stayed_pct": 48.6,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "K-drama ka 'GWAENCHANA' = koi baat nahi 🤗🐸"
+    },
+    {
+     "ep": 17,
+     "video_id": "QdoyWnYBaWk",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-11-17",
+     "views": 285,
+     "stayed_pct": 35.1,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "Korean mein 'BADA' = BIG? NAHI! 😱🐸"
+    },
+    {
+     "ep": 41,
+     "video_id": "6uhRuT6EyVQ",
+     "series": "FOOD",
+     "slot": "01:00",
+     "published": "2026-11-18",
+     "views": 35,
+     "stayed_pct": 43.2,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "TTEOKBOKKI vs PANI PURI: street food FINAL 🌶️🔥🐸"
+    },
+    {
+     "ep": 18,
+     "video_id": "CDrO9iDgx3c",
+     "series": "VS",
+     "slot": "22:00",
+     "published": "2026-11-18",
+     "views": 205,
+     "stayed_pct": 32.2,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korea = India? Shoes rule SAME... par 🩴😭🐸"
+    },
+    {
+     "ep": 42,
+     "video_id": "P-CMnjl7diY",
+     "series": "IN",
+     "slot": "01:00",
+     "published": "2026-11-19",
+     "views": 113,
+     "stayed_pct": 30.4,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean dost ko 'TIMEPASS' samjhaya 😂🥜🐸"
+    },
+    {
+     "ep": 19,
+     "video_id": "-tSIOPFdl04",
+     "series": "FEST",
+     "slot": "22:00",
+     "published": "2026-11-19",
+     "views": 469,
+     "stayed_pct": 30.3,
+     "likes": 3,
+     "subs_gained": 0,
+     "title": "Aaj Korea mein PLANES ruk jaate hain! ✈️📝🐸"
+    },
+    {
+     "ep": 43,
+     "video_id": "2fSHnZka3_g",
+     "series": "DESI",
+     "slot": "01:00",
+     "published": "2026-11-20",
+     "views": 189,
+     "stayed_pct": 17.4,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean frog ka BARGAINING test 🛍️😎🐸"
+    },
+    {
+     "ep": 273,
+     "video_id": "4zVapLEL7VU",
+     "series": "KR",
+     "slot": "16:30",
+     "published": "2026-11-20",
+     "views": 232,
+     "stayed_pct": 27.7,
+     "likes": 1,
+     "subs_gained": 1,
+     "title": "Korea mein KIMCHI ka alag FRIDGE?! 🧊🥬🐸"
+    },
+    {
+     "ep": 274,
+     "video_id": "oBBmBu72mAg",
+     "series": "LEARN",
+     "slot": "22:00",
+     "published": "2026-11-20",
+     "views": 127,
+     "stayed_pct": 41.8,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "Friendship Day: Korean mein DOST = CHINGU 🤝🐸"
+    },
+    {
+     "ep": 473,
+     "video_id": "EvAJbn4lf5c",
+     "series": "SAME",
+     "slot": "01:00",
+     "published": "2026-11-21",
+     "views": 321,
+     "stayed_pct": 25.3,
+     "likes": 1,
+     "subs_gained": 1,
+     "title": "Korean 'PPALLI' = Tamil 'PALLI'?! ⚡🏫🐸"
+    },
+    {
+     "ep": 477,
+     "video_id": "mEezT3DuorM",
+     "series": "KR",
+     "slot": "16:30",
+     "published": "2026-11-21",
+     "views": 494,
+     "stayed_pct": 25.3,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korea lift ka sabse busy button: CLOSE! ⏩🐸"
+    },
+    {
+     "ep": 275,
+     "video_id": "nCwhZ9V75q4",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-11-21",
+     "views": 257,
+     "stayed_pct": 25.3,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'NAI' = AGE... Tamil 'NAAI' = DOG?! 🐶😂🐸"
+    },
+    {
+     "ep": 276,
+     "video_id": "EsxL9GaEemg",
+     "series": "KR",
+     "slot": "01:00",
+     "published": "2026-11-22",
+     "views": 711,
+     "stayed_pct": 24.2,
+     "likes": 8,
+     "subs_gained": 0,
+     "title": "Korea mein khana KAINCHI se?! ✂️🍜🐸"
+    },
+    {
+     "ep": 277,
+     "video_id": "koxil6qE8p4",
+     "series": "QUIZ",
+     "slot": "16:30",
+     "published": "2026-11-22",
+     "views": 45,
+     "stayed_pct": 22.7,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Mera naam GAEGURI ka matlab? 🤔🐸 Quiz!"
+    },
+    {
+     "ep": 278,
+     "video_id": "DGBX3DGKVSs",
+     "series": "LEARN",
+     "slot": "22:00",
+     "published": "2026-11-22",
+     "views": 66,
+     "stayed_pct": 11.9,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean OFFICE ka magic word 🏢✨ 수고하셨습니다 🐸"
+    },
+    {
+     "ep": 285,
+     "video_id": "cBoLK6fP05A",
+     "series": "KDRAMA",
+     "slot": "01:00",
+     "published": "2026-11-23",
+     "views": 37,
+     "stayed_pct": 23.1,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "K-drama mein KING ko 'MAMA' bolte?! 👑😂🐸"
+    },
+    {
+     "ep": 280,
+     "video_id": "QRQsT___ONw",
+     "series": "SAME",
+     "slot": "16:30",
+     "published": "2026-11-23",
+     "views": 587,
+     "stayed_pct": 39.6,
+     "likes": 6,
+     "subs_gained": 2,
+     "title": "Korean PPANG = Desi PAV?! Dono PORTUGAL se 🍞😱🐸"
+    },
+    {
+     "ep": 281,
+     "video_id": "9a9_eN8STIk",
+     "series": "KR",
+     "slot": "22:00",
+     "published": "2026-11-23",
+     "views": 226,
+     "stayed_pct": 28.2,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korea mein WAITER bulane ka BUTTON?! 🔔😱🐸"
+    },
+    {
+     "ep": 282,
+     "video_id": "5AqnPtZiHDs",
+     "series": "QUIZ",
+     "slot": "01:00",
+     "published": "2026-11-24",
+     "views": 286,
+     "stayed_pct": 27.6,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "1 Korean word = 4 MATLAB?! 🤯 쓰다 🐸"
+    },
+    {
+     "ep": 283,
+     "video_id": "bFqWGipykms",
+     "series": "SAME",
+     "slot": "16:30",
+     "published": "2026-11-24",
+     "views": 27,
+     "stayed_pct": 25.0,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'PARI' = Pari nahi... MAKKHI?! 😂🐸"
+    },
+    {
+     "ep": 284,
+     "video_id": "0DjzTm3JNCs",
+     "series": "KR",
+     "slot": "22:00",
+     "published": "2026-11-24",
+     "views": 410,
+     "stayed_pct": 20.9,
+     "likes": 4,
+     "subs_gained": 0,
+     "title": "Korea mein bhi AUNTY culture! 이모 = MAUSI 😱🐸"
+    },
+    {
+     "ep": 287,
+     "video_id": "t_EXEA_jrYo",
+     "series": "SAME",
+     "slot": "01:00",
+     "published": "2026-11-25",
+     "views": 27,
+     "stayed_pct": 31.8,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "Korean mein ENERGY = 'GI'... matlab GHEE?! 🧈⚡🐸"
+    },
+    {
+     "ep": 289,
+     "video_id": "LDyFrHkR4H0",
+     "series": "SAME",
+     "slot": "16:30",
+     "published": "2026-11-25",
+     "views": 42,
+     "stayed_pct": 46.1,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'MACHA' = TANGA... Tamil 'MACHAA' = BRO! 🐴😎🐸"
+    },
+    {
+     "ep": 286,
+     "video_id": "hMPBrJEt6dk",
+     "series": "LEARN",
+     "slot": "22:00",
+     "published": "2026-11-25",
+     "views": 48,
+     "stayed_pct": 36.0,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "K-pop ka CUTE word: 막내 = CHHOTU 👶🐸"
+    },
+    {
+     "ep": 291,
+     "video_id": "22GzFh02f5Q",
+     "series": "KR",
+     "slot": "01:00",
+     "published": "2026-11-26",
+     "views": 29,
+     "stayed_pct": 43.8,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korea mein BLOOD GROUP = PERSONALITY?! 🩸😱🐸"
+    },
+    {
+     "ep": 292,
+     "video_id": "Z6yHl8r5s2s",
+     "series": "LEARN",
+     "slot": "16:30",
+     "published": "2026-11-26",
+     "views": 743,
+     "stayed_pct": 42.0,
+     "likes": 6,
+     "subs_gained": 0,
+     "title": "Korean girls ka favourite word: 언니 = DIDI / AKKA 💕🐸"
+    },
+    {
+     "ep": 297,
+     "video_id": "_hRBB5CrXzc",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-11-26",
+     "views": 50,
+     "stayed_pct": 47.6,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korean 'AI' = BACHCHA... Marathi 'AAI' = MUMMY! 👶👩🐸"
+    },
+    {
+     "ep": 293,
+     "video_id": "Nzs3O6uGhdI",
+     "series": "IN",
+     "slot": "01:00",
+     "published": "2026-11-27",
+     "views": 49,
+     "stayed_pct": 21.8,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Ye ENGLISH words HINDI se aaye?! 😱🇮🇳🐸"
+    },
+    {
+     "ep": 298,
+     "video_id": "a2ihnhnvZNI",
+     "series": "SAME",
+     "slot": "16:30",
+     "published": "2026-11-27",
+     "views": 52,
+     "stayed_pct": 26.8,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'DAK' = chicken... Hindi DAAK = post! 🐔📮🐸"
+    },
+    {
+     "ep": 300,
+     "video_id": "KWvO76QIw-Y",
+     "series": "KR",
+     "slot": "22:00",
+     "published": "2026-11-27",
+     "views": 39,
+     "stayed_pct": 21.1,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korea mein STEEL ki chopsticks?! 🥢😱🐸"
+    },
+    {
+     "ep": 295,
+     "video_id": "uKfsITqaTrU",
+     "series": "QUIZ",
+     "slot": "01:00",
+     "published": "2026-11-28",
+     "views": 40,
+     "stayed_pct": 42.4,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "HONEY + FUN = kaunsa Korean word? 🍯🤩🐸"
+    },
+    {
+     "ep": 302,
+     "video_id": "EeCchzWmQvo",
+     "series": "SAME",
+     "slot": "16:30",
+     "published": "2026-11-28",
+     "views": 142,
+     "stayed_pct": 25.0,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'DA' = sab kuch... Tamil 'DA' = dude! 😂🐸"
+    },
+    {
+     "ep": 28,
+     "video_id": "f0Q2uT5HJbE",
+     "series": "FEST",
+     "slot": "22:00",
+     "published": "2026-11-28",
+     "views": 182,
+     "stayed_pct": 19.0,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korea mein abhi 100 KIMCHI ek saath! 🥬🐸"
+    },
+    {
+     "ep": 304,
+     "video_id": "pnpuGMbv83s",
+     "series": "KR",
+     "slot": "01:00",
+     "published": "2026-11-29",
+     "views": 320,
+     "stayed_pct": 16.5,
+     "likes": 3,
+     "subs_gained": 0,
+     "title": "Korea mein photo pe 'KIMCHI~' bolte hain! 📸😁🐸"
+    },
+    {
+     "ep": 294,
+     "video_id": "K1_aCaxUDCc",
+     "series": "KDRAMA",
+     "slot": "16:30",
+     "published": "2026-11-29",
+     "views": 9,
+     "stayed_pct": 37.5,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "K-drama ki BIMAARI: Second Lead Syndrome 💔😭🐸"
+    },
+    {
+     "ep": 306,
+     "video_id": "AlUcquJxGNQ",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-11-29",
+     "views": 5,
+     "stayed_pct": 16.7,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'MOM' = body... Hindi 'MOM' = wax! 🕯️😂🐸"
+    }
+   ]
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
- "_why": "2026-11-23 weekly review (YouTube views, eps published 11-16..11-22): KR culture-shock 'Korea mein X?!' won — ep276 kainchi 550 views/7 likes, ep477 lift CLOSE 476, ep273 kimchi fridge 230 (avg 419); SAME Korean=Tamil/Hindi ep473 318, ep17 285, ep275 209 (avg 271); LEARN slipped this week (ep40 81, ep274 123, ep278 39 — ep12 still all-time best 1.2k); QUIZ ep277 34, KDRAMA ep285 12 (new); DESI ep43 187, VS ep18 204, IN ep42 111, FOOD ep41 35. So KR+SAME are tier A, LEARN+QUIZ tier B, KDRAMA/IN tier C, FOOD/DESI/VS/KODAI last. Slot: 01:00 no longer dead (ep276 550, ep473 318; avg 01:00 ~214 vs 16:30 247 vs 22:00 307). Retention warning: fresh eps (>=273) only 15-28% stayed vs 35-54% for ep10-17.",
+ "_why": "2026-11-30 weekly review (YouTube views, 21 eps published 11-23..11-29): winners were Korean words with a REAL desi meaning-equivalent, esp. family/relationship words — ep292 LEARN 언니=DIDI/AKKA 743 views/42% stayed/6 likes, ep280 SAME PPANG=PAV (same Portuguese origin) 587/40%/+2 subs, ep284 KR 이모=MAUSI 410/4 likes; also ep304 KR photo 'KIMCHI~' 320, ep282 QUIZ 쓰다=4 meanings 286. Losers: SAME sound-alike puns (PARI=makkhi 27, GI=ghee 27, MACHA 42, AI=aai 50, DAK=daak 52, MOM=wax 5) — SAME avg 116 (8 eps) vs LEARN 396 (2), KR 205 (5), QUIZ 163 (2), KDRAMA 23 (2). So LEARN moves to tier A with KR, SAME drops to B with QUIZ; boost family/relationship words (aunty/didi/unni/oppa/noona/hyung). Slot: 16:30 best this week (avg 229, 290 excl. 11-28/29) vs 22:00 137 and 01:00 113 — slot effect is noisy (driven by single hits), no slot change.",
  "tiers": {
   "A": [
    "KR",
-   "SAME"
+   "LEARN"
   ],
   "B": [
-   "LEARN",
+   "SAME",
    "QUIZ"
   ],
   "C": [
@@ -22,10 +22,18 @@
  },
  "pattern": "AABABAC",
  "boost": [
+  "aunty",
+  "didi",
+  "mausi",
+  "unni",
+  "eonni",
+  "oppa",
+  "noona",
+  "hyung",
   "ppalli",
   "khana"
  ],
- "_boost": "ids/titles containing these go first inside their tier (Korean=Tamil words: ep14 was the IG best, 15 likes)",
+ "_boost": "media filenames containing these go first inside their tier (2026-11-30: family/relationship words won — 언니=DIDI 743, 이모=MAUSI 410; kept ppalli/khana from 11-23)",
  "_why_prev": "2026-11-19 (SY: '조회수/도달 보고 반응 좋은 컨텐츠 우선 예약'). YouTube lifetime views: ep12 LEARN '밥 먹었어=khana khaya' 1.2k (54% stayed), ep16 '빨리빨리 vs Indian 5 minute' 819 (54%), ep10 KR sebae 628, ep14 SAME Korean=Tamil 463 (48%; IG best 15 likes), ep11 KR 418, ep17 SAME bada 261. Losers: VS skits without a Korean word (ep18 shoes 68, ep15 dinner 28), DESI self-test ep13 34, FOOD ep41 32. Winning thread = ONE Korean word/phrase in the hook tied to a desi equivalent. Pattern raised to AAAAB, FOOD moved to tier C. Slot note: 01:00 KST eps (40/41/42) got 81/32/5 vs 22:00 eps 819/261/68 — watch next week.",
  "boost_prev": [
   "tamil",
@@ -35,5 +43,10 @@
  ],
  "fresh_from": 273,
  "_fresh": "eps >= 273 were written after the 11/16 review with the winning short hooks; inside a tier they air before older specs",
- "_why_prev2": "Weekly review 2026-11-16 (SY: '반응 좋은거 위주로'). Short Korea culture-shock (KR) and Korean word hooks (LEARN/QUIZ/SAME, esp. Korean=Tamil/Hindi) won: ep12 1233 views, ep10 624, ep11 418, ep14 236 + 15 IG likes. DESI self-tests (ep13 32), VS skits, KODAI, long format lost. Update after each weekly review."
+ "_why_prev2": "Weekly review 2026-11-16 (SY: '반응 좋은거 위주로'). Short Korea culture-shock (KR) and Korean word hooks (LEARN/QUIZ/SAME, esp. Korean=Tamil/Hindi) won: ep12 1233 views, ep10 624, ep11 418, ep14 236 + 15 IG likes. DESI self-tests (ep13 32), VS skits, KODAI, long format lost. Update after each weekly review.",
+ "_why_prev3": "2026-11-23 weekly review (YouTube views, eps published 11-16..11-22): KR culture-shock 'Korea mein X?!' won — ep276 kainchi 550 views/7 likes, ep477 lift CLOSE 476, ep273 kimchi fridge 230 (avg 419); SAME Korean=Tamil/Hindi ep473 318, ep17 285, ep275 209 (avg 271); LEARN slipped this week (ep40 81, ep274 123, ep278 39 — ep12 still all-time best 1.2k); QUIZ ep277 34, KDRAMA ep285 12 (new); DESI ep43 187, VS ep18 204, IN ep42 111, FOOD ep41 35. So KR+SAME are tier A, LEARN+QUIZ tier B, KDRAMA/IN tier C, FOOD/DESI/VS/KODAI last. Slot: 01:00 no longer dead (ep276 550, ep473 318; avg 01:00 ~214 vs 16:30 247 vs 22:00 307). Retention warning: fresh eps (>=273) only 15-28% stayed vs 35-54% for ep10-17.",
+ "boost_prev2": [
+  "ppalli",
+  "khana"
+ ]
 }
