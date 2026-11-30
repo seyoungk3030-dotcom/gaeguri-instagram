@@ -634,12 +634,7 @@
   "status": "scheduled",
   "series": "QUIZ",
   "time": "01:00",
-  "video_id": "gHyp3PneccU",
-  "resched": true,
-  "resched_from": [
-   "2026-12-05",
-   "22:00"
-  ]
+  "video_id": "gHyp3PneccU"
  },
  {
   "ep": 327,
@@ -832,12 +827,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "22:00",
-  "video_id": "CQOQpoLfX60",
-  "resched": true,
-  "resched_from": [
-   "2026-12-04",
-   "22:00"
-  ]
+  "video_id": "CQOQpoLfX60"
  },
  {
   "ep": 346,
