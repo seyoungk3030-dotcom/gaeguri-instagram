@@ -932,12 +932,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "01:00",
-  "video_id": "yreYL4fh2Nk",
-  "resched": true,
-  "resched_from": [
-   "2026-12-10",
-   "22:00"
-  ]
+  "video_id": "yreYL4fh2Nk"
  },
  {
   "ep": 349,
@@ -1133,12 +1128,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "16:30",
-  "video_id": "EZA-Qt_Kaek",
-  "resched": true,
-  "resched_from": [
-   "2026-12-11",
-   "16:30"
-  ]
+  "video_id": "EZA-Qt_Kaek"
  },
  {
   "ep": 374,
