@@ -1076,12 +1076,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "01:00",
-  "video_id": "fSJx64Bk0a0",
-  "resched": true,
-  "resched_from": [
-   "2026-12-14",
-   "22:00"
-  ]
+  "video_id": "fSJx64Bk0a0"
  },
  {
   "ep": 357,
