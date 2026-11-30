@@ -78,3 +78,7 @@ Note 2026-11-27 (resched fully in JS, verified on 12 moves + reload read-back): 
 `ytcp-datetime-picker`'s `#datepicker-trigger`, take the visible `input.tp-yt-paper-input` whose value matches `YYYY. ` , set its
 value with the native HTMLInputElement value setter + `input` event + `keydown` Enter, then click the picker's time `input` and
 click the `tp-yt-paper-item` with the label. Assert picker date/time, then #save-button -> #save. No coordinate clicks needed.
+
+Note 2026-11-30: the calendar's date input is position:fixed, so `offsetParent` is null — test visibility with
+`e.getClientRects().length>0` instead. One resched = browser_batch [navigate, JS set+save, navigate, JS read-back] (~25 s);
+a batch has a 50 s total deadline, so put only ONE video per batch.
