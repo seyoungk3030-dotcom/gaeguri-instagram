@@ -1054,12 +1054,7 @@
   "status": "scheduled",
   "series": "QUIZ",
   "time": "22:00",
-  "video_id": "A3hD2wqwO5U",
-  "resched": true,
-  "resched_from": [
-   "2026-12-19",
-   "22:00"
-  ]
+  "video_id": "A3hD2wqwO5U"
  },
  {
   "ep": 371,
@@ -1095,12 +1090,7 @@
   "status": "scheduled",
   "series": "LEARN",
   "time": "22:00",
-  "video_id": "yC6_-f0bkK4",
-  "resched": true,
-  "resched_from": [
-   "2026-12-28",
-   "16:30"
-  ]
+  "video_id": "yC6_-f0bkK4"
  },
  {
   "ep": 375,
@@ -1440,12 +1430,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "01:00",
-  "video_id": "HDTtpitagQ0",
-  "resched": true,
-  "resched_from": [
-   "2026-12-17",
-   "01:00"
-  ]
+  "video_id": "HDTtpitagQ0"
  },
  {
   "ep": 407,
