@@ -1126,12 +1126,7 @@
   "status": "scheduled",
   "series": "LEARN",
   "time": "22:00",
-  "video_id": "A_hYpCEbWMQ",
-  "resched": true,
-  "resched_from": [
-   "2026-12-29",
-   "01:00"
-  ]
+  "video_id": "A_hYpCEbWMQ"
  },
  {
   "ep": 364,
@@ -1160,12 +1155,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "16:30",
-  "video_id": "q4-RKgo_VXE",
-  "resched": true,
-  "resched_from": [
-   "2026-12-17",
-   "22:00"
-  ]
+  "video_id": "q4-RKgo_VXE"
  },
  {
   "ep": 365,
@@ -1521,12 +1511,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "16:30",
-  "video_id": "qNabvJ7JOk8",
-  "resched": true,
-  "resched_from": [
-   "2026-12-18",
-   "16:30"
-  ]
+  "video_id": "qNabvJ7JOk8"
  },
  {
   "ep": 416,
