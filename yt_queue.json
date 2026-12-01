@@ -1138,12 +1138,7 @@
   "status": "scheduled",
   "series": "QUIZ",
   "time": "01:00",
-  "video_id": "fSea5HfuUoU",
-  "resched": true,
-  "resched_from": [
-   "2026-12-26",
-   "01:00"
-  ]
+  "video_id": "fSea5HfuUoU"
  },
  {
   "ep": 382,
@@ -1202,12 +1197,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "22:00",
-  "video_id": "QwUS5SfJgFQ",
-  "resched": true,
-  "resched_from": [
-   "2026-12-18",
-   "22:00"
-  ]
+  "video_id": "QwUS5SfJgFQ"
  },
  {
   "ep": 388,
