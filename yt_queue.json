@@ -1006,12 +1006,7 @@
   "status": "scheduled",
   "series": "LEARN",
   "time": "16:30",
-  "video_id": "O7ftRxa_cxI",
-  "resched": true,
-  "resched_from": [
-   "2026-12-24",
-   "16:30"
-  ]
+  "video_id": "O7ftRxa_cxI"
  },
  {
   "ep": 361,
