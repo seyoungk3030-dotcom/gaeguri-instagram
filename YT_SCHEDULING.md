@@ -82,3 +82,12 @@ click the `tp-yt-paper-item` with the label. Assert picker date/time, then #save
 Note 2026-11-30: the calendar's date input is position:fixed, so `offsetParent` is null — test visibility with
 `e.getClientRects().length>0` instead. One resched = browser_batch [navigate, JS set+save, navigate, JS read-back] (~25 s);
 a batch has a 50 s total deadline, so put only ONE video per batch.
+
+Note 2026-12-01: when the browser pane is not on screen, Studio overlays (예약됨 dialog, calendar, time list) do not render
+until a screenshot is taken, so `getClientRects()` returns 0 and the calendar Enter is ignored. Fix: put a
+`screenshot` (scale 0.1) between each JS step in the batch (open dialog -> screenshot -> #datepicker-trigger ->
+screenshot -> set date + click time input -> screenshot -> click time item + save), and do NOT filter by visibility.
+Also wrap every javascript_exec in `await (async()=>{...})()`: top-level `const` persists between calls on the same page
+and a second call then fails with a bare "Uncaught" (redeclaration). Upload: the 고급 설정 toggle is
+`ytcp-button#toggle-button` (aria-label "고급 설정 표시"); its innerText is empty. Subtitles: after 수동 자막 추가 the editor
+may need ~7 s; if the file input is missing click 파일 업로드 again.
