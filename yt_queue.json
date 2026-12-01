@@ -1317,12 +1317,7 @@
   "status": "scheduled",
   "time": "01:00",
   "series": "KR",
-  "video_id": "IHNRViL_IFA",
-  "resched": true,
-  "resched_from": [
-   "2026-12-22",
-   "16:30"
-  ]
+  "video_id": "IHNRViL_IFA"
  },
  {
   "ep": 378,
@@ -1766,12 +1761,7 @@
   "status": "scheduled",
   "time": "01:00",
   "series": "SAME",
-  "video_id": "3c7YcG3yxS8",
-  "resched": true,
-  "resched_from": [
-   "2026-12-23",
-   "01:00"
-  ]
+  "video_id": "3c7YcG3yxS8"
  },
  {
   "ep": 438,
