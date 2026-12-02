@@ -91,3 +91,9 @@ Also wrap every javascript_exec in `await (async()=>{...})()`: top-level `const`
 and a second call then fails with a bare "Uncaught" (redeclaration). Upload: the 고급 설정 toggle is
 `ytcp-button#toggle-button` (aria-label "고급 설정 표시"); its innerText is empty. Subtitles: after 수동 자막 추가 the editor
 may need ~7 s; if the file input is missing click 파일 업로드 again.
+
+Note 2026-12-02 (12 items, all JS): title/desc can be read in the page from raw yt_queue.json (fetch, find ep) instead of
+embedding strings. After #done-button wait ~8 s before navigating away: the dialog may still say "동영상 처리 중" while the
+file is uploading (navigating then risks an incomplete upload); it can also be titled "게시된 동영상" although the video is
+scheduled — trust the edit page (공개 상태 예약됨 + picker date/time). Subtitles: one batch works — JS click the button whose
+innerText is '언어 추가', screenshot, JS click tp-yt-paper-item '타밀어', then (437,482) / wait 7 / (120,160) / inject / 게시 (700,62).
