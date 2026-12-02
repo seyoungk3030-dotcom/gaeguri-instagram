@@ -1542,12 +1542,7 @@
   "status": "scheduled",
   "time": "16:30",
   "series": "KR",
-  "video_id": "VGGEH12KbOA",
-  "resched": true,
-  "resched_from": [
-   "2026-12-28",
-   "22:00"
-  ]
+  "video_id": "VGGEH12KbOA"
  },
  {
   "ep": 390,
@@ -1571,12 +1566,7 @@
   "status": "scheduled",
   "time": "01:00",
   "series": "KR",
-  "video_id": "xUBMtZciy5k",
-  "resched": true,
-  "resched_from": [
-   "2026-12-29",
-   "16:30"
-  ]
+  "video_id": "xUBMtZciy5k"
  },
  {
   "ep": 395,
