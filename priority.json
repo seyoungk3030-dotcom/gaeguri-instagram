@@ -48,5 +48,7 @@
  "boost_prev2": [
   "ppalli",
   "khana"
- ]
+ ],
+ "keep_scheduled": true,
+ "_keep": "2026-12-04: true = scheduled videos keep valid slots (few Studio moves); false = full reshuffle"
 }

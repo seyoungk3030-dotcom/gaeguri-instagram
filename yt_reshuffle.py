@@ -14,10 +14,11 @@ now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).replace(tzinfo=None)
 LOCK = now + dt.timedelta(hours=36)
 def when(d, t): return dt.datetime.fromisoformat(f'{d}T{t}')
 THREE = dt.date(2026, 11, 20)  # SY 2026-11-19: "하루에 3개씩" -> 01:00, 16:30, 22:00 KST every day from 11/20
+TWO = dt.date(2026, 12, 6)     # SY 2026-12-04: back to 2 a day (16:30 + 22:00); the 01:00 slot was weakest 2 weeks running
 def slots():
     d = dt.date(2026, 11, 16)
     while True:
-        if d >= THREE or TEST[0] <= d - dt.timedelta(days=1) <= TEST[1]: yield (d.isoformat(), '01:00')
+        if d < TWO and (d >= THREE or TEST[0] <= d - dt.timedelta(days=1) <= TEST[1]): yield (d.isoformat(), '01:00')
         if d >= THREE: yield (d.isoformat(), '16:30')
         yield (d.isoformat(), '22:00')
         d += dt.timedelta(days=1)
@@ -41,6 +42,13 @@ cfg = json.load(open('priority.json')); tier_of = {s: t for t, ss in cfg['tiers'
 boost = [b.lower() for b in cfg.get('boost', [])]; fresh = cfg.get('fresh_from', 0); pat = cfg['pattern']
 pools = {t: [] for t in names + ['_']}
 rest = [x for x in movable if x['series'] != 'FEST']
+# keep_scheduled (priority.json, default true; set 2026-12-04 when going back to 2 a day): a scheduled video keeps its current
+# target slot if that slot still exists, so only videos on dropped 01:00 slots (plus pending ones) get new slots. This keeps
+# Studio moves small. Set "keep_scheduled": false for a full priority reshuffle of everything.
+def valid(d, t): return not (t == '01:00' and dt.date.fromisoformat(d) >= TWO) and when(d, t) > LOCK
+if cfg.get('keep_scheduled', True):
+    for x in [x for x in rest if x['status'] == 'scheduled' and valid(x['date'], x['time']) and (x['date'], x['time']) not in taken]:
+        x['_new'] = (x['date'], x['time']); taken.add(x['_new']); rest.remove(x)
 for x in sorted(rest, key=lambda x: (not any(b in x.get('media', '').lower() for b in boost), x['ep'] < fresh, x['ep'])):
     pools[tier_of.get(x['series'], '_')].append(x)
 left = len(rest)

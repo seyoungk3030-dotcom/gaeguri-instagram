@@ -5,8 +5,8 @@ Video + subtitle files are public at `https://raw.githubusercontent.com/seyoungk
 The built-in browser (mcp__remote-devices__Claude_Browser__*) is signed in to YouTube Studio for channel UCSRpEJb17BwqbM6RAPizHJg.
 It has NO file_upload tool: inject the file with JavaScript (fetch from raw.githubusercontent -> File -> DataTransfer -> input.files).
 
-Step 0: run `python3 yt_plan.py` (re-orders ALL unpublished entries by priority, see step 0c; assigns `date` + `time` to pending entries: 22:00 daily, plus a 01:00 KST second slot during the
-2026-11-16..29 test; FEST episodes keep their date) and commit yt_queue.json if it changed.
+Step 0: run `python3 yt_plan.py` (orders unpublished entries by priority.json and assigns `date` + `time`. Slots: since 2026-12-06
+ TWO a day, 16:30 and 22:00 KST (SY 12/04; the 01:00 slot ran 11/17-12/06). Scheduled videos keep their slot unless it was a dropped 01:00 slot; FEST episodes keep their date) and commit yt_queue.json if it changed.
 
 Note 2026-11-23: yt_reshuffle.py now anchors the priority pattern to the absolute slot index (PHASE const), so runs no longer
 shift the whole queue by one slot each time the 36 h lock advances; the resched backlog is now real re-prioritisation only.
