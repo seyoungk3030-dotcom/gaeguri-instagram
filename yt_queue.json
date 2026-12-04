@@ -1954,12 +1954,7 @@
   "status": "scheduled",
   "series": "KDRAMA",
   "time": "16:30",
-  "video_id": "nNIvW9ikTd0",
-  "resched": true,
-  "resched_from": [
-   "2026-12-18",
-   "01:00"
-  ]
+  "video_id": "nNIvW9ikTd0"
  },
  {
   "ep": 354,
@@ -2007,12 +2002,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "16:30",
-  "video_id": "HED--VGQq50",
-  "resched": true,
-  "resched_from": [
-   "2026-12-16",
-   "01:00"
-  ]
+  "video_id": "HED--VGQq50"
  },
  {
   "ep": 364,
@@ -2070,12 +2060,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "16:30",
-  "video_id": "fSJx64Bk0a0",
-  "resched": true,
-  "resched_from": [
-   "2026-12-17",
-   "01:00"
-  ]
+  "video_id": "fSJx64Bk0a0"
  },
  {
   "ep": 384,
