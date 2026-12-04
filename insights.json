@@ -1,232 +1,528 @@
 {
- "at": "2026-12-03T10:41+09:00",
+ "at": "2026-12-04T12:56+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 6,
-  "media_count": 39
+  "media_count": 40
  },
  "posts": [
   {
    "id": "2026-11-03-ep03-ne-yes",
    "comments_count": 0,
    "like_count": 1,
-   "insights": "no permission"
+   "reach": 114,
+   "views": 118,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1551,
+   "ig_reels_video_view_total_time": 173741
   },
   {
    "id": "2026-11-04-ep04-maggi-ramyeon",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 44,
+   "views": 46,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1952,
+   "ig_reels_video_view_total_time": 85929
   },
   {
    "id": "2026-11-05-ep05-didi-oppa",
    "comments_count": 0,
    "like_count": 5,
-   "insights": "no permission"
+   "reach": 316,
+   "views": 393,
+   "likes": 5,
+   "comments": 0,
+   "shares": 5,
+   "saved": 2,
+   "total_interactions": 13,
+   "ig_reels_avg_watch_time": 9939,
+   "ig_reels_video_view_total_time": 3488741
   },
   {
    "id": "2026-11-06-card-ep03",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
   },
   {
    "id": "2026-11-06-ep06-diwali-chuseok",
    "comments_count": 0,
    "like_count": 2,
-   "insights": "no permission"
+   "reach": 99,
+   "views": 101,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 3927,
+   "ig_reels_video_view_total_time": 388846
   },
   {
    "id": "2026-11-07-card-ep06",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
   },
   {
    "id": "2026-11-07-ep07-kodai-winter",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 97,
+   "views": 105,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3032,
+   "ig_reels_video_view_total_time": 309345
   },
   {
    "id": "2026-11-08-card-ep04",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
   },
   {
    "id": "2026-11-08-ep08-wedding",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 114,
+   "views": 116,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3283,
+   "ig_reels_video_view_total_time": 380831
   },
   {
    "id": "2026-11-09-card-ep05",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
   },
   {
    "id": "2026-11-09-ep09-mom",
    "comments_count": 0,
    "like_count": 1,
-   "insights": "no permission"
+   "reach": 101,
+   "views": 102,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1293,
+   "ig_reels_video_view_total_time": 133188
   },
   {
    "id": "2026-11-10-card-ep07",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
   },
   {
    "id": "2026-11-10-ep10-sebae",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 195,
+   "views": 245,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7131,
+   "ig_reels_video_view_total_time": 1454776
   },
   {
    "id": "2026-11-11-card-ep08",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 1,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
   },
   {
    "id": "2026-11-11-ep11-age",
    "comments_count": 0,
    "like_count": 2,
-   "insights": "no permission"
+   "reach": 183,
+   "views": 205,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 4553,
+   "ig_reels_video_view_total_time": 855985
   },
   {
    "id": "2026-11-12-card-ep09",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 1,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
   },
   {
    "id": "2026-11-12-ep12-bap",
    "comments_count": 0,
    "like_count": 2,
-   "insights": "no permission"
+   "reach": 170,
+   "views": 192,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 10150,
+   "ig_reels_video_view_total_time": 1745898
   },
   {
    "id": "2026-11-13-ep13-desi-test",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 191,
+   "views": 209,
+   "likes": 0,
+   "comments": 0,
+   "shares": 4,
+   "saved": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 3574,
+   "ig_reels_video_view_total_time": 711286
   },
   {
    "id": "2026-11-14-ep14-korean-tamil",
    "comments_count": 0,
    "like_count": 16,
-   "insights": "no permission"
+   "reach": 2011,
+   "views": 2406,
+   "likes": 16,
+   "comments": 0,
+   "shares": 5,
+   "saved": 9,
+   "total_interactions": 30,
+   "ig_reels_avg_watch_time": 7557,
+   "ig_reels_video_view_total_time": 15720330
   },
   {
    "id": "2026-11-16-ep016-ppalli-vs-5-minute",
    "comments_count": 0,
    "like_count": 2,
-   "insights": "no permission"
+   "reach": 206,
+   "views": 259,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 8658,
+   "ig_reels_video_view_total_time": 1792314
   },
   {
    "id": "2026-11-15-ep15-dinner-time",
    "comments_count": 0,
    "like_count": 1,
-   "insights": "no permission"
+   "reach": 312,
+   "views": 400,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6534,
+   "ig_reels_video_view_total_time": 2123617
   },
   {
    "id": "2026-12-01-ep031-akka-a-moment-ago",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 166,
+   "views": 181,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2993,
+   "ig_reels_video_view_total_time": 496949
   },
   {
    "id": "2027-02-16-ep108-nal-day-tamil-naal",
    "comments_count": 0,
    "like_count": 1,
-   "insights": "no permission"
+   "reach": 165,
+   "views": 192,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5715,
+   "ig_reels_video_view_total_time": 971673
   },
   {
    "id": "2026-11-19-ep019-suneung-day",
    "comments_count": 0,
    "like_count": 2,
-   "insights": "no permission"
+   "reach": 164,
+   "views": 185,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 3884,
+   "ig_reels_video_view_total_time": 652586
   },
   {
    "id": "2028-02-16-ep473-ppalli-fast-tamil-palli-school",
    "comments_count": 0,
    "like_count": 1,
-   "insights": "no permission"
+   "reach": 96,
+   "views": 114,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2918,
+   "ig_reels_video_view_total_time": 297710
   },
   {
    "id": "2028-02-20-ep477-korea-lift-close-button-ppalli",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 101,
+   "views": 109,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3504,
+   "ig_reels_video_view_total_time": 346938
   },
   {
    "id": "2027-07-31-ep273-kimchi-fridge-vs-barni",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 91,
+   "views": 111,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 49709,
+   "ig_reels_video_view_total_time": 4821869
   },
   {
    "id": "2027-08-01-ep274-chingu-friendship-day-learn",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 82,
+   "views": 102,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3482,
+   "ig_reels_video_view_total_time": 285565
   },
   {
    "id": "2027-08-02-ep275-nai-age-tamil-naai",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 117,
+   "views": 137,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3764,
+   "ig_reels_video_view_total_time": 444209
   },
   {
    "id": "2027-08-03-ep276-scissors-at-the-table",
    "comments_count": 0,
    "like_count": 1,
-   "insights": "no permission"
+   "reach": 99,
+   "views": 117,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5718,
+   "ig_reels_video_view_total_time": 583284
   },
   {
    "id": "2027-08-04-ep277-gaeguri-means-frog-quiz",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 46,
+   "views": 56,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2225,
+   "ig_reels_video_view_total_time": 104606
   },
   {
    "id": "2027-08-07-ep280-ppang-pav-portugal",
    "comments_count": 0,
    "like_count": 1,
-   "insights": "no permission"
+   "reach": 97,
+   "views": 111,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4614,
+   "ig_reels_video_view_total_time": 452172
   },
   {
    "id": "2026-11-28-ep028-kimjang-season",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 99,
+   "views": 117,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4397,
+   "ig_reels_video_view_total_time": 457327
   },
   {
    "id": "2027-08-05-ep278-sugohasyeotseumnida-learn",
    "comments_count": 0,
    "like_count": 2,
-   "insights": "no permission"
+   "reach": 92,
+   "views": 103,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2920,
+   "ig_reels_video_view_total_time": 280366
   },
   {
    "id": "2027-08-08-ep281-table-call-bell-vs-bhaiya",
    "comments_count": 0,
    "like_count": 3,
-   "insights": "no permission"
+   "reach": 103,
+   "views": 119,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 4157,
+   "ig_reels_video_view_total_time": 440697
   },
   {
    "id": "2027-08-11-ep284-imo-aunty-culture",
    "comments_count": 0,
    "like_count": 2,
-   "insights": "no permission"
+   "reach": 99,
+   "views": 109,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 3573,
+   "ig_reels_video_view_total_time": 360968
   },
   {
    "id": "2027-08-19-ep292-eonni-akka-didi-learn",
    "comments_count": 0,
    "like_count": 0,
-   "insights": "no permission"
+   "reach": 96,
+   "views": 112,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4078,
+   "ig_reels_video_view_total_time": 391558
+  },
+  {
+   "id": "2027-08-09-ep282-sseuda-four-meanings-quiz",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 37,
+   "views": 44,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3188,
+   "ig_reels_video_view_total_time": 117983
   }
  ]
 }
