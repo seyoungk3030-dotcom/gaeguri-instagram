@@ -1971,12 +1971,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "22:00",
-  "video_id": "yreYL4fh2Nk",
-  "resched": true,
-  "resched_from": [
-   "2026-12-13",
-   "01:00"
-  ]
+  "video_id": "yreYL4fh2Nk"
  },
  {
   "ep": 358,
@@ -1988,12 +1983,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "16:30",
-  "video_id": "rHohPLPw5tQ",
-  "resched": true,
-  "resched_from": [
-   "2026-12-14",
-   "01:00"
-  ]
+  "video_id": "rHohPLPw5tQ"
  },
  {
   "ep": 344,
@@ -2005,12 +1995,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "22:00",
-  "video_id": "EtpoYYjpJGk",
-  "resched": true,
-  "resched_from": [
-   "2026-12-15",
-   "01:00"
-  ]
+  "video_id": "EtpoYYjpJGk"
  },
  {
   "ep": 366,
