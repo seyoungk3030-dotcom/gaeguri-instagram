@@ -1,9 +1,9 @@
 {
- "at": "2026-12-04T12:56+09:00",
+ "at": "2026-12-05T20:32+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 6,
-  "media_count": 40
+  "media_count": 41
  },
  "posts": [
   {
@@ -249,14 +249,14 @@
    "comments_count": 0,
    "like_count": 16,
    "reach": 2011,
-   "views": 2406,
+   "views": 2407,
    "likes": 16,
    "comments": 0,
    "shares": 5,
    "saved": 9,
    "total_interactions": 30,
-   "ig_reels_avg_watch_time": 7557,
-   "ig_reels_video_view_total_time": 15720330
+   "ig_reels_avg_watch_time": 7554,
+   "ig_reels_video_view_total_time": 15728996
   },
   {
    "id": "2026-11-16-ep016-ppalli-vs-5-minute",
@@ -445,14 +445,14 @@
    "comments_count": 0,
    "like_count": 0,
    "reach": 99,
-   "views": 117,
+   "views": 118,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4397,
-   "ig_reels_video_view_total_time": 457327
+   "ig_reels_avg_watch_time": 4360,
+   "ig_reels_video_view_total_time": 457801
   },
   {
    "id": "2027-08-05-ep278-sugohasyeotseumnida-learn",
@@ -499,30 +499,44 @@
   {
    "id": "2027-08-19-ep292-eonni-akka-didi-learn",
    "comments_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "reach": 96,
-   "views": 112,
-   "likes": 0,
+   "views": 113,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4078,
-   "ig_reels_video_view_total_time": 391558
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4089,
+   "ig_reels_video_view_total_time": 396705
   },
   {
    "id": "2027-08-09-ep282-sseuda-four-meanings-quiz",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 37,
-   "views": 44,
+   "reach": 50,
+   "views": 58,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3188,
-   "ig_reels_video_view_total_time": 117983
+   "ig_reels_avg_watch_time": 3085,
+   "ig_reels_video_view_total_time": 154253
+  },
+  {
+   "id": "2027-09-28-ep332-eomeo-aunty-haaye-learn",
+   "comments_count": 0,
+   "like_count": 2,
+   "reach": 104,
+   "views": 126,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 6017,
+   "ig_reels_video_view_total_time": 625863
   }
  ]
 }
