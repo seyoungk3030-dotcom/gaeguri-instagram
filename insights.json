@@ -1,9 +1,9 @@
 {
- "at": "2026-12-05T20:32+09:00",
+ "at": "2026-12-06T20:27+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 6,
-  "media_count": 41
+  "media_count": 42
  },
  "posts": [
   {
@@ -255,8 +255,8 @@
    "shares": 5,
    "saved": 9,
    "total_interactions": 30,
-   "ig_reels_avg_watch_time": 7554,
-   "ig_reels_video_view_total_time": 15728996
+   "ig_reels_avg_watch_time": 7552,
+   "ig_reels_video_view_total_time": 15730977
   },
   {
    "id": "2026-11-16-ep016-ppalli-vs-5-minute",
@@ -528,15 +528,29 @@
    "id": "2027-09-28-ep332-eomeo-aunty-haaye-learn",
    "comments_count": 0,
    "like_count": 2,
-   "reach": 104,
-   "views": 126,
+   "reach": 105,
+   "views": 127,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6017,
-   "ig_reels_video_view_total_time": 625863
+   "ig_reels_avg_watch_time": 5975,
+   "ig_reels_video_view_total_time": 627450
+  },
+  {
+   "id": "2027-08-10-ep283-pari-fly-fairy-paris",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 115,
+   "views": 130,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6505,
+   "ig_reels_video_view_total_time": 787162
   }
  ]
 }
