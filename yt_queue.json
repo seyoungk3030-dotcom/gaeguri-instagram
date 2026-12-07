@@ -2079,12 +2079,7 @@
   "status": "scheduled",
   "series": "QUIZ",
   "time": "16:30",
-  "video_id": "Fv2hUGI-XeY",
-  "resched": true,
-  "resched_from": [
-   "2026-12-22",
-   "01:00"
-  ]
+  "video_id": "Fv2hUGI-XeY"
  },
  {
   "ep": 111,
@@ -2125,12 +2120,7 @@
   "status": "scheduled",
   "series": "LEARN",
   "time": "22:00",
-  "video_id": "ct6yQtetHDA",
-  "resched": true,
-  "resched_from": [
-   "2026-12-21",
-   "01:00"
-  ]
+  "video_id": "ct6yQtetHDA"
  },
  {
   "ep": 484,
