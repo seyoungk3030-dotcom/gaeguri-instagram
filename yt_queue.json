@@ -2295,12 +2295,7 @@
   "status": "scheduled",
   "video_id": "OmdVJLeQwFU",
   "time": "16:30",
-  "series": "IN",
-  "resched": true,
-  "resched_from": [
-   "2027-01-08",
-   "01:00"
-  ]
+  "series": "IN"
  },
  {
   "ep": 69,
@@ -2532,12 +2527,7 @@
   "status": "scheduled",
   "time": "16:30",
   "series": "LEARN",
-  "video_id": "fgKlkzpgwcA",
-  "resched": true,
-  "resched_from": [
-   "2027-01-10",
-   "01:00"
-  ]
+  "video_id": "fgKlkzpgwcA"
  },
  {
   "ep": 402,
@@ -2561,12 +2551,7 @@
   "status": "scheduled",
   "time": "16:30",
   "series": "LEARN",
-  "video_id": "mp20YeiBhng",
-  "resched": true,
-  "resched_from": [
-   "2027-01-11",
-   "01:00"
-  ]
+  "video_id": "mp20YeiBhng"
  },
  {
   "ep": 409,
@@ -2578,12 +2563,7 @@
   "status": "scheduled",
   "time": "22:00",
   "series": "SAME",
-  "video_id": "lRxVyBctUXc",
-  "resched": true,
-  "resched_from": [
-   "2027-01-09",
-   "01:00"
-  ]
+  "video_id": "lRxVyBctUXc"
  },
  {
   "ep": 466,
