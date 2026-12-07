@@ -1,5 +1,5 @@
 {
- "_why": "2026-11-30 weekly review (YouTube views, 21 eps published 11-23..11-29): winners were Korean words with a REAL desi meaning-equivalent, esp. family/relationship words — ep292 LEARN 언니=DIDI/AKKA 743 views/42% stayed/6 likes, ep280 SAME PPANG=PAV (same Portuguese origin) 587/40%/+2 subs, ep284 KR 이모=MAUSI 410/4 likes; also ep304 KR photo 'KIMCHI~' 320, ep282 QUIZ 쓰다=4 meanings 286. Losers: SAME sound-alike puns (PARI=makkhi 27, GI=ghee 27, MACHA 42, AI=aai 50, DAK=daak 52, MOM=wax 5) — SAME avg 116 (8 eps) vs LEARN 396 (2), KR 205 (5), QUIZ 163 (2), KDRAMA 23 (2). So LEARN moves to tier A with KR, SAME drops to B with QUIZ; boost family/relationship words (aunty/didi/unni/oppa/noona/hyung). Slot: 16:30 best this week (avg 229, 290 excl. 11-28/29) vs 22:00 137 and 01:00 113 — slot effect is noisy (driven by single hits), no slot change.",
+ "_why": "2026-12-07 weekly review (YouTube since-publish views, 42 eps published 11-23..12-06; this week 11-30..12-06: 21 eps 6283 views avg 299 vs prior week now 3473 avg 165). LEARN is the clear #1: 14d avg 427 (n=8), this week 437 — ep313 MOLLA=PATA NAHI 950/+1 sub, ep327 GWICHANA=AALAS 866/8 likes, ep320 DWAESSEO=REHNE DE 633/+1 sub, ep292 언니=DIDI 747. Winning hook = everyday mood/attitude phrase with an exact desi equivalent (molla/gwichana/dwaesseo avg 816). KR culture-shock 2nd: 14d avg 303 (ep331 hanbok free entry 906, ep324 MBTI 747). SAME: real-meaning matches win (ep323 NAEIL=NAALAI 642, ep280 PPANG=PAV 588) but sound-alike puns with a different meaning keep failing (9 eps avg 57). QUIZ 14d avg 118 (median 41), IN 140 (n=3, median 142), KDRAMA dead (5 eps all under 40). Changes: pattern AABAAC (A share 4/7 -> 4/6), QUIZ down to C and IN up to B, KDRAMA to D; boost adds attitude phrases (chalta-hai, theek-thaak, kya-kar-sakte, baad-mein, bored, jollyeo, akkapda) and SAME meaning-matches (tamil-pul, tamil-pal, ari-know, tamil-naal, nee-you). Slot (14d, 14 eps each): 16:30 avg 243 / 22:00 241 / 01:00 213; medians 110/150/45 — no slot change. keep_scheduled stays true.",
  "tiers": {
   "A": [
    "KR",
@@ -7,33 +7,42 @@
   ],
   "B": [
    "SAME",
-   "QUIZ"
-  ],
-  "C": [
-   "KDRAMA",
    "IN"
   ],
+  "C": [
+   "QUIZ",
+   "FOOD"
+  ],
   "D": [
-   "FOOD",
+   "KDRAMA",
    "DESI",
    "VS",
    "KODAI"
   ]
  },
- "pattern": "AABABAC",
+ "pattern": "AABAAC",
  "boost": [
+  "chalta-hai",
+  "theek-thaak",
+  "kya-kar-sakte",
+  "baad-mein",
+  "bored",
+  "jollyeo",
+  "akkapda",
+  "tamil-pul",
+  "tamil-pal",
+  "ari-know",
+  "tamil-naal",
+  "nee-you",
   "aunty",
   "didi",
   "mausi",
   "unni",
   "eonni",
-  "oppa",
-  "noona",
-  "hyung",
   "ppalli",
   "khana"
  ],
- "_boost": "media filenames containing these go first inside their tier (2026-11-30: family/relationship words won — 언니=DIDI 743, 이모=MAUSI 410; kept ppalli/khana from 11-23)",
+ "_boost": "2026-12-07: attitude-phrase LEARN words (molla 950, gwichana 866, dwaesseo 633) + SAME real-meaning matches (naeil=naalai 642); kept family words (언니 747, 이모 414) and ppalli/khana",
  "_why_prev": "2026-11-19 (SY: '조회수/도달 보고 반응 좋은 컨텐츠 우선 예약'). YouTube lifetime views: ep12 LEARN '밥 먹었어=khana khaya' 1.2k (54% stayed), ep16 '빨리빨리 vs Indian 5 minute' 819 (54%), ep10 KR sebae 628, ep14 SAME Korean=Tamil 463 (48%; IG best 15 likes), ep11 KR 418, ep17 SAME bada 261. Losers: VS skits without a Korean word (ep18 shoes 68, ep15 dinner 28), DESI self-test ep13 34, FOOD ep41 32. Winning thread = ONE Korean word/phrase in the hook tied to a desi equivalent. Pattern raised to AAAAB, FOOD moved to tier C. Slot note: 01:00 KST eps (40/41/42) got 81/32/5 vs 22:00 eps 819/261/68 — watch next week.",
  "boost_prev": [
   "tamil",
@@ -50,5 +59,18 @@
   "khana"
  ],
  "keep_scheduled": true,
- "_keep": "2026-12-04: true = scheduled videos keep valid slots (few Studio moves); false = full reshuffle"
+ "_keep": "2026-12-04: true = scheduled videos keep valid slots (few Studio moves); false = full reshuffle",
+ "_why_prev4": "2026-11-30 weekly review (YouTube views, 21 eps published 11-23..11-29): winners were Korean words with a REAL desi meaning-equivalent, esp. family/relationship words — ep292 LEARN 언니=DIDI/AKKA 743 views/42% stayed/6 likes, ep280 SAME PPANG=PAV (same Portuguese origin) 587/40%/+2 subs, ep284 KR 이모=MAUSI 410/4 likes; also ep304 KR photo 'KIMCHI~' 320, ep282 QUIZ 쓰다=4 meanings 286. Losers: SAME sound-alike puns (PARI=makkhi 27, GI=ghee 27, MACHA 42, AI=aai 50, DAK=daak 52, MOM=wax 5) — SAME avg 116 (8 eps) vs LEARN 396 (2), KR 205 (5), QUIZ 163 (2), KDRAMA 23 (2). So LEARN moves to tier A with KR, SAME drops to B with QUIZ; boost family/relationship words (aunty/didi/unni/oppa/noona/hyung). Slot: 16:30 best this week (avg 229, 290 excl. 11-28/29) vs 22:00 137 and 01:00 113 — slot effect is noisy (driven by single hits), no slot change.",
+ "boost_prev3": [
+  "aunty",
+  "didi",
+  "mausi",
+  "unni",
+  "eonni",
+  "oppa",
+  "noona",
+  "hyung",
+  "ppalli",
+  "khana"
+ ]
 }
