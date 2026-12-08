@@ -2666,12 +2666,7 @@
   "status": "scheduled",
   "series": "KDRAMA",
   "time": "16:30",
-  "video_id": "Vx2r5-ikeT4",
-  "resched": true,
-  "resched_from": [
-   "2027-01-29",
-   "01:00"
-  ]
+  "video_id": "Vx2r5-ikeT4"
  },
  {
   "ep": 493,
@@ -2695,12 +2690,7 @@
   "status": "scheduled",
   "time": "16:30",
   "series": "LEARN",
-  "video_id": "uHz7d940ppE",
-  "resched": true,
-  "resched_from": [
-   "2027-01-24",
-   "01:00"
-  ]
+  "video_id": "uHz7d940ppE"
  },
  {
   "ep": 430,
