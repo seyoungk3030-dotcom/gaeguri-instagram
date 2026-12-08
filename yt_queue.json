@@ -2338,12 +2338,7 @@
   "status": "scheduled",
   "series": "KR",
   "time": "16:30",
-  "video_id": "RuSOwHqGwbg",
-  "resched": true,
-  "resched_from": [
-   "2027-02-17",
-   "16:30"
-  ]
+  "video_id": "RuSOwHqGwbg"
  },
  {
   "ep": 396,
@@ -3151,12 +3146,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "16:30",
-  "video_id": "m6Io4ytxKlE",
-  "resched": true,
-  "resched_from": [
-   "2027-02-14",
-   "01:00"
-  ]
+  "video_id": "m6Io4ytxKlE"
  },
  {
   "ep": 73,
@@ -3282,12 +3272,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "16:30",
-  "video_id": "DgmAmGhessQ",
-  "resched": true,
-  "resched_from": [
-   "2027-02-13",
-   "22:00"
-  ]
+  "video_id": "DgmAmGhessQ"
  },
  {
   "ep": 142,
