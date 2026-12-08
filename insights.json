@@ -1,9 +1,9 @@
 {
- "at": "2026-12-07T21:45+09:00",
+ "at": "2026-12-08T22:58+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 6,
-  "media_count": 42
+  "media_count": 45
  },
  "posts": [
   {
@@ -551,6 +551,48 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6505,
    "ig_reels_video_view_total_time": 787162
+  },
+  {
+   "id": "2027-08-13-ep286-maknae-chhotu-learn",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 100,
+   "views": 124,
+   "likes": 0,
+   "comments": 0,
+   "shares": 48,
+   "saved": 0,
+   "total_interactions": 48,
+   "ig_reels_avg_watch_time": 5802,
+   "ig_reels_video_view_total_time": 626643
+  },
+  {
+   "id": "2026-12-07-ep037-first-snow-vs-first-rain",
+   "comments_count": 0,
+   "like_count": 2,
+   "reach": 165,
+   "views": 185,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 5964,
+   "ig_reels_video_view_total_time": 995989
+  },
+  {
+   "id": "2027-12-08-ep403-jollyeo-sleepy-kadak-chai",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 3,
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1500,
+   "ig_reels_video_view_total_time": 6001
   }
  ]
 }
