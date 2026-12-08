@@ -2575,12 +2575,7 @@
   "status": "scheduled",
   "time": "16:30",
   "series": "KR",
-  "video_id": "D4G5ZXmhgpw",
-  "resched": true,
-  "resched_from": [
-   "2027-01-13",
-   "01:00"
-  ]
+  "video_id": "D4G5ZXmhgpw"
  },
  {
   "ep": 72,
@@ -2609,12 +2604,7 @@
   "status": "scheduled",
   "time": "16:30",
   "series": "KR",
-  "video_id": "4OKdQzPU-M0",
-  "resched": true,
-  "resched_from": [
-   "2027-01-14",
-   "01:00"
-  ]
+  "video_id": "4OKdQzPU-M0"
  },
  {
   "ep": 479,
@@ -2643,12 +2633,7 @@
   "status": "scheduled",
   "time": "16:30",
   "series": "QUIZ",
-  "video_id": "m8zSdAlsTeU",
-  "resched": true,
-  "resched_from": [
-   "2027-01-12",
-   "01:00"
-  ]
+  "video_id": "m8zSdAlsTeU"
  },
  {
   "ep": 483,
