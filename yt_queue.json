@@ -3331,12 +3331,7 @@
   "status": "scheduled",
   "series": "SAME",
   "time": "16:30",
-  "video_id": "oervIjagSGA",
-  "resched": true,
-  "resched_from": [
-   "2027-02-17",
-   "22:00"
-  ]
+  "video_id": "oervIjagSGA"
  },
  {
   "ep": 550,
