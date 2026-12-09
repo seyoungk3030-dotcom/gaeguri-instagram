@@ -3981,12 +3981,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "7SdPdRdCGP4",
-  "resched": true,
-  "resched_from": [
-   "2027-02-28",
-   "22:00"
-  ]
+  "video_id": "7SdPdRdCGP4"
  },
  {
   "ep": 370,
