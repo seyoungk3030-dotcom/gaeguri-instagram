@@ -2794,12 +2794,7 @@
   "status": "scheduled",
   "series": "KDRAMA",
   "time": "16:30",
-  "video_id": "shsg1cfXMr0",
-  "resched": true,
-  "resched_from": [
-   "2027-03-11",
-   "22:00"
-  ]
+  "video_id": "shsg1cfXMr0"
  },
  {
   "ep": 519,
