@@ -5677,12 +5677,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "Bp9hULOjjx4",
-  "resched": true,
-  "resched_from": [
-   "2027-03-06",
-   "22:00"
-  ]
+  "video_id": "Bp9hULOjjx4"
  },
  {
   "ep": 258,
