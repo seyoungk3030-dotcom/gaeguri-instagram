@@ -3058,12 +3058,7 @@
   "status": "scheduled",
   "video_id": "_t-5M_tHIss",
   "time": "16:30",
-  "series": "QUIZ",
-  "resched": true,
-  "resched_from": [
-   "2027-03-19",
-   "16:30"
-  ]
+  "series": "QUIZ"
  },
  {
   "ep": 38,
