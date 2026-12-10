@@ -3154,12 +3154,7 @@
   "status": "scheduled",
   "series": "QUIZ",
   "time": "16:30",
-  "video_id": "svxG0ReVvnM",
-  "resched": true,
-  "resched_from": [
-   "2027-03-22",
-   "01:00"
-  ]
+  "video_id": "svxG0ReVvnM"
  },
  {
   "ep": 89,
