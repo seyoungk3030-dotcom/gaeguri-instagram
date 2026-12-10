@@ -4805,12 +4805,7 @@
   "status": "scheduled",
   "video_id": "cBOECXT9xpo",
   "time": "22:00",
-  "series": "SAME",
-  "resched": true,
-  "resched_from": [
-   "2027-03-15",
-   "01:00"
-  ]
+  "series": "SAME"
  },
  {
   "ep": 45,
