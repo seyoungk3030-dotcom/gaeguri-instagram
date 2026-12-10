@@ -4791,12 +4791,7 @@
   "status": "scheduled",
   "video_id": "f0omKieyLOc",
   "time": "16:30",
-  "series": "SAME",
-  "resched": true,
-  "resched_from": [
-   "2027-03-14",
-   "01:00"
-  ]
+  "series": "SAME"
  },
  {
   "ep": 31,
