@@ -3106,12 +3106,7 @@
   "status": "scheduled",
   "series": "QUIZ",
   "time": "16:30",
-  "video_id": "uiifCvICLMs",
-  "resched": true,
-  "resched_from": [
-   "2027-03-20",
-   "22:00"
-  ]
+  "video_id": "uiifCvICLMs"
  },
  {
   "ep": 66,
