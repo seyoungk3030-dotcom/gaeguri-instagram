@@ -3444,12 +3444,7 @@
   "status": "scheduled",
   "series": "LEARN",
   "time": "22:00",
-  "video_id": "XWskdagU1Q8",
-  "resched": true,
-  "resched_from": [
-   "2027-03-23",
-   "01:00"
-  ]
+  "video_id": "XWskdagU1Q8"
  },
  {
   "ep": 347,
