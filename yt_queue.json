@@ -3190,12 +3190,7 @@
   "status": "scheduled",
   "series": "QUIZ",
   "time": "22:00",
-  "video_id": "CBinyeFXajU",
-  "resched": true,
-  "resched_from": [
-   "2027-03-23",
-   "16:30"
-  ]
+  "video_id": "CBinyeFXajU"
  },
  {
   "ep": 108,
