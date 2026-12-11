@@ -5420,12 +5420,7 @@
   "status": "scheduled",
   "video_id": "9YzE2XH3s1Y",
   "time": "22:00",
-  "series": "DESI",
-  "resched": true,
-  "resched_from": [
-   "2027-04-05",
-   "22:00"
-  ]
+  "series": "DESI"
  },
  {
   "ep": 35,
