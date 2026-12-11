@@ -3650,12 +3650,7 @@
   "status": "scheduled",
   "video_id": "dyFGXa-EzUI",
   "time": "16:30",
-  "series": "FOOD",
-  "resched": true,
-  "resched_from": [
-   "2027-04-05",
-   "01:00"
-  ]
+  "series": "FOOD"
  },
  {
   "ep": 21,
