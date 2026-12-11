@@ -3662,12 +3662,7 @@
   "status": "scheduled",
   "video_id": "xniYHvv10kc",
   "time": "22:00",
-  "series": "VS",
-  "resched": true,
-  "resched_from": [
-   "2027-04-05",
-   "16:30"
-  ]
+  "series": "VS"
  },
  {
   "ep": 30,
