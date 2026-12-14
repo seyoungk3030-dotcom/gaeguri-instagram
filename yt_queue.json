@@ -5454,12 +5454,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "16:30",
-  "video_id": "MgPefjR_oFk",
-  "resched": true,
-  "resched_from": [
-   "2027-04-13",
-   "01:00"
-  ]
+  "video_id": "MgPefjR_oFk"
  },
  {
   "ep": 65,
@@ -5471,12 +5466,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "22:00",
-  "video_id": "b9XmGBY33lg",
-  "resched": true,
-  "resched_from": [
-   "2027-04-14",
-   "01:00"
-  ]
+  "video_id": "b9XmGBY33lg"
  },
  {
   "ep": 74,
@@ -5488,12 +5478,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "16:30",
-  "video_id": "V7bOUsFDG80",
-  "resched": true,
-  "resched_from": [
-   "2027-04-15",
-   "01:00"
-  ]
+  "video_id": "V7bOUsFDG80"
  },
  {
   "ep": 79,
@@ -5505,12 +5490,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "22:00",
-  "video_id": "9OVUPukaOTw",
-  "resched": true,
-  "resched_from": [
-   "2027-04-16",
-   "01:00"
-  ]
+  "video_id": "9OVUPukaOTw"
  },
  {
   "ep": 88,
