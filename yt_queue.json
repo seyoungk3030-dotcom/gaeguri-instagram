@@ -3713,12 +3713,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "6Lm0b3WhhXI",
-  "resched": true,
-  "resched_from": [
-   "2027-04-07",
-   "22:00"
-  ]
+  "video_id": "6Lm0b3WhhXI"
  },
  {
   "ep": 51,
@@ -5435,12 +5430,7 @@
   "status": "scheduled",
   "video_id": "vfxSGBR4GWQ",
   "time": "16:30",
-  "series": "KODAI",
-  "resched": true,
-  "resched_from": [
-   "2027-04-11",
-   "01:00"
-  ]
+  "series": "KODAI"
  },
  {
   "ep": 49,
@@ -5452,12 +5442,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "dT-5LdjxNVc",
-  "resched": true,
-  "resched_from": [
-   "2027-04-12",
-   "01:00"
-  ]
+  "video_id": "dT-5LdjxNVc"
  },
  {
   "ep": 57,
