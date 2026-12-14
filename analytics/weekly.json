@@ -1789,6 +1789,636 @@
      "media": "ep333_kpop-lightstick-vs-phone-torch.mp4"
     }
    ]
+  },
+  {
+   "week": "2026-12-14",
+   "collected_at": "2026-12-14T10:20+09:00",
+   "source": "YouTube Studio (built-in browser) per-video overview (since publish) + channel overview; insights.json; published.json",
+   "channel": {
+    "subscribers": 15,
+    "views_28d": 21000,
+    "watch_hours_28d": 28.0,
+    "subs_gained_28d": 10,
+    "views_48h": 2144,
+    "monthly_viewers": 6100,
+    "new_viewers_pct": 99
+   },
+   "instagram": {
+    "followers": 6,
+    "insights_at": "2026-12-14T02:04+09:00",
+    "health": "48/48 scheduled posts up to 12-13 published (evening kick + record commits every day 12-07..12-13)"
+   },
+   "youtube_queue": {
+    "scheduled": 351,
+    "pending": 193,
+    "resched_backlog": 0,
+    "last_scheduled": "2027-07-02 22:00",
+    "this_run": "11 resched moves (ep46 + ten old 01:00 slots -> 16:30/22:00 2027-06-27..07-01) + ep160 uploaded for 2027-04-06 22:00 with Tamil SRT"
+   },
+   "by_series_12_07_to_12_13": {
+    "KR": {
+     "n": 2,
+     "avg_views": 705,
+     "median": 705.0,
+     "avg_stayed": 28.1
+    },
+    "LEARN": {
+     "n": 5,
+     "avg_views": 648,
+     "median": 902,
+     "avg_stayed": 34.1
+    },
+    "FEST": {
+     "n": 1,
+     "avg_views": 547,
+     "median": 547,
+     "avg_stayed": 28.1
+    },
+    "QUIZ": {
+     "n": 1,
+     "avg_views": 538,
+     "median": 538,
+     "avg_stayed": 21.6
+    },
+    "KDRAMA": {
+     "n": 2,
+     "avg_views": 287,
+     "median": 287.0,
+     "avg_stayed": 35.0
+    },
+    "SAME": {
+     "n": 3,
+     "avg_views": 201,
+     "median": 125,
+     "avg_stayed": 31.4
+    }
+   },
+   "by_series_14d": {
+    "FEST": {
+     "n": 1,
+     "avg_views": 547,
+     "median": 547,
+     "avg_stayed": 28.1
+    },
+    "LEARN": {
+     "n": 11,
+     "avg_views": 534,
+     "median": 634,
+     "avg_stayed": 32.0
+    },
+    "KR": {
+     "n": 8,
+     "avg_views": 477,
+     "median": 401.5,
+     "avg_stayed": 27.8
+    },
+    "SAME": {
+     "n": 6,
+     "avg_views": 243,
+     "median": 113.5,
+     "avg_stayed": 30.4
+    },
+    "IN": {
+     "n": 2,
+     "avg_views": 222,
+     "median": 221.5,
+     "avg_stayed": 23.0
+    },
+    "QUIZ": {
+     "n": 4,
+     "avg_views": 200,
+     "median": 130.0,
+     "avg_stayed": 24.7
+    },
+    "KDRAMA": {
+     "n": 3,
+     "avg_views": 197,
+     "median": 154,
+     "avg_stayed": 33.6
+    }
+   },
+   "by_slot_12_07_to_12_13": {
+    "22:00": {
+     "n": 7,
+     "avg_views": 540,
+     "median": 420,
+     "avg_stayed": 30.2
+    },
+    "16:30": {
+     "n": 7,
+     "avg_views": 447,
+     "median": 473,
+     "avg_stayed": 32.7
+    }
+   },
+   "by_slot_14d": {
+    "22:00": {
+     "n": 14,
+     "avg_views": 452,
+     "median": 405.5,
+     "avg_stayed": 27.7
+    },
+    "16:30": {
+     "n": 14,
+     "avg_views": 354,
+     "median": 226.5,
+     "avg_stayed": 31.4
+    },
+    "01:00": {
+     "n": 7,
+     "avg_views": 321,
+     "median": 66,
+     "avg_stayed": 29.0
+    }
+   },
+   "by_hook": {
+    "LEARN everyday feeling phrase = desi phrase (KHUSH HOON 1000, jhootha promise 997, BADHAAI HO 902, MOLLA 949, DWAESSEO 634, GWICHANA 866)": {
+     "n": 6,
+     "avg_views": 891
+    },
+    "LEARN long romanised word in hook (KKAMJJAGIYA 40, HAAYE/EOMEO 66, ANDWAE 106)": {
+     "n": 3,
+     "avg_views": 71
+    },
+    "KR culture-shock (hanbok 1000, toffee 937, MBTI 748, leaves 473, dheere 330)": {
+     "n": 5,
+     "avg_views": 698
+    },
+    "QUIZ lifestyle word (HONBAP 538) vs pun quiz (TADA 218, SAE 42, squid 4)": {
+     "n": 4,
+     "avg_views": 200
+    },
+    "SAME real meaning-match (NAEIL 733, PUL 391, IPPAL 125)": {
+     "n": 3,
+     "avg_views": 416
+    },
+    "SAME sound-alike pun, different meaning (PI 88, PAL 102, ORI 17)": {
+     "n": 3,
+     "avg_views": 69
+    }
+   },
+   "notes": [
+    "this week 14 eps 6915 views (avg 494) vs prior week 21 eps 6607 (avg 315) on the same since-publish basis; ep355 only ~12 h old",
+    "priority.json: QUIZ C->B, SAME B->C, boosts for lifestyle-word quizzes / SAME real matches / KR desi comparisons; pattern AABAAC and keep_scheduled true unchanged; only pending eps (2027-04+) re-ordered, 0 Studio moves needed",
+    "A-tier pending pool is low (10 LEARN + 9 KR); pending is mostly SAME puns (38) and QUIZ (39)"
+   ],
+   "videos": [
+    {
+     "ep": 310,
+     "video_id": "HyET7BPvykw",
+     "series": "KR",
+     "slot": "01:00",
+     "published": "2026-11-30",
+     "views": 39,
+     "stayed_pct": 37.1,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korea mein signature nahi... NAAM KI STAMP! 🔴🐸",
+     "media": "ep310_dojang-name-stamp.mp4"
+    },
+    {
+     "ep": 299,
+     "video_id": "3bgQlGJfzXI",
+     "series": "LEARN",
+     "slot": "16:30",
+     "published": "2026-11-30",
+     "views": 6,
+     "stayed_pct": 60.0,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "K-drama ka 'HYUNG!' = BHAIYA! 👦🐸",
+     "media": "ep299_hyeong-bhaiya-learn.mp4"
+    },
+    {
+     "ep": 311,
+     "video_id": "Hqr-fzcDqLU",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-11-30",
+     "views": 17,
+     "stayed_pct": 28.6,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'ORI' = duck... Tamil 'ORU' = one! 🦆😂🐸",
+     "media": "ep311_ori-duck-tamil-oru.mp4"
+    },
+    {
+     "ep": 301,
+     "video_id": "cFb7-HphAqY",
+     "series": "QUIZ",
+     "slot": "01:00",
+     "published": "2026-12-01",
+     "views": 4,
+     "stayed_pct": 50.0,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Squid Game ka Korean naam = ? 🦑🤔🐸",
+     "media": "ep301_ojingeo-squid-game-quiz.mp4"
+    },
+    {
+     "ep": 315,
+     "video_id": "XlKNtQY0dm4",
+     "series": "KR",
+     "slot": "16:30",
+     "published": "2026-12-01",
+     "views": 330,
+     "stayed_pct": 21.4,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korea mein apne ghar mein bhi DHEERE chalo! 🤫🐸",
+     "media": "ep315_floor-noise-walk-softly.mp4"
+    },
+    {
+     "ep": 307,
+     "video_id": "7Bj48ckd-e4",
+     "series": "KDRAMA",
+     "slot": "22:00",
+     "published": "2026-12-01",
+     "views": 17,
+     "stayed_pct": 30.8,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "K-drama: SLOW-MO stare 😍 vs Serial: 3x ZOOM 😱🐸",
+     "media": "ep307_slowmo-stare-vs-triple-zoom.mp4"
+    },
+    {
+     "ep": 332,
+     "video_id": "4aR710bBTN0",
+     "series": "LEARN",
+     "slot": "01:00",
+     "published": "2026-12-02",
+     "views": 66,
+     "stayed_pct": 11.3,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean aunty ka 'HAAYE!' = EOMEO! 😲🐸",
+     "media": "ep332_eomeo-aunty-haaye-learn.mp4"
+    },
+    {
+     "ep": 305,
+     "video_id": "liBmfCIXgUk",
+     "series": "LEARN",
+     "slot": "16:30",
+     "published": "2026-12-02",
+     "views": 106,
+     "stayed_pct": 18.8,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "K-drama ka 'ANDWAE!' = Bollywood ka 'NAHIII!' 😱🐸",
+     "media": "ep305_andwae-nahi-learn.mp4"
+    },
+    {
+     "ep": 312,
+     "video_id": "p1x3Cgvj6UI",
+     "series": "QUIZ",
+     "slot": "22:00",
+     "published": "2026-12-02",
+     "views": 218,
+     "stayed_pct": 15.7,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'TADA' ke 3 matlab! 🚌🔥☕🐸",
+     "media": "ep312_tada-ride-burn-mix-quiz.mp4"
+    },
+    {
+     "ep": 313,
+     "video_id": "4HzrpoDGQW0",
+     "series": "LEARN",
+     "slot": "01:00",
+     "published": "2026-12-03",
+     "views": 949,
+     "stayed_pct": 32.0,
+     "likes": 4,
+     "subs_gained": 1,
+     "title": "Korean 'MOLLA' = PATA NAHI! 🤷🐸",
+     "media": "ep313_molla-pata-nahi-learn.mp4"
+    },
+    {
+     "ep": 316,
+     "video_id": "k0-35U3ftL8",
+     "series": "SAME",
+     "slot": "16:30",
+     "published": "2026-12-03",
+     "views": 102,
+     "stayed_pct": 27.1,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'PAL' = 8 aur haath... Hindi = moment! ⏳🐸",
+     "media": "ep316_pal-eight-arm-pal-moment.mp4"
+    },
+    {
+     "ep": 320,
+     "video_id": "zzu9wloPJsA",
+     "series": "LEARN",
+     "slot": "22:00",
+     "published": "2026-12-03",
+     "views": 634,
+     "stayed_pct": 24.3,
+     "likes": 5,
+     "subs_gained": 1,
+     "title": "Korean 'DWAESSEO' = REHNE DE! 🙄🐸",
+     "media": "ep320_dwaesseo-rehne-de-learn.mp4"
+    },
+    {
+     "ep": 308,
+     "video_id": "1nq-d4J2_Us",
+     "series": "IN",
+     "slot": "01:00",
+     "published": "2026-12-04",
+     "views": 144,
+     "stayed_pct": 25.5,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Indian train: 'CHAAAI CHAI!' ☕ vs Korea: silence 🤫🐸",
+     "media": "ep308_train-chai-call-vs-ktx.mp4"
+    },
+    {
+     "ep": 322,
+     "video_id": "Dk1sIMKqdCw",
+     "series": "KR",
+     "slot": "16:30",
+     "published": "2026-12-04",
+     "views": 115,
+     "stayed_pct": 27.0,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korea metro mein GLASS DIWAAR?! 🚇😱🐸",
+     "media": "ep322_metro-glass-doors-vs-local.mp4"
+    },
+    {
+     "ep": 324,
+     "video_id": "8zjFlt0tIK8",
+     "series": "KR",
+     "slot": "22:00",
+     "published": "2026-12-04",
+     "views": 748,
+     "stayed_pct": 27.9,
+     "likes": 3,
+     "subs_gained": 0,
+     "title": "Korea mein pehla sawaal: 'MBTI kya hai?' 🤯🐸",
+     "media": "ep324_mbti-first-question-korea.mp4"
+    },
+    {
+     "ep": 317,
+     "video_id": "gHyp3PneccU",
+     "series": "QUIZ",
+     "slot": "01:00",
+     "published": "2026-12-05",
+     "views": 42,
+     "stayed_pct": 11.5,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'SAE' = bird ya new? 🐦✨🐸",
+     "media": "ep317_sae-bird-new-quiz.mp4"
+    },
+    {
+     "ep": 327,
+     "video_id": "A_rpr0R9k_c",
+     "series": "LEARN",
+     "slot": "16:30",
+     "published": "2026-12-05",
+     "views": 866,
+     "stayed_pct": 35.1,
+     "likes": 8,
+     "subs_gained": 0,
+     "title": "Korean 'GWICHANA' = AALAS aa raha 😴🐸",
+     "media": "ep327_gwichana-aalas-learn.mp4"
+    },
+    {
+     "ep": 323,
+     "video_id": "F3AWmk7_L8w",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-12-05",
+     "views": 733,
+     "stayed_pct": 32.5,
+     "likes": 4,
+     "subs_gained": 0,
+     "title": "Korean 'NAEIL' = Tamil 'NAALAI'! Same meaning 😱🐸",
+     "media": "ep323_naeil-tomorrow-tamil-naalai.mp4"
+    },
+    {
+     "ep": 331,
+     "video_id": "5Ii1cYIdb2U",
+     "series": "KR",
+     "slot": "01:00",
+     "published": "2026-12-06",
+     "views": 1000,
+     "stayed_pct": 35.9,
+     "likes": 4,
+     "subs_gained": 1,
+     "title": "Korea mein yeh pehno = ENTRY FREE! 👑😱🐸",
+     "media": "ep331_hanbok-free-palace-entry.mp4"
+    },
+    {
+     "ep": 318,
+     "video_id": "a5lIkOG-2Jo",
+     "series": "IN",
+     "slot": "16:30",
+     "published": "2026-12-06",
+     "views": 299,
+     "stayed_pct": 20.5,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "Indian English: 'OUT OF STATION' 🚉🤔🐸",
+     "media": "ep318_out-of-station-indian-english.mp4"
+    },
+    {
+     "ep": 333,
+     "video_id": "sqt0TtplRgE",
+     "series": "KR",
+     "slot": "22:00",
+     "published": "2026-12-06",
+     "views": 172,
+     "stayed_pct": 16.8,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "K-pop mein har group ki APNI TORCH! 🔦✨🐸",
+     "media": "ep333_kpop-lightstick-vs-phone-torch.mp4"
+    },
+    {
+     "ep": 325,
+     "video_id": "CaHYIsZMJcM",
+     "series": "SAME",
+     "slot": "16:30",
+     "published": "2026-12-07",
+     "views": 88,
+     "stayed_pct": 29.2,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korean 'PI' = BLOOD?! Hindi 'PI' = drink 😂🐸",
+     "media": "ep325_pi-blood-hindi-pi-drink.mp4"
+    },
+    {
+     "ep": 37,
+     "video_id": "WnPvhDQEvuE",
+     "series": "FEST",
+     "slot": "22:00",
+     "published": "2026-12-07",
+     "views": 547,
+     "stayed_pct": 28.1,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korea ka PEHLA BARAF = love wala din! ❄️💜🐸",
+     "media": "ep037_first-snow-vs-first-rain.mp4"
+    },
+    {
+     "ep": 338,
+     "video_id": "7qxidV6oF8k",
+     "series": "LEARN",
+     "slot": "16:30",
+     "published": "2026-12-08",
+     "views": 40,
+     "stayed_pct": 35.7,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'KKAMJJAGIYA' = ARE DARA DIYA! 😱🐸",
+     "media": "ep338_kkamjjagiya-you-scared-me.mp4"
+    },
+    {
+     "ep": 328,
+     "video_id": "oBqNcpt5ces",
+     "series": "KDRAMA",
+     "slot": "22:00",
+     "published": "2026-12-08",
+     "views": 420,
+     "stayed_pct": 20.4,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korea mein DIL ungli se banta hai! 🫰🐸",
+     "media": "ep328_finger-heart-korean-dil.mp4"
+    },
+    {
+     "ep": 345,
+     "video_id": "7GT6j3C3rK4",
+     "series": "KR",
+     "slot": "16:30",
+     "published": "2026-12-09",
+     "views": 473,
+     "stayed_pct": 27.0,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korea October mein PATTE dekhne jaata hai! 🍁🐸",
+     "media": "ep345_danpung-autumn-leaves-season.mp4"
+    },
+    {
+     "ep": 330,
+     "video_id": "CQOQpoLfX60",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-12-09",
+     "views": 391,
+     "stayed_pct": 28.7,
+     "likes": 2,
+     "subs_gained": 0,
+     "title": "Korean 'PUL' = Tamil 'PUL' = GRASS! 🌱😱🐸",
+     "media": "ep330_pul-grass-tamil-pul.mp4"
+    },
+    {
+     "ep": 334,
+     "video_id": "YjBdF4v-dJg",
+     "series": "QUIZ",
+     "slot": "16:30",
+     "published": "2026-12-10",
+     "views": 538,
+     "stayed_pct": 21.6,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean 'HONBAP' ka matlab? 🍚🤔🐸",
+     "media": "ep334_honbap-eating-alone-quiz.mp4"
+    },
+    {
+     "ep": 348,
+     "video_id": "C8oObxlcNUU",
+     "series": "LEARN",
+     "slot": "22:00",
+     "published": "2026-12-10",
+     "views": 1000,
+     "stayed_pct": 38.3,
+     "likes": 8,
+     "subs_gained": 1,
+     "title": "Korean mein 'MAIN KHUSH HOON' kaise bolte? 😊🐸",
+     "media": "ep348_haengbokhae-happy-learn.mp4"
+    },
+    {
+     "ep": 350,
+     "video_id": "Vf1Vl2UPfTw",
+     "series": "KR",
+     "slot": "16:30",
+     "published": "2026-12-11",
+     "views": 937,
+     "stayed_pct": 29.2,
+     "likes": 3,
+     "subs_gained": 0,
+     "title": "Korea mein school gate pe TOFFEE chipkate hain! 🍬🐸",
+     "media": "ep350_yeot-toffee-on-school-gate.mp4"
+    },
+    {
+     "ep": 351,
+     "video_id": "OfCeNBLOFO4",
+     "series": "LEARN",
+     "slot": "22:00",
+     "published": "2026-12-11",
+     "views": 997,
+     "stayed_pct": 40.4,
+     "likes": 6,
+     "subs_gained": 1,
+     "title": "Korea ka sabse JHOOTHA promise 😂🐸",
+     "media": "ep351_bap-hanbeon-meokja-kabhi-milte.mp4"
+    },
+    {
+     "ep": 353,
+     "video_id": "LamDuHCDgc4",
+     "series": "LEARN",
+     "slot": "16:30",
+     "published": "2026-12-12",
+     "views": 902,
+     "stayed_pct": 36.8,
+     "likes": 3,
+     "subs_gained": 0,
+     "title": "Korean mein 'BADHAAI HO!' = CHUKAHAE 🎉🐸",
+     "media": "ep353_chukahae-badhaai-learn.mp4"
+    },
+    {
+     "ep": 339,
+     "video_id": "m2fIaMeJfag",
+     "series": "SAME",
+     "slot": "22:00",
+     "published": "2026-12-12",
+     "views": 125,
+     "stayed_pct": 36.2,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "Korean 'IPPAL' = Tamil 'PAL' = TOOTH! 🦷😱🐸",
+     "media": "ep339_ippal-tooth-tamil-pal.mp4"
+    },
+    {
+     "ep": 349,
+     "video_id": "mx8ABtNGY04",
+     "series": "KDRAMA",
+     "slot": "16:30",
+     "published": "2026-12-13",
+     "views": 154,
+     "stayed_pct": 49.7,
+     "likes": 1,
+     "subs_gained": 0,
+     "title": "K-drama SAAS vs desi serial SAAS 😱🐸",
+     "media": "ep349_si-world-kdrama-saas.mp4"
+    },
+    {
+     "ep": 355,
+     "video_id": "heL14SamTVY",
+     "series": "LEARN",
+     "slot": "22:00",
+     "published": "2026-12-13",
+     "views": 303,
+     "stayed_pct": 19.5,
+     "likes": 0,
+     "subs_gained": 0,
+     "title": "Korean mein 'EKDUM JHAKAAS' = 1 word! 👍🐸",
+     "media": "ep355_jjang-the-best-jhakaas-learn.mp4"
+    }
+   ]
   }
  ]
 }

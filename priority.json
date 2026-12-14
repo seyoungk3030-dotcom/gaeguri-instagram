@@ -1,16 +1,16 @@
 {
- "_why": "2026-12-07 weekly review (YouTube since-publish views, 42 eps published 11-23..12-06; this week 11-30..12-06: 21 eps 6283 views avg 299 vs prior week now 3473 avg 165). LEARN is the clear #1: 14d avg 427 (n=8), this week 437 — ep313 MOLLA=PATA NAHI 950/+1 sub, ep327 GWICHANA=AALAS 866/8 likes, ep320 DWAESSEO=REHNE DE 633/+1 sub, ep292 언니=DIDI 747. Winning hook = everyday mood/attitude phrase with an exact desi equivalent (molla/gwichana/dwaesseo avg 816). KR culture-shock 2nd: 14d avg 303 (ep331 hanbok free entry 906, ep324 MBTI 747). SAME: real-meaning matches win (ep323 NAEIL=NAALAI 642, ep280 PPANG=PAV 588) but sound-alike puns with a different meaning keep failing (9 eps avg 57). QUIZ 14d avg 118 (median 41), IN 140 (n=3, median 142), KDRAMA dead (5 eps all under 40). Changes: pattern AABAAC (A share 4/7 -> 4/6), QUIZ down to C and IN up to B, KDRAMA to D; boost adds attitude phrases (chalta-hai, theek-thaak, kya-kar-sakte, baad-mein, bored, jollyeo, akkapda) and SAME meaning-matches (tamil-pul, tamil-pal, ari-know, tamil-naal, nee-you). Slot (14d, 14 eps each): 16:30 avg 243 / 22:00 241 / 01:00 213; medians 110/150/45 — no slot change. keep_scheduled stays true.",
+ "_why": "2026-12-14 weekly review (YouTube since-publish views; 35 eps published 11-30..12-13). This week 12-07..12-13: 14 eps 6915 views avg 494 (prior week's 21 eps now 6607, avg 315). LEARN everyday-feeling phrase = desi phrase is the top format again: ep348 'MAIN KHUSH HOON' 1.0k/38% stayed/8 likes/+1 sub, ep351 'bap hanbeon meokja' = jhootha promise 997/40%/+1, ep353 CHUKAHAE = BADHAAI HO 902/37%; LEARN 14d avg 534 (n=11). Exception: long romanised word in the hook fails (ep338 KKAMJJAGIYA 40). KR culture-shock 2nd: ep350 school-gate toffee 937, ep345 autumn leaves 473, ep331 hanbok 1.0k; 14d avg 477 (n=8). QUIZ only works as a lifestyle-word quiz (ep334 HONBAP 538) — pun quizzes fail (ep317 SAE 42, ep301 squid 4). SAME sound-alike puns keep failing (ep325 PI 88, ep316 PAL 102, ep311 ORI 17); only real meaning-matches work (ep323 NAEIL 733, ep330 PUL 391; ep339 IPPAL 125) and the pending SAME pool is almost all puns. Changes: QUIZ C->B (boost lifestyle-word quizzes: sohwakhaeng, eoljuka, danjjan, geotbasokchok, jipsuni, yeolgong, meoktwi, naedonnaesan, ilssip), SAME B->C (boost the two real matches gang-river-ganga, madang-maidan); KR boosts for desi-comparison eps. Slot (14d): 22:00 avg 452 / median 406 (n=14) vs 16:30 354 / 227 (n=14) vs 01:00 321 / 66 (n=7, ended 12-06); this week 22:00 540 vs 16:30 447 — no slot change, both slots stay daily. keep_scheduled stays true (only pending eps from 2027-04 re-ordered). A-tier pool is low: 10 LEARN + 9 KR pending.",
  "tiers": {
   "A": [
    "KR",
    "LEARN"
   ],
   "B": [
-   "SAME",
+   "QUIZ",
    "IN"
   ],
   "C": [
-   "QUIZ",
+   "SAME",
    "FOOD"
   ],
   "D": [
@@ -22,6 +22,23 @@
  },
  "pattern": "AABAAC",
  "boost": [
+  "sohwakhaeng",
+  "eoljuka",
+  "danjjan",
+  "geotbasokchok",
+  "jipsuni",
+  "yeolgong",
+  "meoktwi",
+  "naedonnaesan",
+  "ilssip",
+  "gang-river-ganga",
+  "madang-maidan",
+  "chaabi",
+  "school-lunch",
+  "won-zeros",
+  "baegopa",
+  "jamkkanman",
+  "eotteokae",
   "chalta-hai",
   "theek-thaak",
   "kya-kar-sakte",
@@ -42,7 +59,7 @@
   "ppalli",
   "khana"
  ],
- "_boost": "2026-12-07: attitude-phrase LEARN words (molla 950, gwichana 866, dwaesseo 633) + SAME real-meaning matches (naeil=naalai 642); kept family words (언니 747, 이모 414) and ppalli/khana",
+ "_boost": "2026-12-14: lifestyle-word QUIZ (honbap 538), SAME real-meaning matches, KR desi-comparison, LEARN feeling phrases; kept 12-07 boosts",
  "_why_prev": "2026-11-19 (SY: '조회수/도달 보고 반응 좋은 컨텐츠 우선 예약'). YouTube lifetime views: ep12 LEARN '밥 먹었어=khana khaya' 1.2k (54% stayed), ep16 '빨리빨리 vs Indian 5 minute' 819 (54%), ep10 KR sebae 628, ep14 SAME Korean=Tamil 463 (48%; IG best 15 likes), ep11 KR 418, ep17 SAME bada 261. Losers: VS skits without a Korean word (ep18 shoes 68, ep15 dinner 28), DESI self-test ep13 34, FOOD ep41 32. Winning thread = ONE Korean word/phrase in the hook tied to a desi equivalent. Pattern raised to AAAAB, FOOD moved to tier C. Slot note: 01:00 KST eps (40/41/42) got 81/32/5 vs 22:00 eps 819/261/68 — watch next week.",
  "boost_prev": [
   "tamil",
@@ -70,6 +87,28 @@
   "oppa",
   "noona",
   "hyung",
+  "ppalli",
+  "khana"
+ ],
+ "_why_prev5": "2026-12-07 weekly review (YouTube since-publish views, 42 eps published 11-23..12-06; this week 11-30..12-06: 21 eps 6283 views avg 299 vs prior week now 3473 avg 165). LEARN is the clear #1: 14d avg 427 (n=8), this week 437 — ep313 MOLLA=PATA NAHI 950/+1 sub, ep327 GWICHANA=AALAS 866/8 likes, ep320 DWAESSEO=REHNE DE 633/+1 sub, ep292 언니=DIDI 747. Winning hook = everyday mood/attitude phrase with an exact desi equivalent (molla/gwichana/dwaesseo avg 816). KR culture-shock 2nd: 14d avg 303 (ep331 hanbok free entry 906, ep324 MBTI 747). SAME: real-meaning matches win (ep323 NAEIL=NAALAI 642, ep280 PPANG=PAV 588) but sound-alike puns with a different meaning keep failing (9 eps avg 57). QUIZ 14d avg 118 (median 41), IN 140 (n=3, median 142), KDRAMA dead (5 eps all under 40). Changes: pattern AABAAC (A share 4/7 -> 4/6), QUIZ down to C and IN up to B, KDRAMA to D; boost adds attitude phrases (chalta-hai, theek-thaak, kya-kar-sakte, baad-mein, bored, jollyeo, akkapda) and SAME meaning-matches (tamil-pul, tamil-pal, ari-know, tamil-naal, nee-you). Slot (14d, 14 eps each): 16:30 avg 243 / 22:00 241 / 01:00 213; medians 110/150/45 — no slot change. keep_scheduled stays true.",
+ "boost_prev4": [
+  "chalta-hai",
+  "theek-thaak",
+  "kya-kar-sakte",
+  "baad-mein",
+  "bored",
+  "jollyeo",
+  "akkapda",
+  "tamil-pul",
+  "tamil-pal",
+  "ari-know",
+  "tamil-naal",
+  "nee-you",
+  "aunty",
+  "didi",
+  "mausi",
+  "unni",
+  "eonni",
   "ppalli",
   "khana"
  ]
