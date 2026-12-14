@@ -5502,12 +5502,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "16:30",
-  "video_id": "7DjHpGAwl7g",
-  "resched": true,
-  "resched_from": [
-   "2027-04-17",
-   "01:00"
-  ]
+  "video_id": "7DjHpGAwl7g"
  },
  {
   "ep": 99,
@@ -5519,12 +5514,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "SHF9qPiEL9g",
-  "resched": true,
-  "resched_from": [
-   "2027-04-18",
-   "01:00"
-  ]
+  "video_id": "SHF9qPiEL9g"
  },
  {
   "ep": 105,
@@ -5536,12 +5526,7 @@
   "status": "scheduled",
   "series": "KODAI",
   "time": "16:30",
-  "video_id": "-ePgZcHO2BM",
-  "resched": true,
-  "resched_from": [
-   "2027-04-19",
-   "01:00"
-  ]
+  "video_id": "-ePgZcHO2BM"
  },
  {
   "ep": 116,
@@ -5553,12 +5538,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "N7br1bV1f0E",
-  "resched": true,
-  "resched_from": [
-   "2027-04-20",
-   "01:00"
-  ]
+  "video_id": "N7br1bV1f0E"
  },
  {
   "ep": 125,
