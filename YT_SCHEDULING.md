@@ -6,9 +6,9 @@ The built-in browser (mcp__remote-devices__Claude_Browser__*) is signed in to Yo
 It has NO file_upload tool: inject the file with JavaScript (fetch from raw.githubusercontent -> File -> DataTransfer -> input.files).
 
 Step 0: run `python3 yt_plan.py` (orders unpublished entries by priority.json and assigns `date` + `time`. Slots: since 2026-12-06
- TWO a day, 16:30 and 22:00 KST (SY 12/04; the 01:00 slot ran 11/17-12/06). PLUS since 2026-12-18 (SY 12/17: "하루에 5개"): THREE
- test videos a day (`test: true`, series TEST, ep 901+) at 12:45, 20:15 and 00:15 KST (= 09:15 / 16:45 / 20:45 IST, India phone peaks).
- Test entries keep their own date/time (yt_plan never moves them) and are uploaded like any pending entry, in (date, time) order.
+ TWO a day, 16:30 and 22:00 KST (SY 12/04; the 01:00 slot ran 11/17-12/06). SINCE 2026-12-19 (SY 12/17 "기존꺼를 빨리 소진, 기존 4편 + 테스트 1편"): FOUR regular slots a day — 12:45, 16:30, 20:15,
+ 22:00 KST — plus ONE test video a day at 00:15 KST (`test: true`, series TEST, ep 901+, media/tests/; yt_plan never moves it).
+ yt_plan also pulls the latest-dated scheduled videos forward into free regular slots within 21 days (a few Studio moves a day).
  Upload tests far enough ahead: the PC is off on weekends, so Friday's runs must schedule everything up to Monday 12:45. Scheduled videos keep their slot unless it was a dropped 01:00 slot; FEST episodes keep their date) and commit yt_queue.json if it changed.
 
 Note 2026-11-23: yt_reshuffle.py now anchors the priority pattern to the absolute slot index (PHASE const), so runs no longer
@@ -101,9 +101,9 @@ file is uploading (navigating then risks an incomplete upload); it can also be t
 scheduled — trust the edit page (공개 상태 예약됨 + picker date/time). Subtitles: one batch works — JS click the button whose
 innerText is '언어 추가', screenshot, JS click tp-yt-paper-item '타밀어', then (437,482) / wait 7 / (120,160) / inject / 게시 (700,62).
 
-## TEST LAB (SY 2026-12-17: 하루 5개 = 기존 2 + 테스트 3) — read TEST_LAB.md
+## TEST LAB (SY 2026-12-17: 하루 5개 = 기존 4 + 테스트 1) — read TEST_LAB.md
 - Test entries (`test: true`, ep 901+, media in media/tests/) are uploaded exactly like other pending entries, at their own
-  `date`/`time` (12:45 / 20:15 / 00:15 KST). Upload them FIRST when their slot is within the next 4 days (Fridays: through Tuesday).
+  `date`/`time` (00:15 KST, one a day). Upload them FIRST when their slot is within the next 4 days (Fridays: through Tuesday).
 - Every 15:41 run (after uploads): read views from the Shorts list page and update analytics/tests.json as TEST_LAB.md
   "Measuring" says; push. If a test has ≥ 2× the regular median views within 48 h, mention it to SY in one Korean line
   (format + views) — that is a "터지기 시작" signal.

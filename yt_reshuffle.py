@@ -15,11 +15,15 @@ LOCK = now + dt.timedelta(hours=36)
 def when(d, t): return dt.datetime.fromisoformat(f'{d}T{t}')
 THREE = dt.date(2026, 11, 20)  # SY 2026-11-19: "하루에 3개씩" -> 01:00, 16:30, 22:00 KST every day from 11/20
 TWO = dt.date(2026, 12, 6)     # SY 2026-12-04: back to 2 a day (16:30 + 22:00); the 01:00 slot was weakest 2 weeks running
+FOUR = dt.date(2026, 12, 19)   # SY 2026-12-17: "기존꺼를 빨리 소진" -> 4 regular a day: 12:45, 16:30, 20:15, 22:00 KST (+1 TEST at 00:15, see TEST_LAB.md)
+PULL_DAYS = 21                 # free regular slots this close are filled by pulling the LATEST scheduled videos forward (1 Studio move each)
 def slots():
     d = dt.date(2026, 11, 16)
     while True:
         if d < TWO and (d >= THREE or TEST[0] <= d - dt.timedelta(days=1) <= TEST[1]): yield (d.isoformat(), '01:00')
+        if d >= FOUR: yield (d.isoformat(), '12:45')
         if d >= THREE: yield (d.isoformat(), '16:30')
+        if d >= FOUR: yield (d.isoformat(), '20:15')
         yield (d.isoformat(), '22:00')
         d += dt.timedelta(days=1)
 for x in q:
@@ -60,6 +64,17 @@ for i, s in enumerate(slots()):
     for t in [pat[(i + PHASE) % len(pat)]] + names + ['_']:
         if pools[t]:
             x = pools[t].pop(0); x['_new'] = s; taken.add(s); left -= 1; break
+# Compaction (2026-12-17): with keep_scheduled, videos already scheduled in Studio stay on their (far-future, 2-a-day) dates, so
+# once the pending pool is used up the new 12:45/20:15 slots would stay empty. Fill every still-free regular slot within PULL_DAYS
+# with the latest-dated non-FEST scheduled video (each costs one Studio move; only near-term slots, so moves trickle in daily).
+horizon = now + dt.timedelta(days=PULL_DAYS)
+tail = sorted([x for x in movable if x['series'] != 'FEST' and x.get('status') == 'scheduled'], key=lambda x: when(*x['_new']))
+for s_ in slots():
+    if when(*s_) > horizon: break
+    if s_ in taken or when(*s_) <= LOCK or not tail: continue
+    x = tail[-1]
+    if when(*x['_new']) <= when(*s_): break
+    tail.pop(); taken.discard(x['_new']); x['_new'] = s_; taken.add(s_)
 moves = 0
 for x in movable:
     new = x.pop('_new'); old = (x['date'], x['time'])
