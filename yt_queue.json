@@ -1120,12 +1120,13 @@
   "desc": "BREAKING NEWS 🔴 Korea metro mein pink seat bheed mein bhi khaali!\n임산부 배려석 = pregnant ladies ke liye reserved 🤰\nMumbai local mein khaali seat? Sapna 😂\nAapke city ki metro kaisi hai? Comment karo 👇\n#KoreaIndia #FrogNews #KoreaLife\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep903_frog-news-pink-seat.mp4",
   "srt": "subs/gaeguri_ep903_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S3-breaking-news",
   "reference": "Hindi news-parody shorts (studio, BREAKING banner, lower thirds, ticker; made-up channel FROG NEWS) + @korean.g1 Korea-vs-India comparison",
-  "slug": "frog-news-pink-seat"
+  "slug": "frog-news-pink-seat",
+  "video_id": "PbaQaGKCnB4"
  },
  {
   "ep": 183,
