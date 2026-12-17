@@ -109,3 +109,7 @@ innerText is '언어 추가', screenshot, JS click tp-yt-paper-item '타밀어',
   (format + views) — that is a "터지기 시작" signal.
 - Monday Part B: add a "TEST LAB" block to the weekly message: views per format (and per test slot), the leader, and what the
   lab will vary next.
+
+Note 2026-12-17 (12 items): the whole upload (navigate -> inject -> text -> 힌디어/AI -> 다음x3 -> date/time -> #done-button) fits in ONE
+batch (~40 s). The caption editor sometimes needs >10 s to load; clicking 게시 too early gives "빈 자막은 게시할 수 없습니다" (nothing is
+published, harmless). Before clicking 게시 assert that some `textarea` value contains Tamil script; if not, click 파일 업로드 and inject again.
