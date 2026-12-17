@@ -113,3 +113,8 @@ innerText is '언어 추가', screenshot, JS click tp-yt-paper-item '타밀어',
 Note 2026-12-17 (12 items): the whole upload (navigate -> inject -> text -> 힌디어/AI -> 다음x3 -> date/time -> #done-button) fits in ONE
 batch (~40 s). The caption editor sometimes needs >10 s to load; clicking 게시 too early gives "빈 자막은 게시할 수 없습니다" (nothing is
 published, harmless). Before clicking 게시 assert that some `textarea` value contains Tamil script; if not, click 파일 업로드 and inject again.
+
+Note 2026-12-17 (15:41 run, 14 items, 901-904 + regular through 12/23 20:15): page JS allows `(0,eval)(code)`, so the step functions can be
+stored once in `sessionStorage` and reused after each navigation; browser calls sent in one turn run in order, so subtitles of video N and the
+upload of N+1 fit in one turn. While the dialog still says "동영상 처리 중" the video id is already in the page: `a[href*="shorts/"]`.
+The raw yt_queue.json can lag a push by a few minutes. An old untitled draft "gaeguri ep13" sits in Studio (not ours to delete; ignore).
