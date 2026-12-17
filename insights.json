@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:59+09:00",
+ "at": "2026-12-17T18:19+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 6,
@@ -598,15 +598,15 @@
    "id": "2027-12-16-ep411-akkapda-what-a-waste",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 106,
-   "views": 133,
+   "reach": 107,
+   "views": 134,
    "likes": 0,
    "comments": 0,
    "shares": 1,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6161,
-   "ig_reels_video_view_total_time": 671654
+   "ig_reels_avg_watch_time": 6146,
+   "ig_reels_video_view_total_time": 676169
   },
   {
    "id": "2027-09-19-ep323-naeil-tomorrow-tamil-naalai",
@@ -668,43 +668,43 @@
    "id": "2028-01-12-ep438-byeollo-meh-theek-thaak",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 26,
-   "views": 30,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3187,
-   "ig_reels_video_view_total_time": 89260
-  },
-  {
-   "id": "2028-01-17-ep443-eojjeol-su-eopji-kya-kar-sakte",
-   "comments_count": 0,
-   "like_count": 0,
-   "reach": 30,
+   "reach": 27,
    "views": 32,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3946,
-   "ig_reels_video_view_total_time": 122327
+   "ig_reels_avg_watch_time": 3139,
+   "ig_reels_video_view_total_time": 91045
   },
   {
-   "id": "2028-02-03-ep460-najunge-baad-mein",
+   "id": "2028-01-17-ep443-eojjeol-su-eopji-kya-kar-sakte",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 3,
-   "views": 6,
+   "reach": 31,
+   "views": 33,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 9242,
-   "ig_reels_video_view_total_time": 27728
+   "ig_reels_avg_watch_time": 3899,
+   "ig_reels_video_view_total_time": 124787
+  },
+  {
+   "id": "2028-02-03-ep460-najunge-baad-mein",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 70,
+   "views": 73,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2208,
+   "ig_reels_video_view_total_time": 150150
   }
  ]
 }
