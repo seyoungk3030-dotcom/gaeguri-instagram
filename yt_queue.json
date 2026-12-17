@@ -1056,12 +1056,13 @@
   "desc": "Korean didi: 어디에서 왔어요? (kahan se ho?)\nFrog: \"Kodaikanal se hoon 😎\"\nChehra Korean, dil poora DESI 🇮🇳\nAap kaunsi language bolte ho? Comment karo 👇\n#KoreaIndia #DesiKorean #ChatStory\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep902_korean-didi-chat.mp4",
   "srt": "subs/gaeguri_ep902_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S2-chat-story",
   "reference": "Indian chat-story reels (chat screen, messages pop in with typing dots and tones) + @40kahani desi-accent surprise",
-  "slug": "korean-didi-chat"
+  "slug": "korean-didi-chat",
+  "video_id": "SrXNOf650hc"
  },
  {
   "ep": 269,
