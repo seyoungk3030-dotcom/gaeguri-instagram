@@ -27,7 +27,9 @@ for x in q:
     x['series'] = bank.get(str(x['ep']), ['', x.get('series') or ''])[1] or x.get('series') or ''
 live = [x for x in q if x['status'] in ('scheduled', 'pending')]
 locked = [x for x in live if when(x['date'], x['time']) <= LOCK]
-movable = [x for x in live if x not in locked]
+# TEST entries (SY 2026-12-17: 3 extra reference-format tests a day at 12:45 / 20:15 / 00:15 KST) keep their own fixed slot and
+# are never re-ordered or counted in the 16:30/22:00 regular slots.
+movable = [x for x in live if x not in locked and not x.get('test')]
 taken = {(x['date'], x['time']) for x in locked}
 fest = [x for x in movable if x['series'] == 'FEST']
 for x in fest:

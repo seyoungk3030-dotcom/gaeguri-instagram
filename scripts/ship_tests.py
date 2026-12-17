@@ -1,0 +1,24 @@
+"""Ship rendered TEST videos (ep 901+, series TEST) into this repo + yt_queue.json (YouTube only; Instagram stays 1 reel/day).
+Each spec carries its own KST `date` + `time` slot (12:45 / 20:15 / 00:15). Videos are re-encoded to 720x1280 (~1.6 MB) to keep
+the repo small (it was 3.47 GB on 2026-12-17). Usage: python3 scripts/ship_tests.py <render_out_dir> <specs_dir> [ep ...]"""
+import json, os, subprocess, sys, glob
+out, specs = sys.argv[1], sys.argv[2]; only = {int(x) for x in sys.argv[3:]}
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+q = json.load(open(f'{R}/yt_queue.json')); have = {x['ep'] for x in q}; n = 0
+for mp4 in sorted(glob.glob(f'{out}/gaeguri_ep9[0-9][0-9].mp4')):
+    ep = int(os.path.basename(mp4)[10:13])
+    if ep in have or (only and ep not in only): continue
+    s = json.load(open(f'{specs}/ep{ep:03d}.json'))
+    rel = f"media/tests/ep{ep:03d}_{s['slug']}.mp4"; os.makedirs(f'{R}/media/tests', exist_ok=True)
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp4, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27',
+                    '-vf', 'scale=720:1280', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', f'{R}/{rel}'], check=True)
+    srt = mp4[:-4] + '_ta.srt'
+    if os.path.exists(srt): os.makedirs(f'{R}/subs', exist_ok=True); open(f'{R}/subs/gaeguri_ep{ep:03d}_ta.srt', 'w').write(open(srt).read())
+    desc = s['yt_desc'] + '\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸'
+    q.append({'ep': ep, 'date': s['date'], 'time': s['time'], 'title': s['yt_title'], 'desc': desc, 'media': rel,
+              'srt': f'subs/gaeguri_ep{ep:03d}_ta.srt', 'status': 'pending', 'series': 'TEST', 'test': True,
+              'test_format': s.get('test_format', ''), 'slug': s['slug']})
+    n += 1
+q.sort(key=lambda x: (x['date'], x.get('time', '22:00')))
+json.dump(q, open(f'{R}/yt_queue.json', 'w'), ensure_ascii=False, indent=1)
+print('shipped tests', n)

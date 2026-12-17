@@ -6,7 +6,10 @@ The built-in browser (mcp__remote-devices__Claude_Browser__*) is signed in to Yo
 It has NO file_upload tool: inject the file with JavaScript (fetch from raw.githubusercontent -> File -> DataTransfer -> input.files).
 
 Step 0: run `python3 yt_plan.py` (orders unpublished entries by priority.json and assigns `date` + `time`. Slots: since 2026-12-06
- TWO a day, 16:30 and 22:00 KST (SY 12/04; the 01:00 slot ran 11/17-12/06). Scheduled videos keep their slot unless it was a dropped 01:00 slot; FEST episodes keep their date) and commit yt_queue.json if it changed.
+ TWO a day, 16:30 and 22:00 KST (SY 12/04; the 01:00 slot ran 11/17-12/06). PLUS since 2026-12-18 (SY 12/17: "하루에 5개"): THREE
+ test videos a day (`test: true`, series TEST, ep 901+) at 12:45, 20:15 and 00:15 KST (= 09:15 / 16:45 / 20:45 IST, India phone peaks).
+ Test entries keep their own date/time (yt_plan never moves them) and are uploaded like any pending entry, in (date, time) order.
+ Upload tests far enough ahead: the PC is off on weekends, so Friday's runs must schedule everything up to Monday 12:45. Scheduled videos keep their slot unless it was a dropped 01:00 slot; FEST episodes keep their date) and commit yt_queue.json if it changed.
 
 Note 2026-11-23: yt_reshuffle.py now anchors the priority pattern to the absolute slot index (PHASE const), so runs no longer
 shift the whole queue by one slot each time the 36 h lock advances; the resched backlog is now real re-prioritisation only.
@@ -53,7 +56,7 @@ For each pending entry, ordered by (date, time) (skip slots already in the past:
 5. find `button "다음"` -> click it 3 times (2 s waits). Click (447,456) to expand 예약 (viewport 800x600). Screenshot.
 6. Click the date field (~(130,388)) to open the calendar; if it did not open, click again. Screenshot, click the target day.
    If the month differs, use the calendar's next-month arrow (or type the date into the calendar's text field `YYYY. M. D.` + Enter).
-7. Click the time field (~(266,388)), find the entry's time: `time` "22:00" -> "오후 10:00", "16:30" -> "오후 4:30", "01:00" -> "오전 1:00" -> scroll_to + click.
+7. Click the time field (~(266,388)), find the entry's time: `time` "22:00" -> "오후 10:00", "16:30" -> "오후 4:30", "01:00" -> "오전 1:00", "12:45" -> "오후 12:45", "20:15" -> "오후 8:15", "00:15" -> "오전 12:15" -> scroll_to + click.
    Zoom (60,360,480,420) to verify date + time.
 8. Click 예약 (~(732,535)), wait 3 s, screenshot: the dialog must say "동영상 예약됨 … <date> <time>". Read the shorts link -> video id.
 9. Subtitles: navigate `https://studio.youtube.com/video/<id>/translations`, wait 4 s, find `button "언어 추가"` -> click, find "타밀어" -> click,
@@ -97,3 +100,12 @@ embedding strings. After #done-button wait ~8 s before navigating away: the dial
 file is uploading (navigating then risks an incomplete upload); it can also be titled "게시된 동영상" although the video is
 scheduled — trust the edit page (공개 상태 예약됨 + picker date/time). Subtitles: one batch works — JS click the button whose
 innerText is '언어 추가', screenshot, JS click tp-yt-paper-item '타밀어', then (437,482) / wait 7 / (120,160) / inject / 게시 (700,62).
+
+## TEST LAB (SY 2026-12-17: 하루 5개 = 기존 2 + 테스트 3) — read TEST_LAB.md
+- Test entries (`test: true`, ep 901+, media in media/tests/) are uploaded exactly like other pending entries, at their own
+  `date`/`time` (12:45 / 20:15 / 00:15 KST). Upload them FIRST when their slot is within the next 4 days (Fridays: through Tuesday).
+- Every 15:41 run (after uploads): read views from the Shorts list page and update analytics/tests.json as TEST_LAB.md
+  "Measuring" says; push. If a test has ≥ 2× the regular median views within 48 h, mention it to SY in one Korean line
+  (format + views) — that is a "터지기 시작" signal.
+- Monday Part B: add a "TEST LAB" block to the weekly message: views per format (and per test slot), the leader, and what the
+  lab will vary next.
