@@ -1241,6 +1241,21 @@
   "video_id": "6L2-YFBOWaM"
  },
  {
+  "ep": 905,
+  "date": "2026-12-23",
+  "time": "00:15",
+  "title": "KOREA ya INDIA? Sirf EK chuno! 😱🐸",
+  "desc": "Sirf EK chuno 😱\n🍜 라면 (ramyeon) ya rajma chawal?\n🥢 젓가락 (jeotgarak) ya haath se?\n⛄ 첫눈 (cheotnun = pehli barf) ya baarish + pakode?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep905_would-you-rather-korea-india.mp4",
+  "srt": "subs/gaeguri_ep905_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S5-would-you-rather",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views): split screen, huge picture + fat text per side, countdown badge, A/B comment CTA (no made-up vote %)",
+  "slug": "would-you-rather-korea-india"
+ },
+ {
   "ep": 147,
   "date": "2026-12-23",
   "title": "Kodai mein BAADAL ke UPAR chalo! ☁️🐸",
@@ -1287,6 +1302,21 @@
   "series": "SAME",
   "time": "22:00",
   "video_id": "SuUkQMkZkcc"
+ },
+ {
+  "ep": 906,
+  "date": "2026-12-24",
+  "time": "00:15",
+  "title": "Korean khaane ki DESI TIER LIST! S kaun? 😱🐸",
+  "desc": "Korean khaana, desi ranking 😎\n팥빙수 (patbingsu) = desi gola 🍧\n냉면 (naengmyeon) = THANDE noodles?! 🧊\n호떡 (hotteok) = meetha paratha 🥞\nSahi ya galat? Comment karo 👇\n#KoreanFood #TierList #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep906_korean-food-desi-tier-list.mp4",
+  "srt": "subs/gaeguri_ep906_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S6-tier-list",
+  "reference": "S-to-D tier-list shorts (YouTube Culture & Trends: 1B+ views of 'tier list' videos in H1 2025; @austinfelt tier explainers ~979K likes): dark board, coloured rank labels, tiles drop in one by one, S kept for last",
+  "slug": "korean-food-desi-tier-list"
  },
  {
   "ep": 155,
