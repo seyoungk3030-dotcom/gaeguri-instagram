@@ -992,12 +992,13 @@
   "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n하지 마 (hajima) = mat karo ✋\n가자 (gaja) = chalo 🏃\n맞아 (maja) = sahi 👍\nComment karo: GAJA 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep901_hindi-to-korean-notebook.mp4",
   "srt": "subs/gaeguri_ep901_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S1-notebook-lesson",
   "reference": "Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1) + learn-Korean-in-Hindi notebook reels",
-  "slug": "hindi-to-korean-notebook"
+  "slug": "hindi-to-korean-notebook",
+  "video_id": "ZOf8Y2WEtSs"
  },
  {
   "ep": 253,
