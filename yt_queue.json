@@ -1184,12 +1184,13 @@
   "desc": "99% log galat batate hain 😱\n대박 (daebak) = ?\nA) Bada bowl  B) Awesome  C) Bye bye  D) Bad luck\nAapka answer? Comment karo: A/B/C/D 👇\n#LearnKorean #KoreaIndia #Quiz\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep904_quiz-99-daebak.mp4",
   "srt": "subs/gaeguri_ep904_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S4-quiz-99-fail",
   "reference": "\"99% fail\" quiz shorts (gradient, question card, 4 coloured A-D tiles, shrinking timer, reveal, comment CTA)",
-  "slug": "quiz-99-daebak"
+  "slug": "quiz-99-daebak",
+  "video_id": "fdfZxD2CCWQ"
  },
  {
   "ep": 141,
