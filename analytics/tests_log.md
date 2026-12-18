@@ -5,3 +5,4 @@
   - ep905 12/23 S5-would-you-rather — red/blue split, huge picture + fat type, countdown badge, A/B comment. Ref: "Would You Choose? Rather" (~683K subs, 43.8M views, vidIQ Jan 2025). The reference's invented vote percentages were NOT copied; the frog shows its own pick and the last card is open.
   - ep906 12/24 S6-tier-list — dark S-A-B-C-D board, food tiles drop in, S last, "sahi ya galat?" Ref: tier-list videos (YouTube Culture & Trends: 1B+ views of videos titled "tier list" in H1 2025; @austinfelt ~979K likes).
   - engine2.py: Tamil subtitle lines no longer overlap the next spoken line.
+- 2026-12-18: SY "테스트 오늘부터": moved in Studio ep902 -> 12/18 20:15 (today), ep903-906 each one day earlier (12/20-12/23 00:15). 12/24 00:15 left for the lab.

@@ -973,6 +973,23 @@
   "video_id": "giwBG_m10jY"
  },
  {
+  "ep": 902,
+  "date": "2026-12-18",
+  "time": "20:15",
+  "title": "Korean didi ka MESSAGE... jawab dekho 😂🐸",
+  "desc": "Korean didi: 어디에서 왔어요? (kahan se ho?)\nFrog: \"Kodaikanal se hoon 😎\"\nChehra Korean, dil poora DESI 🇮🇳\nAap kaunsi language bolte ho? Comment karo 👇\n#KoreaIndia #DesiKorean #ChatStory\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep902_korean-didi-chat.mp4",
+  "srt": "subs/gaeguri_ep902_ta.srt",
+  "status": "scheduled",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S2-chat-story",
+  "reference": "Indian chat-story reels (chat screen, messages pop in with typing dots and tones) + @40kahani desi-accent surprise",
+  "slug": "korean-didi-chat",
+  "video_id": "SrXNOf650hc",
+  "note": "moved earlier 12/18 (SY: start tests today)"
+ },
+ {
   "ep": 380,
   "date": "2026-12-18",
   "title": "Korean mein 'PET BHAR GAYA' = 배불러! 🍚🐸",
@@ -1049,20 +1066,21 @@
   "video_id": "RVEyNDIqRy4"
  },
  {
-  "ep": 902,
+  "ep": 903,
   "date": "2026-12-20",
   "time": "00:15",
-  "title": "Korean didi ka MESSAGE... jawab dekho 😂🐸",
-  "desc": "Korean didi: 어디에서 왔어요? (kahan se ho?)\nFrog: \"Kodaikanal se hoon 😎\"\nChehra Korean, dil poora DESI 🇮🇳\nAap kaunsi language bolte ho? Comment karo 👇\n#KoreaIndia #DesiKorean #ChatStory\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/tests/ep902_korean-didi-chat.mp4",
-  "srt": "subs/gaeguri_ep902_ta.srt",
+  "title": "BREAKING: Korea metro mein PINK SEAT khaali! 😳🐸",
+  "desc": "BREAKING NEWS 🔴 Korea metro mein pink seat bheed mein bhi khaali!\n임산부 배려석 = pregnant ladies ke liye reserved 🤰\nMumbai local mein khaali seat? Sapna 😂\nAapke city ki metro kaisi hai? Comment karo 👇\n#KoreaIndia #FrogNews #KoreaLife\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep903_frog-news-pink-seat.mp4",
+  "srt": "subs/gaeguri_ep903_ta.srt",
   "status": "scheduled",
   "series": "TEST",
   "test": true,
-  "test_format": "S2-chat-story",
-  "reference": "Indian chat-story reels (chat screen, messages pop in with typing dots and tones) + @40kahani desi-accent surprise",
-  "slug": "korean-didi-chat",
-  "video_id": "SrXNOf650hc"
+  "test_format": "S3-breaking-news",
+  "reference": "Hindi news-parody shorts (studio, BREAKING banner, lower thirds, ticker; made-up channel FROG NEWS) + @korean.g1 Korea-vs-India comparison",
+  "slug": "frog-news-pink-seat",
+  "video_id": "PbaQaGKCnB4",
+  "note": "moved earlier 12/18 (SY: start tests today)"
  },
  {
   "ep": 269,
@@ -1113,20 +1131,21 @@
   "video_id": "QwUS5SfJgFQ"
  },
  {
-  "ep": 903,
+  "ep": 904,
   "date": "2026-12-21",
   "time": "00:15",
-  "title": "BREAKING: Korea metro mein PINK SEAT khaali! 😳🐸",
-  "desc": "BREAKING NEWS 🔴 Korea metro mein pink seat bheed mein bhi khaali!\n임산부 배려석 = pregnant ladies ke liye reserved 🤰\nMumbai local mein khaali seat? Sapna 😂\nAapke city ki metro kaisi hai? Comment karo 👇\n#KoreaIndia #FrogNews #KoreaLife\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/tests/ep903_frog-news-pink-seat.mp4",
-  "srt": "subs/gaeguri_ep903_ta.srt",
+  "title": "99% log GALAT batate hain 😱 대박 ka matlab? 🐸",
+  "desc": "99% log galat batate hain 😱\n대박 (daebak) = ?\nA) Bada bowl  B) Awesome  C) Bye bye  D) Bad luck\nAapka answer? Comment karo: A/B/C/D 👇\n#LearnKorean #KoreaIndia #Quiz\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep904_quiz-99-daebak.mp4",
+  "srt": "subs/gaeguri_ep904_ta.srt",
   "status": "scheduled",
   "series": "TEST",
   "test": true,
-  "test_format": "S3-breaking-news",
-  "reference": "Hindi news-parody shorts (studio, BREAKING banner, lower thirds, ticker; made-up channel FROG NEWS) + @korean.g1 Korea-vs-India comparison",
-  "slug": "frog-news-pink-seat",
-  "video_id": "PbaQaGKCnB4"
+  "test_format": "S4-quiz-99-fail",
+  "reference": "\"99% fail\" quiz shorts (gradient, question card, 4 coloured A-D tiles, shrinking timer, reveal, comment CTA)",
+  "slug": "quiz-99-daebak",
+  "video_id": "fdfZxD2CCWQ",
+  "note": "moved earlier 12/18 (SY: start tests today)"
  },
  {
   "ep": 183,
@@ -1177,20 +1196,21 @@
   "video_id": "oW2EOAltOzI"
  },
  {
-  "ep": 904,
+  "ep": 905,
   "date": "2026-12-22",
   "time": "00:15",
-  "title": "99% log GALAT batate hain 😱 대박 ka matlab? 🐸",
-  "desc": "99% log galat batate hain 😱\n대박 (daebak) = ?\nA) Bada bowl  B) Awesome  C) Bye bye  D) Bad luck\nAapka answer? Comment karo: A/B/C/D 👇\n#LearnKorean #KoreaIndia #Quiz\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/tests/ep904_quiz-99-daebak.mp4",
-  "srt": "subs/gaeguri_ep904_ta.srt",
+  "title": "KOREA ya INDIA? Sirf EK chuno! 😱🐸",
+  "desc": "Sirf EK chuno 😱\n🍜 라면 (ramyeon) ya rajma chawal?\n🥢 젓가락 (jeotgarak) ya haath se?\n⛄ 첫눈 (cheotnun = pehli barf) ya baarish + pakode?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep905_would-you-rather-korea-india.mp4",
+  "srt": "subs/gaeguri_ep905_ta.srt",
   "status": "scheduled",
   "series": "TEST",
   "test": true,
-  "test_format": "S4-quiz-99-fail",
-  "reference": "\"99% fail\" quiz shorts (gradient, question card, 4 coloured A-D tiles, shrinking timer, reveal, comment CTA)",
-  "slug": "quiz-99-daebak",
-  "video_id": "fdfZxD2CCWQ"
+  "test_format": "S5-would-you-rather",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views): split screen, huge picture + fat text per side, countdown badge, A/B comment CTA (no made-up vote %)",
+  "slug": "would-you-rather-korea-india",
+  "video_id": "VLVYERsxxYE",
+  "note": "moved earlier 12/18 (SY: start tests today)"
  },
  {
   "ep": 141,
@@ -1241,20 +1261,21 @@
   "video_id": "6L2-YFBOWaM"
  },
  {
-  "ep": 905,
+  "ep": 906,
   "date": "2026-12-23",
   "time": "00:15",
-  "title": "KOREA ya INDIA? Sirf EK chuno! 😱🐸",
-  "desc": "Sirf EK chuno 😱\n🍜 라면 (ramyeon) ya rajma chawal?\n🥢 젓가락 (jeotgarak) ya haath se?\n⛄ 첫눈 (cheotnun = pehli barf) ya baarish + pakode?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/tests/ep905_would-you-rather-korea-india.mp4",
-  "srt": "subs/gaeguri_ep905_ta.srt",
+  "title": "Korean khaane ki DESI TIER LIST! S kaun? 😱🐸",
+  "desc": "Korean khaana, desi ranking 😎\n팥빙수 (patbingsu) = desi gola 🍧\n냉면 (naengmyeon) = THANDE noodles?! 🧊\n호떡 (hotteok) = meetha paratha 🥞\nSahi ya galat? Comment karo 👇\n#KoreanFood #TierList #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep906_korean-food-desi-tier-list.mp4",
+  "srt": "subs/gaeguri_ep906_ta.srt",
   "status": "scheduled",
   "series": "TEST",
   "test": true,
-  "test_format": "S5-would-you-rather",
-  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views): split screen, huge picture + fat text per side, countdown badge, A/B comment CTA (no made-up vote %)",
-  "slug": "would-you-rather-korea-india",
-  "video_id": "VLVYERsxxYE"
+  "test_format": "S6-tier-list",
+  "reference": "S-to-D tier-list shorts (YouTube Culture & Trends: 1B+ views of 'tier list' videos in H1 2025; @austinfelt tier explainers ~979K likes): dark board, coloured rank labels, tiles drop in one by one, S kept for last",
+  "slug": "korean-food-desi-tier-list",
+  "video_id": "u9KT8lpLDqY",
+  "note": "moved earlier 12/18 (SY: start tests today)"
  },
  {
   "ep": 147,
@@ -1303,22 +1324,6 @@
   "series": "SAME",
   "time": "22:00",
   "video_id": "SuUkQMkZkcc"
- },
- {
-  "ep": 906,
-  "date": "2026-12-24",
-  "time": "00:15",
-  "title": "Korean khaane ki DESI TIER LIST! S kaun? 😱🐸",
-  "desc": "Korean khaana, desi ranking 😎\n팥빙수 (patbingsu) = desi gola 🍧\n냉면 (naengmyeon) = THANDE noodles?! 🧊\n호떡 (hotteok) = meetha paratha 🥞\nSahi ya galat? Comment karo 👇\n#KoreanFood #TierList #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/tests/ep906_korean-food-desi-tier-list.mp4",
-  "srt": "subs/gaeguri_ep906_ta.srt",
-  "status": "scheduled",
-  "series": "TEST",
-  "test": true,
-  "test_format": "S6-tier-list",
-  "reference": "S-to-D tier-list shorts (YouTube Culture & Trends: 1B+ views of 'tier list' videos in H1 2025; @austinfelt tier explainers ~979K likes): dark board, coloured rank labels, tiles drop in one by one, S kept for last",
-  "slug": "korean-food-desi-tier-list",
-  "video_id": "u9KT8lpLDqY"
  },
  {
   "ep": 155,
