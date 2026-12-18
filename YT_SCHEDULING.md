@@ -121,3 +121,7 @@ The raw yt_queue.json can lag a push by a few minutes. An old untitled draft "ga
 
 Note 2026-12-18 (09:41 run, 14 items: 905-906 + regular through 12/29 20:15): before clicking #done-button wait up to 12 s for the
 `a[href*="shorts/"]` link ("링크 생성 중..." can still show when date/time are already set); without it the video id is unknown.
+
+Note 2026-12-18 (12:41 run, 14 items: regular through 2027-01-05 20:15): end the upload batch at #done-button (one slow fetch pushed a trailing
+wait past the 50 s batch deadline; the video was still scheduled) and put the 2 s wait at the start of the subtitle batch. After the last video,
+page through the Shorts list once and compare every row's date with yt_queue.json (all matched, no orphans).
