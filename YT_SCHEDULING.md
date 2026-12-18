@@ -118,3 +118,6 @@ Note 2026-12-17 (15:41 run, 14 items, 901-904 + regular through 12/23 20:15): pa
 stored once in `sessionStorage` and reused after each navigation; browser calls sent in one turn run in order, so subtitles of video N and the
 upload of N+1 fit in one turn. While the dialog still says "동영상 처리 중" the video id is already in the page: `a[href*="shorts/"]`.
 The raw yt_queue.json can lag a push by a few minutes. An old untitled draft "gaeguri ep13" sits in Studio (not ours to delete; ignore).
+
+Note 2026-12-18 (09:41 run, 14 items: 905-906 + regular through 12/29 20:15): before clicking #done-button wait up to 12 s for the
+`a[href*="shorts/"]` link ("링크 생성 중..." can still show when date/time are already set); without it the video id is unknown.
