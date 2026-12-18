@@ -1248,12 +1248,13 @@
   "desc": "Sirf EK chuno 😱\n🍜 라면 (ramyeon) ya rajma chawal?\n🥢 젓가락 (jeotgarak) ya haath se?\n⛄ 첫눈 (cheotnun = pehli barf) ya baarish + pakode?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep905_would-you-rather-korea-india.mp4",
   "srt": "subs/gaeguri_ep905_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5-would-you-rather",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views): split screen, huge picture + fat text per side, countdown badge, A/B comment CTA (no made-up vote %)",
-  "slug": "would-you-rather-korea-india"
+  "slug": "would-you-rather-korea-india",
+  "video_id": "VLVYERsxxYE"
  },
  {
   "ep": 147,
