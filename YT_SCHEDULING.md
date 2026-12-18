@@ -125,3 +125,7 @@ Note 2026-12-18 (09:41 run, 14 items: 905-906 + regular through 12/29 20:15): be
 Note 2026-12-18 (12:41 run, 14 items: regular through 2027-01-05 20:15): end the upload batch at #done-button (one slow fetch pushed a trailing
 wait past the 50 s batch deadline; the video was still scheduled) and put the 2 s wait at the start of the subtitle batch. After the last video,
 page through the Shorts list once and compare every row's date with yt_queue.json (all matched, no orphans).
+
+Note 2026-12-18 (15:41 run, 14 items: regular through 2027-01-12 20:15): no errors. Right after the SRT injection a "업로드할 자막 파일 형식 선택"
+dialog can still be visible for a moment; clicking the 게시 button by JS (once a Tamil `textarea` exists) and waiting for the toast
+"타밀어 자막이 게시되었습니다" worked on every video. No test video is public yet (ep901 = 12/19 00:15), so tests.json stays empty until Monday.
