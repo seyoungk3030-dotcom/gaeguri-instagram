@@ -1,9 +1,9 @@
 {
- "at": "2026-12-19T17:55+09:00",
+ "at": "2026-12-20T18:02+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 7,
-  "media_count": 55
+  "media_count": 56
  },
  "posts": [
   {
@@ -584,15 +584,15 @@
    "id": "2027-12-08-ep403-jollyeo-sleepy-kadak-chai",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 83,
-   "views": 94,
+   "reach": 84,
+   "views": 95,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3819,
-   "ig_reels_video_view_total_time": 316992
+   "ig_reels_avg_watch_time": 3789,
+   "ig_reels_video_view_total_time": 318316
   },
   {
    "id": "2027-12-16-ep411-akkapda-what-a-waste",
@@ -724,15 +724,29 @@
    "id": "2027-04-21-ep172-door-code-vs-chaabi-guchha",
    "comments_count": 0,
    "like_count": 1,
-   "reach": 108,
-   "views": 127,
+   "reach": 109,
+   "views": 128,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4068,
-   "ig_reels_video_view_total_time": 484119
+   "ig_reels_avg_watch_time": 4059,
+   "ig_reels_video_view_total_time": 487164
+  },
+  {
+   "id": "2027-05-13-ep194-baegopa-learn",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 94,
+   "views": 119,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3440,
+   "ig_reels_video_view_total_time": 364718
   }
  ]
 }
