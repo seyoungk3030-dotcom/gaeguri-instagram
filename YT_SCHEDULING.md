@@ -129,3 +129,11 @@ page through the Shorts list once and compare every row's date with yt_queue.jso
 Note 2026-12-18 (15:41 run, 14 items: regular through 2027-01-12 20:15): no errors. Right after the SRT injection a "업로드할 자막 파일 형식 선택"
 dialog can still be visible for a moment; clicking the 게시 button by JS (once a Tamil `textarea` exists) and waiting for the toast
 "타밀어 자막이 게시되었습니다" worked on every video. No test video is public yet (ep901 = 12/19 00:15), so tests.json stays empty until Monday.
+
+Note 2026-12-21 (12:41 run, 14 items: the last 14 pending FEST episodes 237…531, 2027-06-25 → 2028-04-14; pending pool is now 0):
+duplicate guard done by paging the Shorts list in ONE JS loop (click `#navigate-after`, 2.5 s each, store id→title in sessionStorage;
+~50 s, the tool times out but the script finishes — then `computer wait` and read sessionStorage). The `?filter=TITLE` URL is ignored.
+Subtitle UI changed: after 언어 추가 → 타밀어 a "타밀어" dialog opens (제목/설명, 오디오, 수동 자막 with 추가 buttons). In the 1024x768
+frame: 수동 자막 추가 = (560,616), wait 7 s, 파일 업로드 = (155,205), inject SRT, then 게시 = (897,78). Once (ep343) 파일 업로드 needed a
+second click. A "업로드할 자막 파일 형식 선택" (타이밍 포함) dialog may still show; 게시 worked anyway, check page text "타밀어 … 1개 게시됨".
+Do NOT click a JS-found "게시" button by text: it matched a hidden one and nothing was published (ep237, fixed by the coordinate click).
