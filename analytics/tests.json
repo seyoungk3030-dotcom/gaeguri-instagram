@@ -1,1 +1,50 @@
-{}
+{
+ "902": {
+  "format": "S2-chat-story",
+  "published": "2026-12-18 20:15",
+  "video_id": "SrXNOf650hc",
+  "views": {
+   "2026-12-21 10:00": 95
+  },
+  "likes": 0,
+  "comments": 0,
+  "stayed_pct": 25.5,
+  "subs": 0
+ },
+ "901": {
+  "format": "S1-notebook-lesson",
+  "published": "2026-12-19 00:15",
+  "video_id": "ZOf8Y2WEtSs",
+  "views": {
+   "2026-12-21 10:00": 925
+  },
+  "likes": 9,
+  "comments": 0,
+  "stayed_pct": 34.6,
+  "subs": 0
+ },
+ "903": {
+  "format": "S3-breaking-news",
+  "published": "2026-12-20 00:15",
+  "video_id": "PbaQaGKCnB4",
+  "views": {
+   "2026-12-21 10:00": 201
+  },
+  "likes": 2,
+  "comments": 0,
+  "stayed_pct": 16.7,
+  "subs": 0
+ },
+ "904": {
+  "format": "S4-quiz-99-fail",
+  "published": "2026-12-21 00:15",
+  "video_id": "fdfZxD2CCWQ",
+  "views": {
+   "2026-12-21 10:00": 67
+  },
+  "likes": 0,
+  "comments": 0,
+  "stayed_pct": 23.1,
+  "subs": 0
+ }
+}
