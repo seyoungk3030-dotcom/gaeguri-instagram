@@ -1369,13 +1369,14 @@
   "desc": "Korea ke restaurant mein 'Bhaiya!' nahi chalta 😅\nWahan bolte hain: 이모 (imo) = mausi! 👩\n이모, 여기요! (imo, yeogiyo) = Aunty, idhar please!\nAap waiter ko kya bulate ho? A, B ya C? 👇\n#Webtoon #KoreaIndia #LearnKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep913_korea-restaurant-imo-webtoon.mp4",
   "srt": "subs/gaeguri_ep913_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S7-webtoon-panels",
   "reference": "WEBTOON vertical comic videos (Webtoon+Wattpad ~150M users; voiced vertical episodes since Aug 2025, Tubefilter): white page, black panel borders, speech bubbles, screentone, big Korean SFX letters, strip scrolls up panel by panel, episode header",
   "slug": "korea-restaurant-imo-webtoon",
-  "win": false
+  "win": false,
+  "video_id": "QVNqjn-ShfQ"
  },
  {
   "ep": 155,
