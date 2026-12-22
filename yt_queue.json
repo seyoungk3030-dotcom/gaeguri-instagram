@@ -1535,13 +1535,14 @@
   "desc": "Hindi: अच्छा = OK 👍\nKorean: 아차 (acha) = OOPS! galti ho gayi 😅\n아차! 지갑! = Oops! wallet bhool gaya!\nAapka favourite ACHA? A, B ya C? 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep915_acha-means-oops-pov.mp4",
   "srt": "subs/gaeguri_ep915_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S9-pov-meme",
   "reference": "'POV:' text-meme shorts/reels (one of the most-used short formats): white caption bar with plain black 'POV:' text on top, big reaction shot, outlined auto-captions, zoom punch + boom on the twist",
   "slug": "acha-means-oops-pov",
-  "win": false
+  "win": false,
+  "video_id": "D7eZ2DPZM6o"
  },
  {
   "ep": 162,
