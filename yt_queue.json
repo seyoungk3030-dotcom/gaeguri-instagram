@@ -1333,12 +1333,13 @@
   "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n아니 (ani) = nahi ✋\n몰라 (molla) = pata nahi 🤷\n좋아 (joa) = accha 👍\nComment karo: MOLLA 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep907_hindi-korean-notebook-molla.mp4",
   "srt": "subs/gaeguri_ep907_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S1v-notebook-same",
   "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
-  "slug": "hindi-korean-notebook-molla"
+  "slug": "hindi-korean-notebook-molla",
+  "video_id": "8n6taiKH-0w"
  },
  {
   "ep": 155,
