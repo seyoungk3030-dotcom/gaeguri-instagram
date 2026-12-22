@@ -137,3 +137,8 @@ Subtitle UI changed: after 언어 추가 → 타밀어 a "타밀어" dialog open
 frame: 수동 자막 추가 = (560,616), wait 7 s, 파일 업로드 = (155,205), inject SRT, then 게시 = (897,78). Once (ep343) 파일 업로드 needed a
 second click. A "업로드할 자막 파일 형식 선택" (타이밍 포함) dialog may still show; 게시 worked anyway, check page text "타밀어 … 1개 게시됨".
 Do NOT click a JS-found "게시" button by text: it matched a hidden one and nothing was published (ep237, fixed by the coordinate click).
+
+Note 2026-12-22 (09:41 run, 4 items: tests 907-910, 12/24-12/27 00:15; pending pool 0 again): duplicate guard clean (ep907 shares
+ep901's exact title — that is not a duplicate; compare video ids). Step helpers stored once as an object literal in sessionStorage.G
+and called as `(0,eval)(sessionStorage.G).inject(ep)/text(ep)/lang()/next3()/trig()/setdate(ep)/settime(ep)/link()/done()` with a
+0.1 screenshot between steps; whole upload fit in one batch, #done-button in a separate call. Subtitle coordinates from 12/21 still valid.
