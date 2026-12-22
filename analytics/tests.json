@@ -5,7 +5,8 @@
   "video_id": "SrXNOf650hc",
   "views": {
    "2026-12-21 10:00": 95,
-   "2026-12-21 15:43": 96
+   "2026-12-21 15:43": 96,
+   "2026-12-23 08:35": 96
   },
   "likes": 0,
   "comments": 0,
@@ -19,7 +20,8 @@
   "video_id": "ZOf8Y2WEtSs",
   "views": {
    "2026-12-21 10:00": 925,
-   "2026-12-21 15:43": 926
+   "2026-12-21 15:43": 926,
+   "2026-12-23 08:35": 926
   },
   "likes": 9,
   "comments": 0,
@@ -33,7 +35,8 @@
   "video_id": "PbaQaGKCnB4",
   "views": {
    "2026-12-21 10:00": 201,
-   "2026-12-21 15:43": 205
+   "2026-12-21 15:43": 205,
+   "2026-12-23 08:35": 208
   },
   "likes": 2,
   "comments": 0,
@@ -47,11 +50,43 @@
   "video_id": "fdfZxD2CCWQ",
   "views": {
    "2026-12-21 10:00": 67,
-   "2026-12-21 15:43": 70
+   "2026-12-21 15:43": 70,
+   "2026-12-23 08:35": 122
   },
   "likes": 0,
   "comments": 0,
   "stayed_pct": 22.2,
   "subs": 0
+ },
+ "905": {
+  "format": "S5-would-you-rather",
+  "published": "2026-12-22 00:15",
+  "video_id": "VLVYERsxxYE",
+  "views": {
+   "2026-12-23 08:35": 933
+  },
+  "likes": null,
+  "comments": 0,
+  "note": "33 h: 933 views = 4.5x regular median 208 (regular Shorts 12/16-12/21, read 12/23 08:35) -> POP"
+ },
+ "906": {
+  "format": "S6-tier-list",
+  "published": "2026-12-23 00:15",
+  "video_id": "u9KT8lpLDqY",
+  "views": {
+   "2026-12-23 08:35": 38
+  },
+  "likes": null,
+  "comments": 0
+ },
+ "907": {
+  "format": "S1v-notebook-same",
+  "published": "2026-12-22 23:15",
+  "video_id": "8n6taiKH-0w",
+  "views": {
+   "2026-12-23 08:35": 67
+  },
+  "likes": null,
+  "comments": 0
  }
 }

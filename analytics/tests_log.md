@@ -23,3 +23,4 @@
     - ep915 12/26 S9-pov-meme — ref 'POV:' text-meme shorts (white top bar, outlined captions, zoom punch): Korean 아차 = oops vs Hindi achha. A/B/C.
     - ep916 12/27 S10-variety-captions — ref Korean TV variety-show caption edit (예능 자막): 멍멍/야옹/두근두근 vs bhau bhau/meow/dhak dhak. A/B/C.
   Modules t11-t16 + nb_core options (ko_v, kmin, gap, rate) + Bangers font in gaeguri-studio.
+- 2026-12-23 08:35 (YT run, Studio list): ep905 S5-would-you-rather 933 views at 33 h = 4.5x the regular median 208 (18 regular Shorts 12/16-12/21) -> S5 POPS (≥2x before 48 h). Per TEST_LAB it becomes the second WIN format (alternate with S1 in the 23:15 slot). ep901 926 (flat), ep903 208, ep904 122, ep902 96, ep907 notebook-same 67 at 9 h, ep906 tier-list 38 at 8 h. Uploaded tests 913-916 + WIN 911-912 (12/24-12/27); test/WIN slots now filled through 12/27.
