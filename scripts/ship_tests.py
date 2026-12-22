@@ -18,7 +18,7 @@ for mp4 in sorted(glob.glob(f'{out}/gaeguri_ep9[0-9][0-9].mp4')):
     desc = s['yt_desc'] + '\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸'
     q.append({'ep': ep, 'date': s['date'], 'time': s['time'], 'title': s['yt_title'], 'desc': desc, 'media': rel,
               'srt': f'subs/gaeguri_ep{ep:03d}_ta.srt', 'status': 'pending', 'series': 'TEST', 'test': True,
-              'test_format': s.get('test_format', ''), 'reference': s.get('reference', ''), 'slug': s['slug']})
+              'test_format': s.get('test_format', ''), 'reference': s.get('reference', ''), 'slug': s['slug'], 'win': bool(s.get('win'))})
     n += 1
     # Instagram too (SY 2026-12-22): an EXTRA test reel on the same date (ig_plan never moves test posts)
     sch = json.load(open(f'{R}/schedule.json'))
@@ -26,7 +26,7 @@ for mp4 in sorted(glob.glob(f'{out}/gaeguri_ep9[0-9][0-9].mp4')):
         lines = s['yt_desc'].split('\n'); tags = lines[-1] if lines[-1].startswith('#') else ''
         body = '\n'.join(lines[:-1] if tags else lines)
         sch['posts'].append({'id': f"{s['date']}-ep{ep}-test-{s['slug']}", 'date': s['date'], 'ep': ep, 'title': s['yt_title'],
-                             'media': [rel], 'cover_ms': 600, 'approved': True, 'test': True,
+                             'media': [rel], 'cover_ms': 600, 'approved': True, 'test': True, 'win': bool(s.get('win')),
                              'caption': f"{body}\n\nகொரியா 🇰🇷 x இந்தியா 🇮🇳 — Gaeguri Bhai 🐸\n\n{tags} #IndianReels #Kodaikanal".strip()})
         sch['posts'].sort(key=lambda p: (p['date'], 0 if p.get('type') == 'card' else 1, 1 if p.get('test') else 0))
         json.dump(sch, open(f'{R}/schedule.json', 'w'), ensure_ascii=False, indent=1)
