@@ -1682,13 +1682,14 @@
   "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n고마워 (gomawo) = shukriya 🙏\n대박 (daebak) = kamaal! 🔥\n괜찮아 (gwaenchana) = koi baat nahi 😌\nComment karo: DAEBAK 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep912_hindi-korean-notebook-daebak.mp4",
   "srt": "subs/gaeguri_ep912_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S1v-notebook-fast",
   "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
   "slug": "hindi-korean-notebook-daebak",
-  "win": true
+  "win": true,
+  "video_id": "oki6d1cmjIs"
  },
  {
   "ep": 176,
