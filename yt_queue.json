@@ -1525,12 +1525,13 @@
   "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n사랑해 (saranghae) = pyaar hai ❤️\n진짜 (jinjja) = sach mein? 😳\n자 (ja) = so jao! (jao nahi 😂)\nComment karo: JINJJA 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep910_hindi-korean-notebook-jinjja.mp4",
   "srt": "subs/gaeguri_ep910_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S1v-notebook-yellow",
   "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
-  "slug": "hindi-korean-notebook-jinjja"
+  "slug": "hindi-korean-notebook-jinjja",
+  "video_id": "lTscI0jBVJM"
  },
  {
   "ep": 170,
