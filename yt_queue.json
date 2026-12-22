@@ -1397,12 +1397,13 @@
   "desc": "Hindi bolo, Korean ban jayega 😎\n비싸 (bissa) = mehenga 💸\n맛있어 (masisseo) = tasty 😋\n와 (wa) = wah! 🤩\nComment karo: BISSA 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep908_hindi-korean-notebook-bissa.mp4",
   "srt": "subs/gaeguri_ep908_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S1v-notebook-hook",
   "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
-  "slug": "hindi-korean-notebook-bissa"
+  "slug": "hindi-korean-notebook-bissa",
+  "video_id": "pK-RiSlOtuE"
  },
  {
   "ep": 158,
