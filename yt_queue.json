@@ -1461,12 +1461,13 @@
   "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n배고파 (baegopa) = bhookh lagi 🍜\n아이고 (aigo) = haay re 😩\n알아 (ara) = pata hai 🤓\nSabse easy kaunsa? 1, 2 ya 3? 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep909_hindi-korean-notebook-aigo.mp4",
   "srt": "subs/gaeguri_ep909_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S1v-notebook-cta",
   "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
-  "slug": "hindi-korean-notebook-aigo"
+  "slug": "hindi-korean-notebook-aigo",
+  "video_id": "a7u25Le0FoY"
  },
  {
   "ep": 162,
