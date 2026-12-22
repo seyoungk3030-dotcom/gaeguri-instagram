@@ -1600,13 +1600,14 @@
   "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n바다 (bada) = samundar 🌊 (bada nahi!)\n모자 (moja) = TOPI 🧢 (moza nahi 😂)\n바지 (baji) = pant 👖\nComment karo: MOJA 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep911_hindi-korean-notebook-moja.mp4",
   "srt": "subs/gaeguri_ep911_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S1v-notebook-voice",
   "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
   "slug": "hindi-korean-notebook-moja",
-  "win": true
+  "win": true,
+  "video_id": "ZeFoZyUJg6I"
  },
  {
   "ep": 916,
