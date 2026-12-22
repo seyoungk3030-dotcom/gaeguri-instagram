@@ -10,9 +10,10 @@ done = {p['id'] for p in json.load(open('published.json'))}
 bank = json.load(open('yt_bank.json'))
 series = lambda p: bank.get(str(p.get('ep')), ['', ''])[1]
 tomorrow = (dt.datetime.now(dt.timezone(dt.timedelta(hours=9))) + dt.timedelta(days=1)).date()
-movable = [p for p in posts if p['id'] not in done and p.get('type', 'reel') == 'reel'
+movable = [p for p in posts if p['id'] not in done and p.get('type', 'reel') == 'reel' and not p.get('test')
            and dt.date.fromisoformat(p['date']) >= tomorrow]
-fixed = {p['date'] for p in posts if p.get('type', 'reel') == 'reel' and p not in movable}
+# TEST reels (SY 12/22: tests go to Instagram too) are EXTRA posts on their own dates: they don't take a regular day.
+fixed = {p['date'] for p in posts if p.get('type', 'reel') == 'reel' and p not in movable and not p.get('test')}
 fest = [p for p in movable if series(p) == 'FEST']
 fixed |= {p['date'] for p in fest}
 rest = order([p for p in movable if series(p) != 'FEST'], series, lambda p: p['ep'], lambda p: p['id'])

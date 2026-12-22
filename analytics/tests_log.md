@@ -13,3 +13,4 @@
   - ep909 12/26 S1v-notebook-cta — only the CTA changes: "Sabse easy? 1, 2 ya 3?" instead of a word (배고파/아이고/알아).
   - ep910 12/27 S1v-notebook-yellow — only the paper colour changes: yellow legal pad (사랑해/진짜/자).
   Shared code: gaeguri-studio kit/tests/styles/nb_core.py (+ t7-t10 modules). ep905 (rather) / ep906 (tier list) stay as queued for 12/22-23. Next: compare 907 vs 901 first; if 907 also pops (≥2x), that is two popping notebook videos -> propose to SY to make it a regular format.
+- 2026-12-22: SY: tests were YouTube-only; now every test is also an extra Instagram reel on its YouTube date (905+), backlog 901/904/903/902 one per day 12/22-12/25 (notebook winner first).

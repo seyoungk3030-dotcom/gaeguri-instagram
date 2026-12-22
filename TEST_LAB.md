@@ -6,7 +6,8 @@ SY (update, same day): "기존꺼를 빨리 소진해야 되니까 기존 4편�
 fonts, layout, colours, editing rhythm, structure, hook, CTA). Only the frog (3D cut-out frames) stays. Never the lake template.
 Never copy their footage, exact script text, logos or channel branding (use made-up names like "FROG NEWS").
 
-## Slots (YouTube only; Instagram stays 1 reel/day)
+## Slots (YouTube 00:15 KST + Instagram: SY 12/22 "테스트 인스타에도" — each test is also an EXTRA IG reel on the same date,
+## posted in the 21:00-03:00 KST window next to the regular reel; ship_tests.py adds both)
 Regular stock: 12:45, 16:30, 20:15, 22:00 KST from 12/19 (yt_plan.py). TEST: ONE a day at 00:15 KST (= 20:45 IST, India's
 after-dinner phone peak). Test entries in yt_queue.json: `test: true`, `series: "TEST"`, `test_format`, `reference`, ep 901+,
 fixed date/time (yt_plan never moves them). Media in media/tests/ (keep each file < 3.5 MB; repo was 3.47 GB on 12/17).
