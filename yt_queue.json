@@ -1617,13 +1617,14 @@
   "desc": "Korean sounds, desi comparison 😆\n🐶 멍멍 (meong meong) = bhau bhau\n🐱 야옹 (yaong) = meow\n💓 두근두근 (dugeun dugeun) = dhak dhak\nSabse cute kaun? A, B ya C? 👇\n#LearnKorean #KoreanSounds #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep916_korean-animal-sounds-variety.mp4",
   "srt": "subs/gaeguri_ep916_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S10-variety-captions",
   "reference": "Korean TV variety-show caption edit (예능 자막) used by Korean shorts channels: pastel studio, corner programme-title box, big bubbly outlined captions with drop shadow, emoji stickers, springy SFX",
   "slug": "korean-animal-sounds-variety",
-  "win": false
+  "win": false,
+  "video_id": "lCmq6LWtU8Y"
  },
  {
   "ep": 170,
