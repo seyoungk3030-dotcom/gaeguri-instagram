@@ -1362,6 +1362,22 @@
   "note": "WIN slot 23:15 (SY 12/22: winning format +1 a day); moved in Studio 12/22"
  },
  {
+  "ep": 913,
+  "date": "2026-12-24",
+  "time": "00:15",
+  "title": "Korea mein waiter ko BHAIYA bola... phir 😳🐸",
+  "desc": "Korea ke restaurant mein 'Bhaiya!' nahi chalta 😅\nWahan bolte hain: 이모 (imo) = mausi! 👩\n이모, 여기요! (imo, yeogiyo) = Aunty, idhar please!\nAap waiter ko kya bulate ho? A, B ya C? 👇\n#Webtoon #KoreaIndia #LearnKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep913_korea-restaurant-imo-webtoon.mp4",
+  "srt": "subs/gaeguri_ep913_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S7-webtoon-panels",
+  "reference": "WEBTOON vertical comic videos (Webtoon+Wattpad ~150M users; voiced vertical episodes since Aug 2025, Tubefilter): white page, black panel borders, speech bubbles, screentone, big Korean SFX letters, strip scrolls up panel by panel, episode header",
+  "slug": "korea-restaurant-imo-webtoon",
+  "win": false
+ },
+ {
   "ep": 155,
   "date": "2026-12-24",
   "title": "Korea: CAFÉ mein padhai | India: TAPRI pe? ☕📚🐸",
@@ -1426,6 +1442,22 @@
   "video_id": "a7u25Le0FoY",
   "win": true,
   "note": "WIN slot 23:15 (SY 12/22: winning format +1 a day); moved in Studio 12/22"
+ },
+ {
+  "ep": 914,
+  "date": "2026-12-25",
+  "time": "00:15",
+  "title": "Korea ki LIFT mein 4 kyun NAHI hota? 🤯🐸",
+  "desc": "Korea ki lift mein 1, 2, 3... phir F! 😳\nKorean mein 4 = 사 (sa)\nAur 'maut' ka purana shabd bhi = 사 (sa)\nIsliye bahut si buildings mein 4 ki jagah F 🛗\nAapki lift mein? 4 ya F? 👇\n#Korea #FactsInHindi #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep914_korea-lift-no-4-explainer.mp4",
+  "srt": "subs/gaeguri_ep914_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S8-dark-explainer",
+  "reference": "Hindi animated 'why?' explainers like Professor of How (~12M YouTube subs; one reel 145M views in 2 days, Tribune 2025): dark navy stage + glow, one big question title, bold captions with the key word in a yellow box, one animated object, narrator",
+  "slug": "korea-lift-no-4-explainer",
+  "win": false
  },
  {
   "ep": 158,
@@ -1494,6 +1526,22 @@
   "note": "WIN slot 23:15 (SY 12/22: winning format +1 a day); moved in Studio 12/22"
  },
  {
+  "ep": 915,
+  "date": "2026-12-26",
+  "time": "00:15",
+  "title": "POV: Korean dost ko 'ACHA' sikhaya 😭🐸",
+  "desc": "Hindi: अच्छा = OK 👍\nKorean: 아차 (acha) = OOPS! galti ho gayi 😅\n아차! 지갑! = Oops! wallet bhool gaya!\nAapka favourite ACHA? A, B ya C? 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep915_acha-means-oops-pov.mp4",
+  "srt": "subs/gaeguri_ep915_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S9-pov-meme",
+  "reference": "'POV:' text-meme shorts/reels (one of the most-used short formats): white caption bar with plain black 'POV:' text on top, big reaction shot, outlined auto-captions, zoom punch + boom on the twist",
+  "slug": "acha-means-oops-pov",
+  "win": false
+ },
+ {
   "ep": 162,
   "date": "2026-12-26",
   "title": "Korean frog + '5 MINUTE AUR' = DESI? 😴⏰🐸",
@@ -1542,6 +1590,38 @@
   "video_id": "pHQW15M8Cw8"
  },
  {
+  "ep": 911,
+  "date": "2026-12-26",
+  "time": "23:15",
+  "title": "Hindi words = KOREAN words?! 30 sec mein seekho 😳🐸",
+  "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n바다 (bada) = samundar 🌊 (bada nahi!)\n모자 (moja) = TOPI 🧢 (moza nahi 😂)\n바지 (baji) = pant 👖\nComment karo: MOJA 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep911_hindi-korean-notebook-moja.mp4",
+  "srt": "subs/gaeguri_ep911_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S1v-notebook-voice",
+  "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
+  "slug": "hindi-korean-notebook-moja",
+  "win": true
+ },
+ {
+  "ep": 916,
+  "date": "2026-12-27",
+  "time": "00:15",
+  "title": "Korea mein kutta BHAU BHAU nahi karta?! 🐶🐸",
+  "desc": "Korean sounds, desi comparison 😆\n🐶 멍멍 (meong meong) = bhau bhau\n🐱 야옹 (yaong) = meow\n💓 두근두근 (dugeun dugeun) = dhak dhak\nSabse cute kaun? A, B ya C? 👇\n#LearnKorean #KoreanSounds #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep916_korean-animal-sounds-variety.mp4",
+  "srt": "subs/gaeguri_ep916_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S10-variety-captions",
+  "reference": "Korean TV variety-show caption edit (예능 자막) used by Korean shorts channels: pastel studio, corner programme-title box, big bubbly outlined captions with drop shadow, emoji stickers, springy SFX",
+  "slug": "korean-animal-sounds-variety",
+  "win": false
+ },
+ {
   "ep": 170,
   "date": "2026-12-27",
   "title": "Korean frog + HORN = DESI? 📯🚚😎🐸",
@@ -1588,6 +1668,22 @@
   "time": "22:00",
   "series": "LEARN",
   "video_id": "iO8ZEUlkyYk"
+ },
+ {
+  "ep": 912,
+  "date": "2026-12-27",
+  "time": "23:15",
+  "title": "Hindi aati hai? 30 sec mein KOREAN seekho 🔥🐸",
+  "desc": "Hindi aati hai? To Korean bhi aa jayegi 😎\n고마워 (gomawo) = shukriya 🙏\n대박 (daebak) = kamaal! 🔥\n괜찮아 (gwaenchana) = koi baat nahi 😌\nComment karo: DAEBAK 👇\n#LearnKorean #HindiKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep912_hindi-korean-notebook-daebak.mp4",
+  "srt": "subs/gaeguri_ep912_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S1v-notebook-fast",
+  "reference": "Variant of S1-notebook-lesson (ep901 popped: 696 views/48 h vs regular median 184). Orig ref: Korean creators teaching Korean through Hindi sounds (Jeongwon; Jiwon @korean.g1)",
+  "slug": "hindi-korean-notebook-daebak",
+  "win": true
  },
  {
   "ep": 176,
