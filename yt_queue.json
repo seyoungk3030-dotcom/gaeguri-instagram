@@ -1452,13 +1452,14 @@
   "desc": "Korea ki lift mein 1, 2, 3... phir F! 😳\nKorean mein 4 = 사 (sa)\nAur 'maut' ka purana shabd bhi = 사 (sa)\nIsliye bahut si buildings mein 4 ki jagah F 🛗\nAapki lift mein? 4 ya F? 👇\n#Korea #FactsInHindi #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep914_korea-lift-no-4-explainer.mp4",
   "srt": "subs/gaeguri_ep914_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S8-dark-explainer",
   "reference": "Hindi animated 'why?' explainers like Professor of How (~12M YouTube subs; one reel 145M views in 2 days, Tribune 2025): dark navy stage + glow, one big question title, bold captions with the key word in a yellow box, one animated object, narrator",
   "slug": "korea-lift-no-4-explainer",
-  "win": false
+  "win": false,
+  "video_id": "fBxt48ROLp8"
  },
  {
   "ep": 158,
