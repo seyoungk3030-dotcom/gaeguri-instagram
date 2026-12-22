@@ -12,6 +12,14 @@ Regular stock: 12:45, 16:30, 20:15, 22:00 KST from 12/19 (yt_plan.py). TEST: ONE
 after-dinner phone peak). Test entries in yt_queue.json: `test: true`, `series: "TEST"`, `test_format`, `reference`, ep 901+,
 fixed date/time (yt_plan never moves them). Media in media/tests/ (keep each file < 3.5 MB; repo was 3.47 GB on 12/17).
 
+## WIN slot (SY 2026-12-22)
+SY: "잘 나온 테스트가 있으면 그 포맷으로 만들어서 하루에 하나씩 추가해서 올려보자." -> one EXTRA Short a day at 23:15 KST
+(`test: true`, `win: true`; Instagram: extra reel the next day) = a close variant of the current winner. The 00:15 TEST slot keeps
+trying NEW reference looks. Current winner: S1 notebook lesson (ep901: 926 views / 9 likes vs regular median 184, 12/21).
+Candidate: S5 would-you-rather (ep905: 299 views in 12 h, 12/22) — if it holds ≥ 2× at 48 h it becomes a second WIN format
+(alternate the two in the WIN slot). Keep the WIN slot filled 5 days ahead. If the WIN format's last 3 variants all fall below the
+regular median, tell SY and fall back to the next best test format.
+
 ## How tests are made
 Renderer: gaeguri-studio/kit/tests/styles/engine2.py (PIL frames + edge-tts voices via the factory's gen.make_voices + ffmpeg).
 One module per style (t1_notebook.py, t2_chat.py, t3_news.py, t4_quiz.py ...) defines BEATS and build(T, total) -> background,

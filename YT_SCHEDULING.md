@@ -56,7 +56,7 @@ For each pending entry, ordered by (date, time) (skip slots already in the past:
 5. find `button "다음"` -> click it 3 times (2 s waits). Click (447,456) to expand 예약 (viewport 800x600). Screenshot.
 6. Click the date field (~(130,388)) to open the calendar; if it did not open, click again. Screenshot, click the target day.
    If the month differs, use the calendar's next-month arrow (or type the date into the calendar's text field `YYYY. M. D.` + Enter).
-7. Click the time field (~(266,388)), find the entry's time: `time` "22:00" -> "오후 10:00", "16:30" -> "오후 4:30", "01:00" -> "오전 1:00", "12:45" -> "오후 12:45", "20:15" -> "오후 8:15", "00:15" -> "오전 12:15" -> scroll_to + click.
+7. Click the time field (~(266,388)), find the entry's time: `time` "22:00" -> "오후 10:00", "16:30" -> "오후 4:30", "01:00" -> "오전 1:00", "12:45" -> "오후 12:45", "20:15" -> "오후 8:15", "00:15" -> "오전 12:15", "23:15" -> "오후 11:15" -> scroll_to + click.
    Zoom (60,360,480,420) to verify date + time.
 8. Click 예약 (~(732,535)), wait 3 s, screenshot: the dialog must say "동영상 예약됨 … <date> <time>". Read the shorts link -> video id.
 9. Subtitles: navigate `https://studio.youtube.com/video/<id>/translations`, wait 4 s, find `button "언어 추가"` -> click, find "타밀어" -> click,
@@ -142,3 +142,6 @@ Note 2026-12-22 (09:41 run, 4 items: tests 907-910, 12/24-12/27 00:15; pending p
 ep901's exact title — that is not a duplicate; compare video ids). Step helpers stored once as an object literal in sessionStorage.G
 and called as `(0,eval)(sessionStorage.G).inject(ep)/text(ep)/lang()/next3()/trig()/setdate(ep)/settime(ep)/link()/done()` with a
 0.1 screenshot between steps; whole upload fit in one batch, #done-button in a separate call. Subtitle coordinates from 12/21 still valid.
+
+- WIN slot (SY 12/22 "잘 나온 테스트 포맷으로 하루에 하나씩 추가"): from 12/22 one extra Short a day at 23:15 KST
+  (`test: true`, `win: true`) = a variant of the current winning test format (now S1 notebook lesson). Upload like other entries.
