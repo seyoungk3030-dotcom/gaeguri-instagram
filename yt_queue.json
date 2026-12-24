@@ -1699,13 +1699,14 @@
   "desc": "Koreans se poocha: roz kaunsa word? 🎤\n💪 수고하세요 (sugohaseyo) = dukaan se nikalte time 'mehnat karte raho'\n📞 여보세요 (yeoboseyo) = phone wala hello\n👋 안녕 (annyeong) = hi bhi, bye bhi!\nFavourite kaunsa? A, B ya C? 👇\n#LearnKorean #KoreanInHindi #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep918_street-interview-daily-korean-words.mp4",
   "srt": "subs/gaeguri_ep918_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S11-street-interview",
   "reference": "Korean street-interview channels (ASIAN BOSS, ~3M subs; Seoul 'asking Koreans' shorts): blurred neon night street + handheld drift, foam mic with cube flag, black question box on top, big white bold subtitles with yellow key word, name-tag lower thirds, zoom punch on each answer. Passers-by are cartoon characters (no real people)",
   "slug": "street-interview-daily-korean-words",
-  "win": false
+  "win": false,
+  "video_id": "Ab63xjsfq2o"
  },
  {
   "ep": 176,
