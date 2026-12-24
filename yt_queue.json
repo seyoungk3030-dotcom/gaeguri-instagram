@@ -1764,13 +1764,14 @@
   "desc": "Sirf EK chuno 😱\n🍧 빙수 (bingsu = Korean shaved ice) ya matka kulfi?\n🚇 지하철 (jihacheol = subway) ya auto rickshaw?\n🎤 노래방 (noraebang = karaoke room) ya ghar pe antakshari?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep917_would-you-rather-bingsu-subway.mp4",
   "srt": "subs/gaeguri_ep917_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-same (WIN control: exact ep905 look/hook/countdown/CTA; only the 3 cards are new)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (933 views at 33 h = 4.5x regular median)",
   "slug": "would-you-rather-bingsu-subway",
-  "win": true
+  "win": true,
+  "video_id": "rpAeQlEIZAg"
  },
  {
   "ep": 182,
