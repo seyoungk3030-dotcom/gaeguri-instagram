@@ -1774,6 +1774,22 @@
   "video_id": "rpAeQlEIZAg"
  },
  {
+  "ep": 920,
+  "date": "2026-12-29",
+  "time": "00:15",
+  "title": "Emoji + Emoji = KOREAN word? 💧+🥩 = ? 🐸",
+  "desc": "Emoji jodo, Korean word banao 🤯\n💧 물 (mul = paani) + 🥩 고기 (gogi = meat) = 물고기 = machhli!\n🔥 불 (bul = aag) + 고기 = 불고기 (bulgogi)\n👁️ 눈 (nun = aankh) + 물 = 눈물 = aansoo\nSabse funny kaunsa? A, B ya C? 👇\n#LearnKorean #KoreanInHindi #EmojiQuiz\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep920_emoji-math-korean-words.mp4",
+  "srt": "subs/gaeguri_ep920_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S12-emoji-puzzle",
+  "reference": "Emoji-quiz channels ('Guess the WORD by Emojis'; e.g. Quiz Alien ~459K subs / 31M views): purple-pink gradient + floating confetti dots, LEVEL pill, white card with huge emojis joined by '+', '= ?' slot, draining 3-2-1 timer bar, green answer reveal with ding, faster each level. Twist: emojis add up to real Korean compound words",
+  "slug": "emoji-math-korean-words",
+  "win": false
+ },
+ {
   "ep": 182,
   "date": "2026-12-29",
   "title": "Korea: NO monthly rent?! 🏠💰🐸",
@@ -1820,6 +1836,22 @@
   "time": "22:00",
   "series": "KDRAMA",
   "video_id": "3pFCBK-etsI"
+ },
+ {
+  "ep": 919,
+  "date": "2026-12-29",
+  "time": "23:15",
+  "title": "KOREA ya INDIA? 3 SECOND mein chuno! ⏱️🐸",
+  "desc": "3 second, ek choice ⏱️\n🍙 김밥 (gimbap = Korean rice roll) ya kathi roll?\n🏪 편의점 (pyeonuijeom = 24 hour store) ya kirana wale bhaiya?\n🍗 치킨 (chikin = Korean fried chicken) ya tandoori chicken?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep919_would-you-rather-gimbap-convenience-store.mp4",
+  "srt": "subs/gaeguri_ep919_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S5v-rather-hook (WIN: ONE change vs ep905 = hook wording '3 SECOND mein chuno!' instead of 'sirf EK chuno!'; same look/countdown/frog's pick/A-B CTA)",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
+  "slug": "would-you-rather-gimbap-convenience-store",
+  "win": true
  },
  {
   "ep": 195,
