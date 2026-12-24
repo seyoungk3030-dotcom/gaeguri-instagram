@@ -152,3 +152,8 @@ Note 2026-12-23 (08:30 run, 6 items: tests 913-916 + WIN 911-912, 12/24-12/27; p
 s.nonce=document.querySelector('script[nonce]').nonce; s.textContent=p.createScript('window.G='+localStorage.GG); document.head.appendChild(s)`
 -> `G.inject(ep)/text()/lang()/next3()/trig()/setdate()/settime()/link()/done()`. Run the loader ~3 s after navigate (too early = G undefined).
 After #done-button the edit page can briefly say 공개 상태 "대기 중" while the upload finishes; it turned to 예약됨 a minute later.
+
+Note 2026-12-24 (09:41 run, 2 items: tests 918 12/28 00:15 + WIN 917 12/28 23:15; pending pool 0): Studio was switched to another
+channel of the same Google account ("One Line Korean") and our channel URL returned 403 "이 페이지를 볼 권한이 없습니다". Fix: avatar
+(983,32) -> 계정 전환 -> "Gaeguri Bhai @gaeguribhai", then reload our URL. Check the channel name first on every run. localStorage.GG
+loader still works.
