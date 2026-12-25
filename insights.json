@@ -1,9 +1,9 @@
 {
- "at": "2026-12-24T18:54+09:00",
+ "at": "2026-12-25T18:56+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 7,
-  "media_count": 62
+  "media_count": 64
  },
  "posts": [
   {
@@ -794,35 +794,35 @@
    "id": "2026-12-22-ep905-test-would-you-rather-korea-india",
    "comments_count": 0,
    "like_count": 1,
-   "reach": 168,
-   "views": 195,
+   "reach": 169,
+   "views": 196,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3942,
-   "ig_reels_video_view_total_time": 662294
+   "ig_reels_avg_watch_time": 3944,
+   "ig_reels_video_view_total_time": 666647
   },
   {
    "id": "2026-12-22-ep901-test-hindi-to-korean-notebook",
    "comments_count": 0,
    "like_count": 2,
-   "reach": 101,
-   "views": 157,
+   "reach": 112,
+   "views": 175,
    "likes": 2,
    "comments": 0,
    "shares": 0,
-   "saved": 2,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 4841,
-   "ig_reels_video_view_total_time": 668168
+   "saved": 4,
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 5385,
+   "ig_reels_video_view_total_time": 818619
   },
   {
    "id": "2027-08-26-ep299-hyeong-bhaiya-learn",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 89,
+   "reach": 90,
    "views": 121,
    "likes": 0,
    "comments": 0,
@@ -831,6 +831,34 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6242,
    "ig_reels_video_view_total_time": 649261
+  },
+  {
+   "id": "2026-12-23-ep906-test-korean-food-desi-tier-list",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 123,
+   "views": 132,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3361,
+   "ig_reels_video_view_total_time": 413523
+  },
+  {
+   "id": "2026-12-23-ep907-win-hindi-korean-notebook-molla",
+   "comments_count": 0,
+   "like_count": 1,
+   "reach": 155,
+   "views": 195,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "saved": 3,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 7487,
+   "ig_reels_video_view_total_time": 1190444
   }
  ]
 }
