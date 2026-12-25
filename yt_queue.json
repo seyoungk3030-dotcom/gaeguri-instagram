@@ -1854,6 +1854,22 @@
   "win": true
  },
  {
+  "ep": 922,
+  "date": "2026-12-30",
+  "time": "00:15",
+  "title": "Korean lesson: iska matlab kya hai? A, B ya C? 🐸",
+  "desc": "Korean lesson time 📱\n잘 자 (jal ja) = good night 🌙\n화이팅 (hwaiting) = fight nahi... 'you can do it!' 💪\n잘 먹겠습니다 (jal meokgetseumnida) = khane se pehle bolte hain... matlab? A, B ya C? Comment karo 👇\n#LearnKorean #KoreanInHindi #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep922_app-lesson-jal-ja-hwaiting.mp4",
+  "srt": "subs/gaeguri_ep922_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S13-app-lesson (language-app lesson screen: white UI, progress bar + hearts, character + speech bubble, chunky A/B/C tiles, green CHECK, green 'correct' / red 'wrong' banner; frog gets one wrong)",
+  "reference": "Language-learning-app lesson shorts/memes (Duolingo-style lesson screen; Duolingo's YouTube Shorts views +430% in one year, Tubefilter 2025) — look only, made-up app 'GAEGURI CLASS', no logo/owl",
+  "slug": "app-lesson-jal-ja-hwaiting",
+  "win": false
+ },
+ {
   "ep": 195,
   "date": "2026-12-30",
   "title": "K-drama twist: BACHPAN mein mile the! 😱💛🐸",
@@ -1900,6 +1916,22 @@
   "series": "SAME",
   "time": "22:00",
   "video_id": "xnfpfI8Hk_M"
+ },
+ {
+  "ep": 921,
+  "date": "2026-12-30",
+  "time": "23:15",
+  "title": "KOREA ya INDIA? Sirf EK chuno! Street food 😋🐸",
+  "desc": "Sirf EK chuno 😋\n🍢 떡볶이 (tteokbokki = spicy rice cakes) ya pani puri?\n🐟 붕어빵 (bungeoppang = fish-shaped sweet bread) ya garam jalebi?\n📺 드라마 (deurama = K-drama) ya masala movie?\nLast wala: KOREA ya INDIA? 1 word mein comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep921_would-you-rather-tteokbokki-bungeoppang.mp4",
+  "srt": "subs/gaeguri_ep921_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S5v-rather-cta (WIN: ONE change vs ep905 = CTA: 'KOREA ya INDIA? 1 WORD comment!' (voice + end card) instead of 'A ya B? comment karo'; same look/hook/countdown/frog's pick)",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
+  "slug": "would-you-rather-tteokbokki-bungeoppang",
+  "win": true
  },
  {
   "ep": 198,
