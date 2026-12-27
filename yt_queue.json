@@ -2014,6 +2014,22 @@
   "win": true
  },
  {
+  "ep": 926,
+  "date": "2027-01-01",
+  "time": "00:15",
+  "title": "Korea ke New Year ke TOP 3 rivaaj! #1 kaunsa? 🎉🐸",
+  "desc": "Korea ka New Year TOP 3 🎉\n#3 복주머니 (bokjumeoni = lucky potli)\n#2 해돋이 (haedoji = 1 Jan ki pehli sunrise dekhna)\n#1 떡국 (tteokguk = New Year rice cake soup)\nAap kaunsa try karoge: 3, 2 ya 1? Comment karo 👇\n#LearnKorean #KoreaIndia #HappyNewYear\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep926_top3-korea-new-year-tteokguk-haedoji.mp4",
+  "srt": "subs/gaeguri_ep926_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S15-top3-countdown (near-black film-grain screen + vignette, huge gold Bebas Neue rank numbers #3 -> #2 -> #1 sliding in, white-framed clip window with the item, red name strip with Hangul + Hinglish meaning, 3-2-1 progress pills, '? ? ?' teaser on frame 1, recap card + 'COMMENT: 3 / 2 / 1')",
+  "reference": "Top-10/Top-3 countdown channels (WatchMojo, 25M+ YouTube subs) — look only, no footage/text/logo (made-up 'TOP 3')",
+  "slug": "top3-korea-new-year-tteokguk-haedoji",
+  "win": false
+ },
+ {
   "ep": 203,
   "date": "2027-01-01",
   "title": "Kodai baarish = CURRENT POCHU! 🕯️🌧️🐸",
@@ -2060,6 +2076,22 @@
   "series": "FEST",
   "time": "22:00",
   "video_id": "tqcH7fXl07Y"
+ },
+ {
+  "ep": 925,
+  "date": "2027-01-01",
+  "time": "23:15",
+  "title": "KOREA ya INDIA? Sirf EK chuno! New Year edition 🎉🐸",
+  "desc": "Sirf EK chuno 🎉\n🍲 떡국 (tteokguk = Korean New Year rice cake soup) ya gajar ka halwa?\n🥟 호빵 (hoppang = Korean winter steam bun) ya garam samosa?\n🛷 눈썰매 (nunsseolmae = snow sled) ya Kodai boat ride?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep925_would-you-rather-tteokguk-hoppang-sled.mp4",
+  "srt": "subs/gaeguri_ep925_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S5v-rather-colour (WIN: ONE change vs ep905 = COLOURS: top purple / bottom orange instead of red / blue; same layout/hook/countdown/frog's pick/A-B CTA/pause lengths)",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
+  "slug": "would-you-rather-tteokguk-hoppang-sled",
+  "win": true
  },
  {
   "ep": 210,
