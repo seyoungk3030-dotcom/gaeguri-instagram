@@ -2089,13 +2089,14 @@
   "desc": "Sirf EK chuno 🎉\n🍲 떡국 (tteokguk = Korean New Year rice cake soup) ya gajar ka halwa?\n🥟 호빵 (hoppang = Korean winter steam bun) ya garam samosa?\n🛷 눈썰매 (nunsseolmae = snow sled) ya Kodai boat ride?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep925_would-you-rather-tteokguk-hoppang-sled.mp4",
   "srt": "subs/gaeguri_ep925_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-colour (WIN: ONE change vs ep905 = COLOURS: top purple / bottom orange instead of red / blue; same layout/hook/countdown/frog's pick/A-B CTA/pause lengths)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
   "slug": "would-you-rather-tteokguk-hoppang-sled",
-  "win": true
+  "win": true,
+  "video_id": "lU0F2Pax9Hs"
  },
  {
   "ep": 928,
