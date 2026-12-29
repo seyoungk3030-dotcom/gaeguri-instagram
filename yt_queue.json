@@ -2174,6 +2174,22 @@
   "win": true
  },
  {
+  "ep": 930,
+  "date": "2027-01-03",
+  "time": "00:15",
+  "title": "3 FARK dhoondo! Sirf 1% pakad paate hain 🐸",
+  "desc": "Upar aur neeche — 3 fark hain 🔍\n🍊 귤 (gyul = Korean mandarin, Korea ka winter snack)\n🍙 주먹밥 (jumeokbap = Korean rice ball)\nTeesra fark kahan hai? A, B ya C? Comment karo 👇\n#SpotTheDifference #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep930_spot-the-difference-gyul-jumeokbap.mp4",
+  "srt": "subs/gaeguri_ep930_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S17-spot-the-difference (bright yellow halftone page, two identical cartoon room pictures stacked in thick white frames with dark outline, chunky ChangaOne header '3 FARK DHOONDO!', timer bar draining green -> red with ticks + buzzer, red circles popping on each difference with a Hangul word card, 3rd difference left open: dashed A/B/C candidate rings, 'COMMENT: A / B / C')",
+  "reference": "Faceless 'Spot 3 Differences' puzzle channels (Quizonaut Turtle: 44K subs / 13.6M views, top 'Spot 3 Differences' 484K = 44x typical, OutlierKit 12/28; Quiz Alien: 461K subs / 31.9M views, quiz + 'find the odd one out', NexLev 12/28) — look only, no footage/text/logo (made-up 'FROG PUZZLE')",
+  "slug": "spot-the-difference-gyul-jumeokbap",
+  "win": false
+ },
+ {
   "ep": 214,
   "date": "2027-01-03",
   "title": "Korea mein CARD, India mein QR! 💳📱🐸",
@@ -2220,6 +2236,22 @@
   "time": "22:00",
   "series": "KR",
   "video_id": "XrJ8RnfLxSo"
+ },
+ {
+  "ep": 929,
+  "date": "2027-01-03",
+  "time": "23:15",
+  "title": "KOREA ya INDIA? Sirf EK chuno! Bingsu ya Kulfi? 🐸",
+  "desc": "Sirf EK chuno 🍙\n🍙 주먹밥 (jumeokbap = Korean rice ball) ya Kolkata kathi roll?\n🍧 빙수 (bingsu = Korean shaved-ice dessert) ya matka kulfi?\n🚇 지하철 (jihacheol = metro) ya auto-rickshaw?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep929_would-you-rather-jumeokbap-bingsu-metro.mp4",
+  "srt": "subs/gaeguri_ep929_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S5v-rather-pick (WIN: ONE change vs ep905 = the frog's pick goes to the KOREA side (A, top) on both cards instead of India (B); same look/hook/countdown/A-B CTA/ko_f voice/pause lengths)",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
+  "slug": "would-you-rather-jumeokbap-bingsu-metro",
+  "win": true
  },
  {
   "ep": 217,
