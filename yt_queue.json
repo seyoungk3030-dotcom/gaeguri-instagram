@@ -1942,13 +1942,14 @@
   "desc": "Korean New Year wish ✍️\n새해 복 많이 받으세요 (saehae bok mani badeuseyo)\n새해 = naya saal, 복 = kismat/khushi, 많이 = bahut saari, 받으세요 = please le lo!\nKISMAT wala word kaunsa? A 새해, B 복 ya C 많이? Comment karo 👇\n#LearnKorean #KoreanInHindi #HappyNewYear\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep924_whiteboard-saehae-bok-mani-badeuseyo.mp4",
   "srt": "subs/gaeguri_ep924_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S14-whiteboard-explainer (white paper, everything written live in black marker with the pen tip visible, one red + one blue marker, simple doodles per word, numbered 2x2 word grid, fast narration, almost no music; A/B/C recall question)",
   "reference": "Hand-drawn whiteboard explainers (MinutePhysics, ~6M YouTube subs, creatordb Oct 2026; same look in Hindi faceless whiteboard-animation channels) — look only, no footage/text/logo",
   "slug": "whiteboard-saehae-bok-mani-badeuseyo",
-  "win": false
+  "win": false,
+  "video_id": "PoqutFmswfc"
  },
  {
   "ep": 198,
