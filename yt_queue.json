@@ -2024,13 +2024,14 @@
   "desc": "Korea ka New Year TOP 3 🎉\n#3 복주머니 (bokjumeoni = lucky potli)\n#2 해돋이 (haedoji = 1 Jan ki pehli sunrise dekhna)\n#1 떡국 (tteokguk = New Year rice cake soup)\nAap kaunsa try karoge: 3, 2 ya 1? Comment karo 👇\n#LearnKorean #KoreaIndia #HappyNewYear\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep926_top3-korea-new-year-tteokguk-haedoji.mp4",
   "srt": "subs/gaeguri_ep926_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S15-top3-countdown (near-black film-grain screen + vignette, huge gold Bebas Neue rank numbers #3 -> #2 -> #1 sliding in, white-framed clip window with the item, red name strip with Hangul + Hinglish meaning, 3-2-1 progress pills, '? ? ?' teaser on frame 1, recap card + 'COMMENT: 3 / 2 / 1')",
   "reference": "Top-10/Top-3 countdown channels (WatchMojo, 25M+ YouTube subs) — look only, no footage/text/logo (made-up 'TOP 3')",
   "slug": "top3-korea-new-year-tteokguk-haedoji",
-  "win": false
+  "win": false,
+  "video_id": "set0OsKbDes"
  },
  {
   "ep": 203,
