@@ -2188,13 +2188,14 @@
   "desc": "Upar aur neeche — 3 fark hain 🔍\n🍊 귤 (gyul = Korean mandarin, Korea ka winter snack)\n🍙 주먹밥 (jumeokbap = Korean rice ball)\nTeesra fark kahan hai? A, B ya C? Comment karo 👇\n#SpotTheDifference #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep930_spot-the-difference-gyul-jumeokbap.mp4",
   "srt": "subs/gaeguri_ep930_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S17-spot-the-difference (bright yellow halftone page, two identical cartoon room pictures stacked in thick white frames with dark outline, chunky ChangaOne header '3 FARK DHOONDO!', timer bar draining green -> red with ticks + buzzer, red circles popping on each difference with a Hangul word card, 3rd difference left open: dashed A/B/C candidate rings, 'COMMENT: A / B / C')",
   "reference": "Faceless 'Spot 3 Differences' puzzle channels (Quizonaut Turtle: 44K subs / 13.6M views, top 'Spot 3 Differences' 484K = 44x typical, OutlierKit 12/28; Quiz Alien: 461K subs / 31.9M views, quiz + 'find the odd one out', NexLev 12/28) — look only, no footage/text/logo (made-up 'FROG PUZZLE')",
   "slug": "spot-the-difference-gyul-jumeokbap",
-  "win": false
+  "win": false,
+  "video_id": "JP3zlY7rV9E"
  },
  {
   "ep": 214,
