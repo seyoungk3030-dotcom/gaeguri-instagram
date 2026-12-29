@@ -2106,13 +2106,14 @@
   "desc": "Ek line, pen mat uthao ✏️\nㅁ (mieum) = M sound, ㅇ (ieung) = NG sound — dono ek line mein ban gaye!\nAb test: ㄹ (R/L), ㅂ (B), ㅎ (H) — kaunsa ek line mein banega?\nA, B ya C? Comment karo 👇\n#LearnKorean #Puzzle #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep928_one-line-puzzle-hangul-letters.mp4",
   "srt": "subs/gaeguri_ep928_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S16-one-line-puzzle (light-grey page, white puzzle board, thick black shape with corner dots, red line traced live with a pen tip + green check, bold black Russo One caption with the rule in red, A/B/C letter challenge, 'JAWAB hai?' then 'COMMENT: A / B / C'; teaches Hangul ㅁ=M, ㅇ=NG, ㄹ/ㅂ/ㅎ)",
   "reference": "'One line draws the entire shape, lines cannot overlap' puzzle shorts (interesting challenge @interestingchallenge003: 2.74M subs, ~1.6B views, top videos 121M-210M; vidIQ 2026-12-28) — look only, no footage/text/logo (made-up 'FROG PUZZLE')",
   "slug": "one-line-puzzle-hangul-letters",
-  "win": false
+  "win": false,
+  "video_id": "gO95EJIzwD0"
  },
  {
   "ep": 210,
