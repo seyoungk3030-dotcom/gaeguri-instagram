@@ -1781,7 +1781,7 @@
   "desc": "Emoji jodo, Korean word banao 🤯\n💧 물 (mul = paani) + 🥩 고기 (gogi = meat) = 물고기 = machhli!\n🔥 불 (bul = aag) + 고기 = 불고기 (bulgogi)\n👁️ 눈 (nun = aankh) + 물 = 눈물 = aansoo\nSabse funny kaunsa? A, B ya C? 👇\n#LearnKorean #KoreanInHindi #EmojiQuiz\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep920_emoji-math-korean-words.mp4",
   "srt": "subs/gaeguri_ep920_ta.srt",
-  "status": "pending",
+  "status": "skipped_past",
   "series": "TEST",
   "test": true,
   "test_format": "S12-emoji-puzzle",
@@ -1845,7 +1845,7 @@
   "desc": "3 second, ek choice ⏱️\n🍙 김밥 (gimbap = Korean rice roll) ya kathi roll?\n🏪 편의점 (pyeonuijeom = 24 hour store) ya kirana wale bhaiya?\n🍗 치킨 (chikin = Korean fried chicken) ya tandoori chicken?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep919_would-you-rather-gimbap-convenience-store.mp4",
   "srt": "subs/gaeguri_ep919_ta.srt",
-  "status": "pending",
+  "status": "skipped_past",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-hook (WIN: ONE change vs ep905 = hook wording '3 SECOND mein chuno!' instead of 'sirf EK chuno!'; same look/countdown/frog's pick/A-B CTA)",
@@ -1861,7 +1861,7 @@
   "desc": "Korean lesson time 📱\n잘 자 (jal ja) = good night 🌙\n화이팅 (hwaiting) = fight nahi... 'you can do it!' 💪\n잘 먹겠습니다 (jal meokgetseumnida) = khane se pehle bolte hain... matlab? A, B ya C? Comment karo 👇\n#LearnKorean #KoreanInHindi #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep922_app-lesson-jal-ja-hwaiting.mp4",
   "srt": "subs/gaeguri_ep922_ta.srt",
-  "status": "pending",
+  "status": "skipped_past",
   "series": "TEST",
   "test": true,
   "test_format": "S13-app-lesson (language-app lesson screen: white UI, progress bar + hearts, character + speech bubble, chunky A/B/C tiles, green CHECK, green 'correct' / red 'wrong' banner; frog gets one wrong)",
@@ -2902,6 +2902,23 @@
   "video_id": "fmTycIo7MKo"
  },
  {
+  "ep": 130,
+  "date": "2027-01-17",
+  "title": "Korea: 18 MAHINE army. India: 18 SAAL exam? 😂🐸",
+  "desc": "Korea 🇰🇷: zyaadatar ladke ~18 mahine army service karte hain 🎖️\nIndia 🇮🇳: 'beta, sarkari naukri!' 📚\nKorea mein 18 mahine... India mein exam ki taiyaari kabhi khatam hi nahi 😂\nSarkari naukri — HAAN ya NAA? 👇\n#KoreaVsIndia #SarkariNaukri #KoreaFacts\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/reels/ep130_army-18-months-vs-sarkari-exam.mp4",
+  "srt": "subs/gaeguri_ep130_ta.srt",
+  "status": "scheduled",
+  "series": "VS",
+  "time": "20:15",
+  "video_id": "Bp9hULOjjx4",
+  "resched": true,
+  "resched_from": [
+   "2027-07-02",
+   "22:00"
+  ]
+ },
+ {
   "ep": 481,
   "date": "2027-01-17",
   "title": "Korea restaurant: FREE 물티슈! 🧻🐸",
@@ -2912,6 +2929,23 @@
   "time": "22:00",
   "series": "KR",
   "video_id": "cgBHQWUspcc"
+ },
+ {
+  "ep": 125,
+  "date": "2027-01-18",
+  "title": "Korean FRIED chicken vs BUTTER chicken 🍗🧈🐸",
+  "desc": "Round 1 🇰🇷: Korean fried chicken — do baar fry, super crispy 🍗\nRound 2 🇮🇳: butter chicken + naan 🧈🫓\nMera fusion: fried chicken ko butter gravy mein dip 😎\nTeam CRISPY ya team BUTTER? 👇\n#KoreanFood #IndianFood #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/reels/ep125_korean-fried-vs-butter-chicken.mp4",
+  "srt": "subs/gaeguri_ep125_ta.srt",
+  "status": "scheduled",
+  "series": "FOOD",
+  "time": "12:45",
+  "video_id": "hte0toHnn50",
+  "resched": true,
+  "resched_from": [
+   "2027-07-02",
+   "16:30"
+  ]
  },
  {
   "ep": 428,
@@ -2926,6 +2960,23 @@
   "video_id": "jZJL0jcnNuQ"
  },
  {
+  "ep": 116,
+  "date": "2027-01-18",
+  "title": "Korea mein har 5 mein 1 = KIM! 😱 India? Lamba naam 😂🐸",
+  "desc": "Korea mein lagbhag har 5 mein 1 insaan ka surname: KIM 😱\nKim + Lee + Park = lagbhag aadha Korea!\nNaam: 3 syllable, surname PEHLE ☝️\nAur mere Tamil dost ka naam... abhi form pe likh raha hai ✍️😂\nAapke naam mein kitne words? 👇\n#KoreanNames #DesiNames #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/reels/ep116_kim-lee-park-vs-long-names.mp4",
+  "srt": "subs/gaeguri_ep116_ta.srt",
+  "status": "scheduled",
+  "series": "VS",
+  "time": "20:15",
+  "video_id": "N7br1bV1f0E",
+  "resched": true,
+  "resched_from": [
+   "2027-07-01",
+   "22:00"
+  ]
+ },
+ {
   "ep": 486,
   "date": "2027-01-18",
   "title": "Korea: khana khao, BARTAN BAHAR rakho! 🍜🐸",
@@ -2938,6 +2989,23 @@
   "video_id": "ScCLIdryYAQ"
  },
  {
+  "ep": 105,
+  "date": "2027-01-19",
+  "title": "Kodai ka phool: 12 SAAL mein EK BAAR! 💜🐸",
+  "desc": "Kodai ki pahaadiyon ka sabse special phool — Neelakurinji (குறிஞ்சி) 💜\n12 saal mein ek baar khilta hai... poori pahaadi neeli-baingani! 🏔️\nKorea mein cherry blossom har saal 🌸 — Kurinji ke liye 12 saal ka intezaar ⏳\nAapne Kurinji dekha hai? HAAN ya NAA? 👇\n#Kodaikanal #Kurinji #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/reels/ep105_kurinji-12-years.mp4",
+  "srt": "subs/gaeguri_ep105_ta.srt",
+  "status": "scheduled",
+  "series": "KODAI",
+  "time": "12:45",
+  "video_id": "-ePgZcHO2BM",
+  "resched": true,
+  "resched_from": [
+   "2027-07-01",
+   "16:30"
+  ]
+ },
+ {
   "ep": 488,
   "date": "2027-01-19",
   "title": "Korea mein school saal MARCH se! 🎒🌸🐸",
@@ -2948,6 +3016,23 @@
   "time": "16:30",
   "series": "KR",
   "video_id": "-JVQfHwOoAE"
+ },
+ {
+  "ep": 99,
+  "date": "2027-01-19",
+  "title": "Korea: 100 DIN ki party! India: 'kitne SAAL?' 💑😂🐸",
+  "desc": "Korea mein couples 100 din poore hone pe celebrate karte hain — 백일 (baegil) 💐🎂\nIndia mein aunty poochti hai: 'kitne SAAL ho gaye?' 😂\nKorea din ginta hai, India saal 📆\n100 din ya 100 saal? 👇\n#KoreanCouple #DesiAunty #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/reels/ep099_100-days-vs-kitne-saal.mp4",
+  "srt": "subs/gaeguri_ep099_ta.srt",
+  "status": "scheduled",
+  "series": "VS",
+  "time": "20:15",
+  "video_id": "SHF9qPiEL9g",
+  "resched": true,
+  "resched_from": [
+   "2027-06-30",
+   "22:00"
+  ]
  },
  {
   "ep": 63,
@@ -6812,66 +6897,6 @@
   "series": "VS",
   "time": "16:30",
   "video_id": "7DjHpGAwl7g"
- },
- {
-  "ep": 99,
-  "date": "2027-06-30",
-  "title": "Korea: 100 DIN ki party! India: 'kitne SAAL?' 💑😂🐸",
-  "desc": "Korea mein couples 100 din poore hone pe celebrate karte hain — 백일 (baegil) 💐🎂\nIndia mein aunty poochti hai: 'kitne SAAL ho gaye?' 😂\nKorea din ginta hai, India saal 📆\n100 din ya 100 saal? 👇\n#KoreanCouple #DesiAunty #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/reels/ep099_100-days-vs-kitne-saal.mp4",
-  "srt": "subs/gaeguri_ep099_ta.srt",
-  "status": "scheduled",
-  "series": "VS",
-  "time": "22:00",
-  "video_id": "SHF9qPiEL9g"
- },
- {
-  "ep": 105,
-  "date": "2027-07-01",
-  "title": "Kodai ka phool: 12 SAAL mein EK BAAR! 💜🐸",
-  "desc": "Kodai ki pahaadiyon ka sabse special phool — Neelakurinji (குறிஞ்சி) 💜\n12 saal mein ek baar khilta hai... poori pahaadi neeli-baingani! 🏔️\nKorea mein cherry blossom har saal 🌸 — Kurinji ke liye 12 saal ka intezaar ⏳\nAapne Kurinji dekha hai? HAAN ya NAA? 👇\n#Kodaikanal #Kurinji #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/reels/ep105_kurinji-12-years.mp4",
-  "srt": "subs/gaeguri_ep105_ta.srt",
-  "status": "scheduled",
-  "series": "KODAI",
-  "time": "16:30",
-  "video_id": "-ePgZcHO2BM"
- },
- {
-  "ep": 116,
-  "date": "2027-07-01",
-  "title": "Korea mein har 5 mein 1 = KIM! 😱 India? Lamba naam 😂🐸",
-  "desc": "Korea mein lagbhag har 5 mein 1 insaan ka surname: KIM 😱\nKim + Lee + Park = lagbhag aadha Korea!\nNaam: 3 syllable, surname PEHLE ☝️\nAur mere Tamil dost ka naam... abhi form pe likh raha hai ✍️😂\nAapke naam mein kitne words? 👇\n#KoreanNames #DesiNames #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/reels/ep116_kim-lee-park-vs-long-names.mp4",
-  "srt": "subs/gaeguri_ep116_ta.srt",
-  "status": "scheduled",
-  "series": "VS",
-  "time": "22:00",
-  "video_id": "N7br1bV1f0E"
- },
- {
-  "ep": 125,
-  "date": "2027-07-02",
-  "title": "Korean FRIED chicken vs BUTTER chicken 🍗🧈🐸",
-  "desc": "Round 1 🇰🇷: Korean fried chicken — do baar fry, super crispy 🍗\nRound 2 🇮🇳: butter chicken + naan 🧈🫓\nMera fusion: fried chicken ko butter gravy mein dip 😎\nTeam CRISPY ya team BUTTER? 👇\n#KoreanFood #IndianFood #KoreaVsIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/reels/ep125_korean-fried-vs-butter-chicken.mp4",
-  "srt": "subs/gaeguri_ep125_ta.srt",
-  "status": "scheduled",
-  "series": "FOOD",
-  "time": "16:30",
-  "video_id": "hte0toHnn50"
- },
- {
-  "ep": 130,
-  "date": "2027-07-02",
-  "title": "Korea: 18 MAHINE army. India: 18 SAAL exam? 😂🐸",
-  "desc": "Korea 🇰🇷: zyaadatar ladke ~18 mahine army service karte hain 🎖️\nIndia 🇮🇳: 'beta, sarkari naukri!' 📚\nKorea mein 18 mahine... India mein exam ki taiyaari kabhi khatam hi nahi 😂\nSarkari naukri — HAAN ya NAA? 👇\n#KoreaVsIndia #SarkariNaukri #KoreaFacts\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
-  "media": "media/reels/ep130_army-18-months-vs-sarkari-exam.mp4",
-  "srt": "subs/gaeguri_ep130_ta.srt",
-  "status": "scheduled",
-  "series": "VS",
-  "time": "22:00",
-  "video_id": "Bp9hULOjjx4"
  },
  {
   "ep": 262,
