@@ -2171,13 +2171,14 @@
   "desc": "Sirf EK chuno 🍚\n🍚 비빔밥 (bibimbap = Korean mixed rice bowl) ya dum biryani?\n🥤 식혜 (sikhye = meetha Korean rice drink) ya meethi lassi?\n🪁 연날리기 (yeonnalligi = Korean New Year kite flying) ya patang baazi?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep927_would-you-rather-bibimbap-sikhye-kite.mp4",
   "srt": "subs/gaeguri_ep927_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-voice (WIN: ONE change vs ep905 = VOICE: Korean card words spoken by the male Korean voice ko_m instead of ko_f; same look/hook/countdown/frog's pick/A-B CTA/pause lengths)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
   "slug": "would-you-rather-bibimbap-sikhye-kite",
-  "win": true
+  "win": true,
+  "video_id": "O1MoIdE_y8g"
  },
  {
   "ep": 930,
