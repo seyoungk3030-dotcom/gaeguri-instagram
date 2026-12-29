@@ -1925,13 +1925,14 @@
   "desc": "Sirf EK chuno 😋\n🍢 떡볶이 (tteokbokki = spicy rice cakes) ya pani puri?\n🐟 붕어빵 (bungeoppang = fish-shaped sweet bread) ya garam jalebi?\n📺 드라마 (deurama = K-drama) ya masala movie?\nLast wala: KOREA ya INDIA? 1 word mein comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep921_would-you-rather-tteokbokki-bungeoppang.mp4",
   "srt": "subs/gaeguri_ep921_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-cta (WIN: ONE change vs ep905 = CTA: 'KOREA ya INDIA? 1 WORD comment!' (voice + end card) instead of 'A ya B? comment karo'; same look/hook/countdown/frog's pick)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
   "slug": "would-you-rather-tteokbokki-bungeoppang",
-  "win": true
+  "win": true,
+  "video_id": "slJO7PVeSH4"
  },
  {
   "ep": 924,
