@@ -2007,13 +2007,14 @@
   "desc": "Sirf EK chuno 😋\n🥞 호떡 (hotteok = Korean sweet pancake) ya gulab jamun?\n🥬 김치 (kimchi) ya aam ka achaar?\n🚄 KTX (Korea ki bullet train) ya Rajdhani Express?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep923_would-you-rather-hotteok-kimchi-ktx.mp4",
   "srt": "subs/gaeguri_ep923_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-short (WIN: ONE change vs ep905 = LENGTH: countdown pauses cut 2.1 s -> 1.5 s (last 1.6 -> 1.2), 18.2 s instead of ~19.8 s; same look/hook/countdown/frog's pick/A-B CTA)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
   "slug": "would-you-rather-hotteok-kimchi-ktx",
-  "win": true
+  "win": true,
+  "video_id": "VaXU7wq0AS4"
  },
  {
   "ep": 926,
