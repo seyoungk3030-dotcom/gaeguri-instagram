@@ -2920,12 +2920,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "20:15",
-  "video_id": "Bp9hULOjjx4",
-  "resched": true,
-  "resched_from": [
-   "2027-07-02",
-   "22:00"
-  ]
+  "video_id": "Bp9hULOjjx4"
  },
  {
   "ep": 481,
@@ -2949,12 +2944,7 @@
   "status": "scheduled",
   "series": "FOOD",
   "time": "12:45",
-  "video_id": "hte0toHnn50",
-  "resched": true,
-  "resched_from": [
-   "2027-07-02",
-   "16:30"
-  ]
+  "video_id": "hte0toHnn50"
  },
  {
   "ep": 428,
