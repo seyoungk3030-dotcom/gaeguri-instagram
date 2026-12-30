@@ -6657,12 +6657,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "16:30",
-  "video_id": "tAoqXyUtDuk",
-  "resched": true,
-  "resched_from": [
-   "2027-01-05",
-   "12:45"
-  ]
+  "video_id": "tAoqXyUtDuk"
  },
  {
   "ep": 224,
@@ -6674,12 +6669,7 @@
   "status": "scheduled",
   "series": "KODAI",
   "time": "22:00",
-  "video_id": "z8174v7wuF4",
-  "resched": true,
-  "resched_from": [
-   "2027-01-05",
-   "20:15"
-  ]
+  "video_id": "z8174v7wuF4"
  },
  {
   "ep": 225,
@@ -6691,12 +6681,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "16:30",
-  "video_id": "1Ba73pDIyTA",
-  "resched": true,
-  "resched_from": [
-   "2027-01-06",
-   "12:45"
-  ]
+  "video_id": "1Ba73pDIyTA"
  },
  {
   "ep": 226,

@@ -161,3 +161,9 @@ loader still works.
 - 2026-12-30 (SY OK): from 2027-01-01 regular = 16:30 + 22:00 only; 12:45 and 20:15 are WIN slots (`win: true`); TEST 00:15; the 23:15
   WIN slot ends after 1/4. 38 regular videos on 12:45/20:15 are flagged `resched` — move them; near-term ones first.
   Before a holiday/weekend (e.g. 12/31 before 1/1-1/3) upload everything up to the next working day 12:45.
+
+Note 2026-12-30 (12:41 run, 14 items: resched 203-218 + 219/224/225, uploads 920, 919, 922; pending pool 0): resched helpers now live in
+`localStorage.GR` (same loader as GG, `window.R=`): `R.openvis()` -> 0.1 screenshot -> `R.rtrig()` -> screenshot -> `await R.rdate('YYYY-MM-DD')`
+(sets date + opens time list) -> screenshot -> `await R.rtime(date,time)` (asserts picker date/time, then 완료 + 저장). One batch =
+read-back of the previous move + the next move (~30 s). Duplicate guard: the async background paging loop stalled; an awaited loop of
+~9 pages per call (`#navigate-before`/`after`, 3.5 s each) works.
