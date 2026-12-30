@@ -6331,12 +6331,7 @@
   "status": "scheduled",
   "series": "KDRAMA",
   "time": "16:30",
-  "video_id": "HgZQTolD03A",
-  "resched": true,
-  "resched_from": [
-   "2027-01-03",
-   "20:15"
-  ]
+  "video_id": "HgZQTolD03A"
  },
  {
   "ep": 237,
@@ -6599,12 +6594,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "5JDp3UMVZ0U",
-  "resched": true,
-  "resched_from": [
-   "2027-01-02",
-   "12:45"
-  ]
+  "video_id": "5JDp3UMVZ0U"
  },
  {
   "ep": 212,
@@ -6616,12 +6606,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "16:30",
-  "video_id": "3DSD7dqLLRQ",
-  "resched": true,
-  "resched_from": [
-   "2027-01-02",
-   "20:15"
-  ]
+  "video_id": "3DSD7dqLLRQ"
  },
  {
   "ep": 214,
@@ -6633,12 +6618,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "bA5pq6oXysk",
-  "resched": true,
-  "resched_from": [
-   "2027-01-03",
-   "12:45"
-  ]
+  "video_id": "bA5pq6oXysk"
  },
  {
   "ep": 217,
