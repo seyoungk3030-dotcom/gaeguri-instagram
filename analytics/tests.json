@@ -58,7 +58,8 @@
    "2026-12-21 15:43": 70,
    "2026-12-23 08:35": 122,
    "2026-12-23 15:45": 122,
-   "2026-12-24 15:45": 122
+   "2026-12-24 15:45": 122,
+   "2026-12-30 08:45": 123
   },
   "likes": 0,
   "comments": 0,
@@ -72,7 +73,8 @@
   "views": {
    "2026-12-23 08:35": 933,
    "2026-12-23 15:45": 939,
-   "2026-12-24 15:45": 969
+   "2026-12-24 15:45": 969,
+   "2026-12-30 08:45": 1066
   },
   "likes": null,
   "comments": 0,
@@ -85,7 +87,8 @@
   "views": {
    "2026-12-23 08:35": 38,
    "2026-12-23 15:45": 38,
-   "2026-12-24 15:45": 43
+   "2026-12-24 15:45": 43,
+   "2026-12-30 08:45": 44
   },
   "likes": null,
   "comments": 0
@@ -97,7 +100,8 @@
   "views": {
    "2026-12-23 08:35": 67,
    "2026-12-23 15:45": 67,
-   "2026-12-24 15:45": 184
+   "2026-12-24 15:45": 184,
+   "2026-12-30 08:45": 332
   },
   "likes": null,
   "comments": 0
@@ -107,7 +111,8 @@
   "published": "2026-12-24 00:15",
   "video_id": "QVNqjn-ShfQ",
   "views": {
-   "2026-12-24 15:45": 29
+   "2026-12-24 15:45": 29,
+   "2026-12-30 08:45": 282
   },
   "likes": 0,
   "comments": 0
@@ -117,7 +122,98 @@
   "published": "2026-12-23 23:15",
   "video_id": "pK-RiSlOtuE",
   "views": {
-   "2026-12-24 15:45": 62
+   "2026-12-24 15:45": 62,
+   "2026-12-30 08:45": 473
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "917": {
+  "format": "S5v-rather-same",
+  "published": "2026-12-28 23:15",
+  "video_id": "rpAeQlEIZAg",
+  "views": {
+   "2026-12-30 08:45": 577
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "918": {
+  "format": "S11-street-interview",
+  "published": "2026-12-28 00:15",
+  "video_id": "Ab63xjsfq2o",
+  "views": {
+   "2026-12-30 08:45": 488
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "912": {
+  "format": "S1v-notebook-fast",
+  "published": "2026-12-27 23:15",
+  "video_id": "oki6d1cmjIs",
+  "views": {
+   "2026-12-30 08:45": 323
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "916": {
+  "format": "S10-variety-captions",
+  "published": "2026-12-27 00:15",
+  "video_id": "lCmq6LWtU8Y",
+  "views": {
+   "2026-12-30 08:45": 54
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "911": {
+  "format": "S1v-notebook-voice",
+  "published": "2026-12-26 23:15",
+  "video_id": "ZeFoZyUJg6I",
+  "views": {
+   "2026-12-30 08:45": 115
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "915": {
+  "format": "S9-pov-meme",
+  "published": "2026-12-26 00:15",
+  "video_id": "D7eZ2DPZM6o",
+  "views": {
+   "2026-12-30 08:45": 1091
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "910": {
+  "format": "S1v-notebook-yellow",
+  "published": "2026-12-25 23:15",
+  "video_id": "lTscI0jBVJM",
+  "views": {
+   "2026-12-30 08:45": 125
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "914": {
+  "format": "S8-dark-explainer",
+  "published": "2026-12-25 00:15",
+  "video_id": "fBxt48ROLp8",
+  "views": {
+   "2026-12-30 08:45": 150
+  },
+  "likes": 0,
+  "comments": 0
+ },
+ "909": {
+  "format": "S1v-notebook-cta",
+  "published": "2026-12-24 23:15",
+  "video_id": "a7u25Le0FoY",
+  "views": {
+   "2026-12-30 08:45": 568
   },
   "likes": 0,
   "comments": 0
