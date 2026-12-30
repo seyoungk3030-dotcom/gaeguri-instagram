@@ -16,14 +16,15 @@ def when(d, t): return dt.datetime.fromisoformat(f'{d}T{t}')
 THREE = dt.date(2026, 11, 20)  # SY 2026-11-19: "하루에 3개씩" -> 01:00, 16:30, 22:00 KST every day from 11/20
 TWO = dt.date(2026, 12, 6)     # SY 2026-12-04: back to 2 a day (16:30 + 22:00); the 01:00 slot was weakest 2 weeks running
 FOUR = dt.date(2026, 12, 19)   # SY 2026-12-17: "기존꺼를 빨리 소진" -> 4 regular a day: 12:45, 16:30, 20:15, 22:00 KST (+1 TEST at 00:15, see TEST_LAB.md)
+FOUR_END = dt.date(2027, 1, 1) # SY 2026-12-30: regular back to 2 a day (16:30 + 22:00): 4 a day pushed the regular median to 36; 12:45/20:15 become WIN slots
 PULL_DAYS = 21                 # free regular slots this close are filled by pulling the LATEST scheduled videos forward (1 Studio move each)
 def slots():
     d = dt.date(2026, 11, 16)
     while True:
         if d < TWO and (d >= THREE or TEST[0] <= d - dt.timedelta(days=1) <= TEST[1]): yield (d.isoformat(), '01:00')
-        if d >= FOUR: yield (d.isoformat(), '12:45')
+        if FOUR <= d < FOUR_END: yield (d.isoformat(), '12:45')
         if d >= THREE: yield (d.isoformat(), '16:30')
-        if d >= FOUR: yield (d.isoformat(), '20:15')
+        if FOUR <= d < FOUR_END: yield (d.isoformat(), '20:15')
         yield (d.isoformat(), '22:00')
         d += dt.timedelta(days=1)
 for x in q:
@@ -51,7 +52,8 @@ rest = [x for x in movable if x['series'] != 'FEST']
 # keep_scheduled (priority.json, default true; set 2026-12-04 when going back to 2 a day): a scheduled video keeps its current
 # target slot if that slot still exists, so only videos on dropped 01:00 slots (plus pending ones) get new slots. This keeps
 # Studio moves small. Set "keep_scheduled": false for a full priority reshuffle of everything.
-def valid(d, t): return not (t == '01:00' and dt.date.fromisoformat(d) >= TWO) and when(d, t) > LOCK
+def valid(d, t): return (not (t == '01:00' and dt.date.fromisoformat(d) >= TWO)
+                         and not (t in ('12:45', '20:15') and dt.date.fromisoformat(d) >= FOUR_END) and when(d, t) > LOCK)
 if cfg.get('keep_scheduled', True):
     for x in [x for x in rest if x['status'] == 'scheduled' and valid(x['date'], x['time']) and (x['date'], x['time']) not in taken]:
         x['_new'] = (x['date'], x['time']); taken.add(x['_new']); rest.remove(x)

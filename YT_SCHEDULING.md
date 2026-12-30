@@ -157,3 +157,7 @@ Note 2026-12-24 (09:41 run, 2 items: tests 918 12/28 00:15 + WIN 917 12/28 23:15
 channel of the same Google account ("One Line Korean") and our channel URL returned 403 "이 페이지를 볼 권한이 없습니다". Fix: avatar
 (983,32) -> 계정 전환 -> "Gaeguri Bhai @gaeguribhai", then reload our URL. Check the channel name first on every run. localStorage.GG
 loader still works.
+
+- 2026-12-30 (SY OK): from 2027-01-01 regular = 16:30 + 22:00 only; 12:45 and 20:15 are WIN slots (`win: true`); TEST 00:15; the 23:15
+  WIN slot ends after 1/4. 38 regular videos on 12:45/20:15 are flagged `resched` — move them; near-term ones first.
+  Before a holiday/weekend (e.g. 12/31 before 1/1-1/3) upload everything up to the next working day 12:45.

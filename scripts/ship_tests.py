@@ -22,7 +22,8 @@ for mp4 in sorted(glob.glob(f'{out}/gaeguri_ep9[0-9][0-9].mp4')):
     n += 1
     # Instagram too (SY 2026-12-22): an EXTRA test reel on the same date (ig_plan never moves test posts)
     sch = json.load(open(f'{R}/schedule.json'))
-    if not any(p.get('test') and p.get('ep') == ep for p in sch['posts']):
+    # 12:45 WIN videos stay YouTube-only (SY 12/30 plan: Instagram = regular + test + the 20:15 WIN reel, max 3 a night)
+    if not (s.get('win') and s.get('time') == '12:45') and not any(p.get('test') and p.get('ep') == ep for p in sch['posts']):
         lines = s['yt_desc'].split('\n'); tags = lines[-1] if lines[-1].startswith('#') else ''
         body = '\n'.join(lines[:-1] if tags else lines)
         sch['posts'].append({'id': f"{s['date']}-ep{ep}-test-{s['slug']}", 'date': s['date'], 'ep': ep, 'title': s['yt_title'],

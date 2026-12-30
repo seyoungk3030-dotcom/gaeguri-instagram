@@ -20,6 +20,13 @@ Candidate: S5 would-you-rather (ep905: 299 views in 12 h, 12/22) — if it holds
 (alternate the two in the WIN slot). Keep the WIN slot filled 5 days ahead. If the WIN format's last 3 variants all fall below the
 regular median, tell SY and fall back to the next best test format.
 
+## 2026-12-30 plan (SY: "그래 그렇게 해")
+Regular stock back to TWO a day (16:30, 22:00) from 2027-01-01 — at 4 a day the regular median fell to 36 views (12/22-27).
+WIN slots move to 12:45 and 20:15 KST from 1/1: 12:45 = S5 would-you-rather variants (ep905 1,066), 20:15 = S9 POV-meme variants
+(ep915 1,091). The 23:15 WIN slot ends after 2027-01-04 (already-scheduled 23:15 entries stay). TEST stays at 00:15.
+Instagram: regular + test + the 20:15 WIN reel (12:45 WIN is YouTube-only). The 38 regular videos already scheduled on 12:45/20:15
+after 1/1 are flagged `resched` and move to 16:30/22:00 slots in Studio over the next runs.
+
 ## How tests are made
 Renderer: gaeguri-studio/kit/tests/styles/engine2.py (PIL frames + edge-tts voices via the factory's gen.make_voices + ffmpeg).
 One module per style (t1_notebook.py, t2_chat.py, t3_news.py, t4_quiz.py ...) defines BEATS and build(T, total) -> background,
