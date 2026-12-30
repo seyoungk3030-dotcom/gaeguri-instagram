@@ -2150,14 +2150,15 @@
   "desc": "Emoji jodo, Korean word banao 🤯\n💧 물 (mul = paani) + 🥩 고기 (gogi = meat) = 물고기 = machhli!\n🔥 불 (bul = aag) + 고기 = 불고기 (bulgogi)\n👁️ 눈 (nun = aankh) + 물 = 눈물 = aansoo\nSabse funny kaunsa? A, B ya C? 👇\n#LearnKorean #KoreanInHindi #EmojiQuiz\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep920_emoji-math-korean-words.mp4",
   "srt": "subs/gaeguri_ep920_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S12-emoji-puzzle",
   "reference": "Emoji-quiz channels ('Guess the WORD by Emojis'; e.g. Quiz Alien ~459K subs / 31M views): purple-pink gradient + floating confetti dots, LEVEL pill, white card with huge emojis joined by '+', '= ?' slot, draining 3-2-1 timer bar, green answer reveal with ding, faster each level. Twist: emojis add up to real Korean compound words",
   "slug": "emoji-math-korean-words",
   "win": false,
-  "note": "missed 12/29-30 (PC run did not happen in time); re-queued 12/30"
+  "note": "missed 12/29-30 (PC run did not happen in time); re-queued 12/30",
+  "video_id": "TkqHhE0vP9g"
  },
  {
   "ep": 401,
