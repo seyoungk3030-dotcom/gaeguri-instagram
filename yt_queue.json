@@ -2192,14 +2192,15 @@
   "desc": "3 second, ek choice ⏱️\n🍙 김밥 (gimbap = Korean rice roll) ya kathi roll?\n🏪 편의점 (pyeonuijeom = 24 hour store) ya kirana wale bhaiya?\n🍗 치킨 (chikin = Korean fried chicken) ya tandoori chicken?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep919_would-you-rather-gimbap-convenience-store.mp4",
   "srt": "subs/gaeguri_ep919_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-hook (WIN: ONE change vs ep905 = hook wording '3 SECOND mein chuno!' instead of 'sirf EK chuno!'; same look/countdown/frog's pick/A-B CTA)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
   "slug": "would-you-rather-gimbap-convenience-store",
   "win": true,
-  "note": "missed 12/29-30 (PC run did not happen in time); re-queued 12/30"
+  "note": "missed 12/29-30 (PC run did not happen in time); re-queued 12/30",
+  "video_id": "F0DSj3EJ8AA"
  },
  {
   "ep": 922,
