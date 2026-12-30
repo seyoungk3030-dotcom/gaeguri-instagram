@@ -6772,12 +6772,7 @@
   "status": "scheduled",
   "series": "KODAI",
   "time": "16:30",
-  "video_id": "s557ZS04aX4",
-  "resched": true,
-  "resched_from": [
-   "2027-01-10",
-   "20:15"
-  ]
+  "video_id": "s557ZS04aX4"
  },
  {
   "ep": 246,
@@ -6789,12 +6784,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "22:00",
-  "video_id": "g5n-d7rQ9PM",
-  "resched": true,
-  "resched_from": [
-   "2027-01-11",
-   "12:45"
-  ]
+  "video_id": "g5n-d7rQ9PM"
  },
  {
   "ep": 247,
