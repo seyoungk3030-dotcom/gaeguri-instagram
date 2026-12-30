@@ -6358,12 +6358,7 @@
   "status": "scheduled",
   "series": "KDRAMA",
   "time": "16:30",
-  "video_id": "GyZ0B4spSpA",
-  "resched": true,
-  "resched_from": [
-   "2027-01-10",
-   "12:45"
-  ]
+  "video_id": "GyZ0B4spSpA"
  },
  {
   "ep": 22,
@@ -6765,12 +6760,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "C1uGXK43uuE",
-  "resched": true,
-  "resched_from": [
-   "2027-01-09",
-   "20:15"
-  ]
+  "video_id": "C1uGXK43uuE"
  },
  {
   "ep": 245,
