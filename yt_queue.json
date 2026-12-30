@@ -6575,12 +6575,7 @@
   "status": "scheduled",
   "series": "KODAI",
   "time": "22:00",
-  "video_id": "TiDgTvjt-cs",
-  "resched": true,
-  "resched_from": [
-   "2027-01-01",
-   "12:45"
-  ]
+  "video_id": "TiDgTvjt-cs"
  },
  {
   "ep": 204,
@@ -6592,12 +6587,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "16:30",
-  "video_id": "E26Jjs1kY-g",
-  "resched": true,
-  "resched_from": [
-   "2027-01-01",
-   "20:15"
-  ]
+  "video_id": "E26Jjs1kY-g"
  },
  {
   "ep": 210,
