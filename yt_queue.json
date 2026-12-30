@@ -2253,13 +2253,14 @@
   "desc": "Sirf EK chuno 🍙\n🍙 주먹밥 (jumeokbap = Korean rice ball) ya Kolkata kathi roll?\n🍧 빙수 (bingsu = Korean shaved-ice dessert) ya matka kulfi?\n🚇 지하철 (jihacheol = metro) ya auto-rickshaw?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep929_would-you-rather-jumeokbap-bingsu-metro.mp4",
   "srt": "subs/gaeguri_ep929_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-pick (WIN: ONE change vs ep905 = the frog's pick goes to the KOREA side (A, top) on both cards instead of India (B); same look/hook/countdown/A-B CTA/ko_f voice/pause lengths)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (969 views vs regular median 198)",
   "slug": "would-you-rather-jumeokbap-bingsu-metro",
-  "win": true
+  "win": true,
+  "video_id": "pY4wOV2O8-k"
  },
  {
   "ep": 217,
