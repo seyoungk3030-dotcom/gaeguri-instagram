@@ -2210,14 +2210,15 @@
   "desc": "Korean lesson time 📱\n잘 자 (jal ja) = good night 🌙\n화이팅 (hwaiting) = fight nahi... 'you can do it!' 💪\n잘 먹겠습니다 (jal meokgetseumnida) = khane se pehle bolte hain... matlab? A, B ya C? Comment karo 👇\n#LearnKorean #KoreanInHindi #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep922_app-lesson-jal-ja-hwaiting.mp4",
   "srt": "subs/gaeguri_ep922_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S13-app-lesson (language-app lesson screen: white UI, progress bar + hearts, character + speech bubble, chunky A/B/C tiles, green CHECK, green 'correct' / red 'wrong' banner; frog gets one wrong)",
   "reference": "Language-learning-app lesson shorts/memes (Duolingo-style lesson screen; Duolingo's YouTube Shorts views +430% in one year, Tubefilter 2025) — look only, made-up app 'GAEGURI CLASS', no logo/owl",
   "slug": "app-lesson-jal-ja-hwaiting",
   "win": false,
-  "note": "missed 12/29-30 (PC run did not happen in time); re-queued 12/30"
+  "note": "missed 12/29-30 (PC run did not happen in time); re-queued 12/30",
+  "video_id": "cdSybmXrZeM"
  },
  {
   "ep": 438,
