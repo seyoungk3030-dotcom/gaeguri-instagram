@@ -6980,12 +6980,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "16:30",
-  "video_id": "KdKs5LPASx8",
-  "resched": true,
-  "resched_from": [
-   "2027-01-13",
-   "20:15"
-  ]
+  "video_id": "KdKs5LPASx8"
  },
  {
   "ep": 260,
