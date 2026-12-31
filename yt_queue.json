@@ -7004,12 +7004,7 @@
   "status": "scheduled",
   "series": "DESI",
   "time": "16:30",
-  "video_id": "xxENsvWsneI",
-  "resched": true,
-  "resched_from": [
-   "2027-01-14",
-   "20:15"
-  ]
+  "video_id": "xxENsvWsneI"
  },
  {
   "ep": 263,
