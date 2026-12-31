@@ -2206,13 +2206,14 @@
   "desc": "Hindi: दरी = rug 🧶\nKorean: 다리 (dari) = PAIR / LEG 🦵\n다리 아파! = pair dukh rahe hain!\nKorean mein PAIR = ? A, B ya C? 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep936_dari-means-leg-pov.mp4",
   "srt": "subs/gaeguri_ep936_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S9v-pov-short (WIN 20:15: ONE change vs ep915 = LENGTH: 5 beats instead of 6, second Korean line + second zoom cut; same look/bar/captions/ko_m voice/A-B-C stickers)",
   "reference": "'POV:' text-meme shorts/reels (white caption bar with plain black 'POV:' text, big reaction shot, outlined captions, zoom punch) — our winner ep915 (1,091 views vs regular median 36)",
   "slug": "dari-means-leg-pov",
-  "win": true
+  "win": true,
+  "video_id": "GkrLQebkUm0"
  },
  {
   "ep": 431,
