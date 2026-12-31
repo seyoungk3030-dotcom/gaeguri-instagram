@@ -6992,12 +6992,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "hs99-F8Ykuk",
-  "resched": true,
-  "resched_from": [
-   "2027-01-14",
-   "12:45"
-  ]
+  "video_id": "hs99-F8Ykuk"
  },
  {
   "ep": 261,
