@@ -167,3 +167,9 @@ Note 2026-12-30 (12:41 run, 14 items: resched 203-218 + 219/224/225, uploads 920
 (sets date + opens time list) -> screenshot -> `await R.rtime(date,time)` (asserts picker date/time, then 완료 + 저장). One batch =
 read-back of the previous move + the next move (~30 s). Duplicate guard: the async background paging loop stalled; an awaited loop of
 ~9 pages per call (`#navigate-before`/`after`, 3.5 s each) works.
+
+- 2026-12-31 CHANNEL CHECK (do this FIRST, every run): the built-in browser is shared with other channels' tasks (One Line Korean,
+  썰극장, 야생의 한국인 ...) and was found switched to One Line Korean (UCBbDgtw38Tccxca1Xt85xyQ) on 12/31 — Gaeguri URLs then
+  return 403 / "오류가 발생했습니다" and an upload would go to the WRONG channel. Open https://studio.youtube.com/ and check the
+  dashboard URL contains UCSRpEJb17BwqbM6RAPizHJg; if not: avatar (top right) -> 계정 전환 -> "Gaeguri Bhai @gaeguribhai".
+  Re-check right before every upload (the upload dialog uses whatever channel is active). Never upload while another channel is active.
