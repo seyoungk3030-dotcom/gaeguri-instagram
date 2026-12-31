@@ -2357,6 +2357,22 @@
   "video_id": "cdSybmXrZeM"
  },
  {
+  "ep": 939,
+  "date": "2027-01-05",
+  "time": "12:45",
+  "title": "KOREA ya INDIA? Sundubu ya Palak Paneer? 🐸",
+  "desc": "Sirf EK chuno 🍲\n🍲 순두부 (sundubu = Korean soft tofu stew) ya palak paneer?\n🧥 패딩 (paeding = Korean winter puffer jacket) ya Kashmiri shawl?\n⛰️ 설악산 (Seoraksan = famous Korean mountain) ya Kodai hills?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep939_would-you-rather-sundubu-padding-seoraksan.mp4",
+  "srt": "subs/gaeguri_ep939_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S5v-rather-same (WIN 12:45 CONTROL: exact ep905 look/hook/countdown/frog's pick B/A-B CTA/ko_f voice/pauses; only the three cards are new)",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (1,066 views vs regular median 36)",
+  "slug": "would-you-rather-sundubu-padding-seoraksan",
+  "win": true
+ },
+ {
   "ep": 438,
   "date": "2027-01-05",
   "title": "Korean ka polite 'NAHI': 별로 😐🐸",
@@ -2367,6 +2383,22 @@
   "time": "16:30",
   "series": "LEARN",
   "video_id": "EldBPhrtj1Q"
+ },
+ {
+  "ep": 940,
+  "date": "2027-01-05",
+  "time": "20:15",
+  "title": "POV: Korean dost ne 'AGI!' bola... aage kya? 😭🐸",
+  "desc": "Hindi: आगे (aage) = ahead 👉\nKorean: 아기 (agi) = BABY 👶\n아기 귀여워! = baby kitna cute hai!\nKorean AGI = ? A, B ya C? 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep940_agi-means-baby-pov.mp4",
+  "srt": "subs/gaeguri_ep940_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S9v-pov-same (WIN 20:15 CONTROL: exact ep915 look — white POV bar, warm cafe bokeh, outlined captions, 2 zoom punches, ko_m voice, A/B/C stickers; only the word is new: 아기 = baby)",
+  "reference": "'POV:' text-meme shorts/reels (white caption bar with plain black 'POV:' text, big reaction shot, outlined captions, zoom punch) — our winner ep915 (1,091 views vs regular median 36)",
+  "slug": "agi-means-baby-pov",
+  "win": true
  },
  {
   "ep": 537,
