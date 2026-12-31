@@ -7016,12 +7016,7 @@
   "status": "scheduled",
   "series": "VS",
   "time": "22:00",
-  "video_id": "XhWRPMDAiZ8",
-  "resched": true,
-  "resched_from": [
-   "2027-01-15",
-   "12:45"
-  ]
+  "video_id": "XhWRPMDAiZ8"
  },
  {
   "ep": 266,
