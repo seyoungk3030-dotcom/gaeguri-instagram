@@ -1993,13 +1993,14 @@
   "desc": "Sirf EK chuno 🥟\n🥟 만두 (mandu = Korean dumplings) ya laal chutney wale momos?\n👗 한복 (hanbok = traditional Korean dress) ya shaadi wali saree?\n🔥 온돌 (ondol = Korean heated floor) ya mummy wali razai?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep931_would-you-rather-mandu-hanbok-ondol.mp4",
   "srt": "subs/gaeguri_ep931_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-same (WIN 12:45 CONTROL: exact ep905 look/hook/countdown/frog's pick B/A-B CTA/ko_f voice/pauses; only the three cards are new)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (1,066 views vs regular median 36)",
   "slug": "would-you-rather-mandu-hanbok-ondol",
-  "win": true
+  "win": true,
+  "video_id": "uWx55PPpzzs"
  },
  {
   "ep": 426,
