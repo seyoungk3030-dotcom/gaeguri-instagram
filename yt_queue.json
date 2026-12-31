@@ -6602,12 +6602,7 @@
   "status": "scheduled",
   "series": "KDRAMA",
   "time": "22:00",
-  "video_id": "V600S0mONrM",
-  "resched": true,
-  "resched_from": [
-   "2027-01-15",
-   "20:15"
-  ]
+  "video_id": "V600S0mONrM"
  },
  {
   "ep": 99,
