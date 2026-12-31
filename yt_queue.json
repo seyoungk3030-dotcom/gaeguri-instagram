@@ -2022,13 +2022,14 @@
   "desc": "Hindi: ना = NO 🙅\nKorean: 나 (na) = MAIN / ME 🙋\n'Chai kaun piyega?' — '나!' = mujhe chahiye!\nKorean NA = ? A, B ya C? 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep932_na-means-me-pov.mp4",
   "srt": "subs/gaeguri_ep932_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S9v-pov-same (WIN 20:15 CONTROL: exact ep915 look — white POV bar, warm cafe bokeh, outlined captions, 2 zoom punches, ko_m voice, A/B/C stickers; only the word is new: 나 = me)",
   "reference": "'POV:' text-meme shorts/reels (white caption bar with plain black 'POV:' text, big reaction shot, outlined captions, zoom punch) — our winner ep915 (1,091 views vs regular median 36)",
   "slug": "na-means-me-pov",
-  "win": true
+  "win": true,
+  "video_id": "GrhYBZZdW5E"
  },
  {
   "ep": 62,
