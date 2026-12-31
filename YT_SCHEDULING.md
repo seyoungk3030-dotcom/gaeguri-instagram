@@ -179,3 +179,7 @@ read-back; pending pool 0, 7 resched left: 130, 270, 125, 116, 105, 99 + 267). C
 unchanged (localStorage.GG / GR loaders, subtitle coords (560,616)/(155,205)/(897,78)). The duplicate guard was skipped for 931-938
 because they were added to the queue (12/30 17:35) after the last run. Some uploads end in "동영상 처리 중 … SD 처리가 완료된 후 …
 공개" — that is fine (the upload itself is finished).
+
+Note 2026-12-31 (12:41 run, 0 items): the built-in browser's Google account was SIGNED OUT (account chooser -> password page);
+sign-in needs SY by hand (the form-request tool cannot fill it). Nothing done; 0 pending, 7 resched left (99,105,116,125,130,267,270,
+old slots 1/16-1/19). SY notified. If a run lands on accounts.google.com, stop and notify (no Studio work is possible).
