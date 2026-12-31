@@ -2114,13 +2114,14 @@
   "desc": "Korean: 차 (cha) = CHAI ☕ ...aur CAR 🚗 bhi!\n차 마셔? = chai piyoge?\n차 타! = gaadi mein baitho!\nCHAI ya CAR? 1 word comment karo 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep934_cha-means-tea-and-car-pov.mp4",
   "srt": "subs/gaeguri_ep934_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S9v-pov-cta (WIN 20:15: ONE change vs ep915 = CTA: one-word ask 'CHAI ya CAR? 1 WORD comment!' with two cards instead of 'A, B ya C?' with three; same look/bar/captions/ko_m voice/zooms)",
   "reference": "'POV:' text-meme shorts/reels (white caption bar with plain black 'POV:' text, big reaction shot, outlined captions, zoom punch) — our winner ep915 (1,091 views vs regular median 36)",
   "slug": "cha-means-tea-and-car-pov",
-  "win": true
+  "win": true,
+  "video_id": "8hDuphOdHys"
  },
  {
   "ep": 399,
