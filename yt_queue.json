@@ -2270,13 +2270,14 @@
   "desc": "Sirf EK chuno 🍝\n🍝 잡채 (japchae = Korean glass noodles) ya hakka noodles?\n🥚 계란빵 (gyeranppang = Korean egg bread) ya bread omelette?\n🏠 한옥 (hanok = traditional Korean house) ya Rajasthan ki haveli?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep937_would-you-rather-japchae-gyeranppang-hanok.mp4",
   "srt": "subs/gaeguri_ep937_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-same (WIN 12:45 CONTROL: exact ep905 look/hook/countdown/frog's pick B/A-B CTA/ko_f voice/pauses; only the three cards are new)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (1,066 views vs regular median 36)",
   "slug": "would-you-rather-japchae-gyeranppang-hanok",
-  "win": true
+  "win": true,
+  "video_id": "yglYLV1a4Po"
  },
  {
   "ep": 401,
