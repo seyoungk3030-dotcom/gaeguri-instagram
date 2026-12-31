@@ -7023,12 +7023,7 @@
   "status": "scheduled",
   "series": "KODAI",
   "time": "16:30",
-  "video_id": "LAUQtXoAIkM",
-  "resched": true,
-  "resched_from": [
-   "2027-01-16",
-   "12:45"
-  ]
+  "video_id": "LAUQtXoAIkM"
  },
  {
   "ep": 267,
