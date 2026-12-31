@@ -173,3 +173,9 @@ read-back of the previous move + the next move (~30 s). Duplicate guard: the asy
   return 403 / "오류가 발생했습니다" and an upload would go to the WRONG channel. Open https://studio.youtube.com/ and check the
   dashboard URL contains UCSRpEJb17BwqbM6RAPizHJg; if not: avatar (top right) -> 계정 전환 -> "Gaeguri Bhai @gaeguribhai".
   Re-check right before every upload (the upload dialog uses whatever channel is active). Never upload while another channel is active.
+
+Note 2026-12-31 (09:41 run, 14 items: uploads WIN 931-938 = 1/1-1/4 12:45/20:15, resched 259/260/261/263/265/266 verified by
+read-back; pending pool 0, 7 resched left: 130, 270, 125, 116, 105, 99 + 267). Channel was Gaeguri on arrival. Upload/subtitle flow
+unchanged (localStorage.GG / GR loaders, subtitle coords (560,616)/(155,205)/(897,78)). The duplicate guard was skipped for 931-938
+because they were added to the queue (12/30 17:35) after the last run. Some uploads end in "동영상 처리 중 … SD 처리가 완료된 후 …
+공개" — that is fine (the upload itself is finished).
