@@ -2299,13 +2299,14 @@
   "desc": "Tamil: அக்கா (akka) = didi 👧\nKorean: 아까 (akka) = THODI DER PEHLE ⏰\n아까 먹었어! = pehle hi kha liya!\nKorean AKKA = ? A, B ya C? 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep938_akka-means-earlier-pov.mp4",
   "srt": "subs/gaeguri_ep938_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S9v-pov-voice (WIN 20:15: ONE change vs ep915 = VOICE: Korean lines by the female ko_f voice instead of ko_m; same look/bar/captions/zooms/A-B-C stickers/length)",
   "reference": "'POV:' text-meme shorts/reels (white caption bar with plain black 'POV:' text, big reaction shot, outlined captions, zoom punch) — our winner ep915 (1,091 views vs regular median 36)",
   "slug": "akka-means-earlier-pov",
-  "win": true
+  "win": true,
+  "video_id": "GseYjt65C1Y"
  },
  {
   "ep": 436,
