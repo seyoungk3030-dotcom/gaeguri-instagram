@@ -2085,13 +2085,14 @@
   "desc": "Sirf EK chuno 🍠\n🍠 군고구마 (gun-goguma = roasted sweet potato, Korean winter street snack) ya nimbu masala bhutta?\n🥞 김치전 (kimchijeon = kimchi pancake, Korea's rainy-day snack) ya baarish wale pakode?\n🍡 떡 (tteok = Korean rice cake) ya laddoo?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep933_would-you-rather-goguma-kimchijeon-tteok.mp4",
   "srt": "subs/gaeguri_ep933_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-same (WIN 12:45 CONTROL: exact ep905 look/hook/countdown/frog's pick B/A-B CTA/ko_f voice/pauses; only the three cards are new)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (1,066 views vs regular median 36)",
   "slug": "would-you-rather-goguma-kimchijeon-tteok",
-  "win": true
+  "win": true,
+  "video_id": "oyCRV2slYzM"
  },
  {
   "ep": 427,
