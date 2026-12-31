@@ -2177,13 +2177,14 @@
   "desc": "Sirf EK chuno 🍌\n🍲 된장찌개 (doenjang-jjigae = Korean soybean stew) ya tadka dal?\n🍌 바나나우유 (banana-uyu = Korean banana milk) ya cutting chai?\n🧺 한강 (Hangang = Seoul's Han River) picnic ya Marine Drive?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
   "media": "media/tests/ep935_would-you-rather-doenjang-banana-milk-hangang.mp4",
   "srt": "subs/gaeguri_ep935_ta.srt",
-  "status": "pending",
+  "status": "scheduled",
   "series": "TEST",
   "test": true,
   "test_format": "S5v-rather-same (WIN 12:45 CONTROL: exact ep905 look/hook/countdown/frog's pick B/A-B CTA/ko_f voice/pauses; only the three cards are new)",
   "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (1,066 views vs regular median 36)",
   "slug": "would-you-rather-doenjang-banana-milk-hangang",
-  "win": true
+  "win": true,
+  "video_id": "RLwH8khuKrc"
  },
  {
   "ep": 507,
