@@ -2413,6 +2413,38 @@
   "video_id": "71Aeo_PDngE"
  },
  {
+  "ep": 941,
+  "date": "2027-01-06",
+  "time": "00:15",
+  "title": "Korean WORD WHEEL! Spin karo, word seekho 🎡🐸",
+  "desc": "Wheel jahan ruke, wahi Korean word 🎡\n🍓 딸기 (ttalgi) = strawberry\n🐶 강아지 (gangaji) = puppy\n🏠 집 (jip) = ? A) ghar B) khaana C) paani\nJawab comment karo 👇\n#LearnKorean #KoreanInHindi #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep941_spin-the-wheel-korean-words.mp4",
+  "srt": "subs/gaeguri_ep941_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S18-spin-the-wheel (deep purple sunburst stage, big rainbow 8-slice wheel with emoji + Hangul slices, blinking bulb ring, gold pointer, fast spin that slows down with ticks, ding + white result card per spin, gold 'SPIN KARO!' Bungee header, 3rd spin = A/B/C card; teaches 딸기 strawberry, 강아지 puppy, 집 = ?)",
+  "reference": "'The wheel decides' challenge videos + picker-wheel spin shorts (ErikTheElectric 4.7M subs / 809M views, 'Wheel of Misfortune' series; random picker-wheel spin clips on Shorts/TikTok) — look only, made-up 'FROG WHEEL'",
+  "slug": "spin-the-wheel-korean-words",
+  "win": false
+ },
+ {
+  "ep": 942,
+  "date": "2027-01-06",
+  "time": "12:45",
+  "title": "KOREA ya INDIA? Eomuk ya Vada Pav? 🍢🐸",
+  "desc": "Sirf EK chuno 🍢\n🍢 어묵 (eomuk = Korean fish cake skewer) ya vada pav?\n🎤 노래방 (noraebang = Korean karaoke room) ya antakshari?\n🏝️ 제주도 (Jejudo = Jeju Island) ya Goa?\nLast wala: A ya B? Comment karo 👇\n#KoreaIndia #WouldYouRather #DesiKorean\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep942_would-you-rather-eomuk-noraebang-jeju.mp4",
+  "srt": "subs/gaeguri_ep942_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S5v-rather-same (WIN 12:45 CONTROL: exact ep905 look/hook/countdown/frog's pick B/A-B CTA/ko_f voice/pauses; only the three cards are new)",
+  "reference": "Faceless 'Would You Rather' red/blue dilemma shorts (e.g. 'Would You Choose? Rather', ~683K subs / 43.8M views) — our winner ep905 (1,066 views vs regular median 36)",
+  "slug": "would-you-rather-eomuk-noraebang-jeju",
+  "win": true
+ },
+ {
   "ep": 443,
   "date": "2027-01-06",
   "title": "Monday aa gaya? Korean: 어쩔 수 없지 😩🐸",
@@ -2423,6 +2455,22 @@
   "time": "16:30",
   "series": "LEARN",
   "video_id": "Q3H8RPfJRgg"
+ },
+ {
+  "ep": 943,
+  "date": "2027-01-06",
+  "time": "20:15",
+  "title": "POV: Korean dost ne beach pe 'BADA!' bola 😭🐸",
+  "desc": "Hindi: बड़ा (bada) = big 🐘\nKorean: 바다 (bada) = SEA 🌊\n바다 예쁘다! = samundar kitna sundar hai!\nKorean BADA = ? A, B ya C? 👇\n#POV #LearnKorean #KoreaIndia\n\nTamil subtitles: CC 👆 | More on Instagram: @gaeguribhai 🐸",
+  "media": "media/tests/ep943_bada-means-sea-pov.mp4",
+  "srt": "subs/gaeguri_ep943_ta.srt",
+  "status": "pending",
+  "series": "TEST",
+  "test": true,
+  "test_format": "S9v-pov-same (WIN 20:15 CONTROL: exact ep915 look — white POV bar, warm cafe bokeh, outlined captions, 2 zoom punches, ko_m voice, A/B/C stickers; only the word is new: 바다 = sea)",
+  "reference": "'POV:' text-meme shorts/reels (white caption bar with plain black 'POV:' text, big reaction shot, outlined captions, zoom punch) — our winner ep915 (1,091 views vs regular median 36)",
+  "slug": "bada-means-sea-pov",
+  "win": true
  },
  {
   "ep": 405,
