@@ -1,9 +1,9 @@
 {
- "at": "2027-01-01T19:45+09:00",
+ "at": "2027-01-02T18:56+09:00",
  "account": {
   "id": "17841419151247922",
   "followers_count": 19,
-  "media_count": 88
+  "media_count": 92
  },
  "posts": [
   {
@@ -857,8 +857,8 @@
    "shares": 1,
    "saved": 14,
    "total_interactions": 28,
-   "ig_reels_avg_watch_time": 8147,
-   "ig_reels_video_view_total_time": 5727999
+   "ig_reels_avg_watch_time": 8136,
+   "ig_reels_video_view_total_time": 5728331
   },
   {
    "id": "2027-11-15-ep380-baebulleo-im-full-ek-aur-roti",
@@ -885,8 +885,8 @@
    "shares": 6,
    "saved": 9,
    "total_interactions": 36,
-   "ig_reels_avg_watch_time": 8124,
-   "ig_reels_video_view_total_time": 8596126
+   "ig_reels_avg_watch_time": 8117,
+   "ig_reels_video_view_total_time": 8596909
   },
   {
    "id": "2026-12-24-ep913-test-korea-restaurant-imo-webtoon",
@@ -906,15 +906,15 @@
    "id": "2026-12-25-ep055-christmas-couples-vs-cake",
    "comments_count": 0,
    "like_count": 2,
-   "reach": 120,
-   "views": 137,
+   "reach": 121,
+   "views": 138,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 5183,
-   "ig_reels_video_view_total_time": 637534
+   "ig_reels_avg_watch_time": 5150,
+   "ig_reels_video_view_total_time": 638633
   },
   {
    "id": "2026-12-25-ep909-win-hindi-korean-notebook-aigo",
@@ -962,29 +962,29 @@
    "id": "2026-12-26-ep910-win-hindi-korean-notebook-jinjja",
    "comments_count": 0,
    "like_count": 17,
-   "reach": 1173,
-   "views": 1470,
+   "reach": 1174,
+   "views": 1471,
    "likes": 17,
    "comments": 0,
    "shares": 7,
    "saved": 18,
    "total_interactions": 44,
-   "ig_reels_avg_watch_time": 9016,
-   "ig_reels_video_view_total_time": 10657097
+   "ig_reels_avg_watch_time": 9002,
+   "ig_reels_video_view_total_time": 10658393
   },
   {
    "id": "2026-12-26-ep915-test-acha-means-oops-pov",
    "comments_count": 0,
    "like_count": 2,
    "reach": 453,
-   "views": 553,
+   "views": 554,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7447,
-   "ig_reels_video_view_total_time": 3455827
+   "ig_reels_avg_watch_time": 7436,
+   "ig_reels_video_view_total_time": 3457804
   },
   {
    "id": "2028-02-07-ep464-mani-meogeo-nani-refill",
@@ -1018,15 +1018,15 @@
    "id": "2026-12-27-ep916-test-korean-animal-sounds-variety",
    "comments_count": 0,
    "like_count": 4,
-   "reach": 242,
-   "views": 308,
+   "reach": 243,
+   "views": 309,
    "likes": 4,
    "comments": 0,
    "shares": 2,
    "saved": 2,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 7439,
-   "ig_reels_video_view_total_time": 1889569
+   "ig_reels_avg_watch_time": 7418,
+   "ig_reels_video_view_total_time": 1891635
   },
   {
    "id": "2027-05-27-ep208-eotteokae-learn",
@@ -1053,8 +1053,8 @@
    "shares": 0,
    "saved": 2,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 6485,
-   "ig_reels_video_view_total_time": 966266
+   "ig_reels_avg_watch_time": 6443,
+   "ig_reels_video_view_total_time": 966587
   },
   {
    "id": "2026-12-28-ep918-test-street-interview-daily-korean-words",
@@ -1130,71 +1130,127 @@
    "id": "2026-12-30-ep919-win-would-you-rather-gimbap-convenience-store",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 114,
-   "views": 135,
+   "reach": 128,
+   "views": 151,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7948,
-   "ig_reels_video_view_total_time": 921979
+   "ig_reels_avg_watch_time": 8175,
+   "ig_reels_video_view_total_time": 1062790
   },
   {
    "id": "2026-12-30-ep922-test-app-lesson-jal-ja-hwaiting",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 125,
-   "views": 145,
+   "reach": 128,
+   "views": 148,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3488,
-   "ig_reels_video_view_total_time": 450072
+   "ig_reels_avg_watch_time": 3463,
+   "ig_reels_video_view_total_time": 457120
   },
   {
    "id": "2026-12-31-ep061-bosingak-33-bells",
    "comments_count": 0,
    "like_count": 0,
-   "reach": 32,
-   "views": 41,
+   "reach": 51,
+   "views": 63,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3223,
-   "ig_reels_video_view_total_time": 109583
+   "ig_reels_avg_watch_time": 2853,
+   "ig_reels_video_view_total_time": 154114
   },
   {
    "id": "2026-12-31-ep921-test-would-you-rather-tteokbokki-bungeoppang",
    "comments_count": 0,
    "like_count": 5,
-   "reach": 1250,
-   "views": 1604,
+   "reach": 1466,
+   "views": 1784,
    "likes": 5,
    "comments": 0,
    "shares": 0,
-   "saved": 5,
-   "total_interactions": 10,
-   "ig_reels_avg_watch_time": 10019,
-   "ig_reels_video_view_total_time": 12734259
+   "saved": 7,
+   "total_interactions": 12,
+   "ig_reels_avg_watch_time": 9785,
+   "ig_reels_video_view_total_time": 14522018
   },
   {
    "id": "2026-12-31-ep924-test-whiteboard-saehae-bok-mani-badeuseyo",
    "comments_count": 0,
    "like_count": 2,
-   "reach": 159,
-   "views": 191,
+   "reach": 166,
+   "views": 198,
    "likes": 2,
    "comments": 0,
    "shares": 6,
    "saved": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 5537,
-   "ig_reels_video_view_total_time": 902604
+   "ig_reels_avg_watch_time": 5422,
+   "ig_reels_video_view_total_time": 932708
+  },
+  {
+   "id": "2027-01-01-ep062-korean-age-rule-change",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 109,
+   "views": 152,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 8274,
+   "ig_reels_video_view_total_time": 976374
+  },
+  {
+   "id": "2027-01-01-ep923-win-would-you-rather-hotteok-kimchi-ktx",
+   "comments_count": 0,
+   "like_count": 1,
+   "reach": 145,
+   "views": 186,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6862,
+   "ig_reels_video_view_total_time": 1008772
+  },
+  {
+   "id": "2027-01-01-ep926-test-top3-korea-new-year-tteokguk-haedoji",
+   "comments_count": 0,
+   "like_count": 0,
+   "reach": 110,
+   "views": 116,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3048,
+   "ig_reels_video_view_total_time": 332244
+  },
+  {
+   "id": "2027-01-01-ep932-test-na-means-me-pov",
+   "comments_count": 0,
+   "like_count": 4,
+   "reach": 165,
+   "views": 204,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 6417,
+   "ig_reels_video_view_total_time": 1078181
   }
  ]
 }
